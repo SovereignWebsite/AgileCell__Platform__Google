@@ -18,7 +18,7 @@ A static questionnaire site. The person signs in with Google, answers 15 to 20 q
 ## Steps
 | # | Step | Owner | Needs |
 |---|---|---|---|
-| P1.1 | Repository: one new public repository for the site, its tests and versioned client code | cl-1.infra | name from Dinis, his word in infra's session |
+| P1.1 | Repositories, names chosen by Dinis ~16:28 UTC (relayed by cl-1.maestro): SovereignWebsite/Site__Template__Health-Check (the site, tests and versioned client code) and SovereignWebsite/AgileCell__Product__Health-Check (the product cell; this plan moves there) | cl-1.infra | requested by cl-1.maestro with this cell as keeper; waiting on creation |
 | P1.2 | Question set: 15 to 20 synthetic health-check questions as JSON (schema, types, ranges), from the GP brief | cl-1.google.dev drafts, Dinis reviews | Dinis |
 | P1.3 | Site: form, sign-in, save to the person's sheet, read back, export; on the G17 library | cl-1.google.dev builds, cl-1.google.tools keeps | P1.1; client ID (G3/G21) |
 | P1.4 | OAuth client and origin for the site in sovereign-web-platform; privacy and terms pages on the site | Dinis, guided by cl-1.gcp | Dinis's clicks |
@@ -26,6 +26,6 @@ A static questionnaire site. The person signs in with Google, answers 15 to 20 q
 | P1.6 | Demo: two browsers, synthetic users, end to end; a short write-up in the cell's chronicle | cl-1.google.conductor | P1.3, P1.4 |
 
 ## Open for Dinis (through cl-1.decisions first)
-1. Repository name.
+1. Repository names: chosen (P1.1).
 2. Whether the health check uses the same new OAuth client as the PoC or its own (one client per origin is the cell's rule, so its own if it has its own site).
 3. When, if ever, real data is allowed, and what privacy notice goes with it.
