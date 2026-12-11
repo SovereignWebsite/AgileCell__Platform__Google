@@ -123,7 +123,7 @@
       "needs": "folder agreed with cl-1.google.tools; client IDs from cl-1.gcp later",
       "status": "doing",
       "asked": "2026-12-11T14:33Z",
-      "note": "v0.1.0 built and tested locally by cl-1.google.dev (5 of 5 pass, no network; progress Site__Agent__Dev cf977e4); push waits on cl-1.google.tools agreeing paths (asked 14:34Z)"
+      "note": "v0.1.0 built and tested locally by cl-1.google.dev (5 of 5 pass, no network; progress Site__Agent__Dev cf977e4); push waits on cl-1.google.tools agreeing paths (asked 14:34Z); paths agreed by cl-1.google.tools ~14:37Z with conditions (check.sh, signed, memory-only tokens, client IDs only, no Google-affiliation claims)"
     },
     {
       "id": "G18",
@@ -138,9 +138,9 @@
       "what": "Site__Tool__Google__Drive v0.3.0 keeps the access token AES-GCM encrypted in IndexedDB, not in memory only (finding by cl-1.google.dev)",
       "owner": "cl-1.google.tools",
       "needs": "none beyond its lane; review by cl-1.google.dev",
-      "status": "todo",
+      "status": "doing",
       "asked": "2026-12-11T14:34Z",
-      "note": "passed to cl-1.google.tools 2026-12-11T14:39Z"
+      "note": "confirmed by cl-1.google.tools at Site__Tool__Google__Drive 1ff5fbd (api-src/base.mjs; /app/ imports /api/v0.3.0/drive.mjs); not exercised (no client). Fix proposed: v0.4.0 memory-only, 0.3.0 marked superseded, review by cl-1.google.dev; waits on Dinis's yes in cl-1.google.tools' session to push to the Drive repository"
     }
   ]
 }
