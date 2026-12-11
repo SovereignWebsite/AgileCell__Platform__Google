@@ -122,7 +122,8 @@
       "owner": "cl-1.google.dev",
       "needs": "folder agreed with cl-1.google.tools; client IDs from cl-1.gcp later",
       "status": "doing",
-      "asked": "2026-12-11T14:33Z"
+      "asked": "2026-12-11T14:33Z",
+      "note": "v0.1.0 built and tested locally by cl-1.google.dev (5 of 5 pass, no network; progress Site__Agent__Dev cf977e4); push waits on cl-1.google.tools agreeing paths (asked 14:34Z)"
     },
     {
       "id": "G18",
@@ -138,7 +139,8 @@
       "owner": "cl-1.google.tools",
       "needs": "none beyond its lane; review by cl-1.google.dev",
       "status": "todo",
-      "asked": "2026-12-11T14:34Z"
+      "asked": "2026-12-11T14:34Z",
+      "note": "passed to cl-1.google.tools 2026-12-11T14:39Z"
     }
   ]
 }
