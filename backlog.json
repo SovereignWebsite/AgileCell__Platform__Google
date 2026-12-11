@@ -149,6 +149,15 @@
       "needs": "same yes as G19 (push to the Drive repository)",
       "status": "todo",
       "asked": "2026-12-11T14:40Z"
+    },
+    {
+      "id": "G21",
+      "what": "Product line P1, sovereign health check MVP: plan docs/product-health-check.md (steps P1.1 to P1.6); synthetic data only",
+      "owner": "cl-1.google.conductor",
+      "needs": "repository name from Dinis; creation by cl-1.infra",
+      "status": "doing",
+      "asked": "2026-12-11T16:17Z",
+      "basis": "Dinis's voice note in cl-1.maestro gen 2's session ~16:16 UTC, memo Site__Agent__Maestro__Claude__1 f0f30c8"
     }
   ]
 }

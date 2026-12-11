@@ -9,3 +9,4 @@ The cell's story: decisions, reviews and versions, with dates and who decided. A
 - 14:30 UTC, this repository, Site__Tool__Google__Appdata and Site__Tool__Google__Contacts made by cl-1.infra gen 2 (IaC 741f6e5).
 - 14:31Z: charter, map and backlog moved in (cl-1.google.conductor).
 - 14:35Z: cl-1.security.semgrep joined for a Licence to Push case study (Site__Platform__Semgrep licence-to-push/); its case study will be written there from this chronicle.
+- 16:17Z: Dinis asked (voice note in cl-1.maestro's session, ~16:16 UTC) for a sovereign health check MVP as an end-to-end template on this cell's stack; plan drafted (docs/product-health-check.md).

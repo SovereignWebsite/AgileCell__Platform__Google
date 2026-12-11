@@ -26,3 +26,4 @@ From map.md. Each item: owner, what yes it needs. Nothing here is started; Googl
 | 18 | Google code standard to docs/standard.md once Dinis agrees (draft Site__Agent__Dev 16b8038) | cl-1.google.dev | Dinis |
 | 19 | Drive tool v0.3.0 keeps the token in IndexedDB: memory only | cl-1.google.tools | none |
 | 20 | Drive API v0.1.0 and v0.2.0 still published with include_granted_scopes: mark deprecated with G19 | cl-1.google.tools | as G19 |
+| 21 | Product line P1, sovereign health check MVP: plan docs/product-health-check.md | cl-1.google.conductor | repository name from Dinis |

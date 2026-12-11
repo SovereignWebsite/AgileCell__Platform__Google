@@ -104,6 +104,11 @@
       "id": "G20",
       "column": "todo",
       "what": "Drive API v0.1.0/v0.2.0 include_granted_scopes: mark deprecated (cl-1.google.tools)"
+    },
+    {
+      "id": "G21",
+      "column": "doing",
+      "what": "P1 sovereign health check MVP: plan drafted, repository name with Dinis"
     }
   ]
 }
