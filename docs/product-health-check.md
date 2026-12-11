@@ -8,6 +8,11 @@ Dinis Cruz, voice note in cl-1.maestro gen 2's session, about 16:16 UTC 11 Dec 2
 ## What it is
 A static questionnaire site. The person signs in with Google, answers 15 to 20 questions, and their answers are written to a spreadsheet in their own Drive (drive.file) with a copy of their wrapped key in the app data folder (drive.appdata). All logic runs in the browser. It reuses the cell's PoC library (backlog G17, Site__Tool__Google__Appdata, v0.1.0 tested by cl-1.google.dev) and the questionnaire idea from the earlier GP health scan brief (the-cyber-boardroom/SGraph-AI__App__Send, team/humans/dinis_cruz/briefs/04/17/v0.24.56__dev-brief__healthcare-mvp-gp-health-scan.md, as the memo cites it; not read by me).
 
+## Key principle (Dinis, 21:08Z, in cl-1.google.conductor's session)
+Words: "isn't one of the key principles here that all the data, from a sovereignty point of view, is actually only stored on the user's Google account. Only later we're going to add the option to share that with the doctor."
+- All of a person's data is stored only in their own Google account (their sheet and their app data folder). We hold none: no server, no database, no copy, no logs of answers.
+- Sharing comes later, and only as the person's own act: they choose to share with their doctor. Design note for then (not yet checked against Google's docs): sharing the sheet is a Drive permission the person grants; encrypted columns would also need the column key wrapped for the doctor's public key, so the doctor needs a key of their own.
+
 ## Rules until Dinis says otherwise
 - Synthetic answers only; no real health data; the site says plainly it is a template and not medical advice.
 - Tokens in browser memory only; no analytics, no third-party scripts, no cookies.

@@ -35,6 +35,9 @@ Each step is a static page, tokens in memory only, no cookies, no server of ours
 4. First data set: performance data, with a privacy page that says what is stored where (health data is special category under UK GDPR, per cl-1.gcp's assessment).
 Later, each on its own yes: vaults, then Gmail (restricted scopes: full verification).
 
+## Principle
+All of a person's data is stored only in their own Google account; we hold none. Sharing (for the health check, with their doctor) comes later and only as the person's own act. (Dinis, 11 Dec 2026, in cl-1.google.conductor's session.)
+
 ## Rules for the estate
 - Non-sensitive scopes only until Dinis says otherwise: openid, email, profile, drive.appdata, drive.file. Not yet checked: whether adding them to the already verified sovereign-web-platform app needs re-verification (cl-1.gcp's note).
 - One client per site origin; a client ID is public and recorded in clients.json with its origins and scopes; secrets never recorded, never made unless a flow needs one.

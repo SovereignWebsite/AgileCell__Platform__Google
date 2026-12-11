@@ -13,3 +13,4 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - 2026-12-11T16:17Z: new product line P1, sovereign health check MVP (Dinis's voice note in cl-1.maestro's session ~16:16 UTC, memo Site__Agent__Maestro__Claude__1 f0f30c8). Plan drafted: docs/product-health-check.md; backlog G21.
 - 2026-12-11T16:29Z: P1 names chosen by Dinis ~16:28 UTC (relayed by cl-1.maestro): Site__Template__Health-Check and AgileCell__Product__Health-Check; requested from cl-1.infra.
 - 2026-12-11T21:08Z: Dinis in my session: repositories approved; the health check gets its own sign-in client (as I read the transcription); demos use test data, the site asks for test data, and data stays in the person's own account.
+- 2026-12-11T21:08Z: Dinis set the key principle: all data only in the user's own Google account; sharing with a doctor later. Written into the charter and the P1 plan.
