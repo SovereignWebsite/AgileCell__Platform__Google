@@ -99,6 +99,11 @@
       "id": "G19",
       "column": "doing",
       "what": "Drive tool: token in IndexedDB, move to memory only (cl-1.google.tools)"
+    },
+    {
+      "id": "G20",
+      "column": "todo",
+      "what": "Drive API v0.1.0/v0.2.0 include_granted_scopes: mark deprecated (cl-1.google.tools)"
     }
   ]
 }

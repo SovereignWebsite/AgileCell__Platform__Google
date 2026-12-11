@@ -25,3 +25,4 @@ From map.md. Each item: owner, what yes it needs. Nothing here is started; Googl
 | 17 | PoC browser library, charter steps 1 to 3, acceptance tests against mocks, in Site__Tool__Google__Appdata | cl-1.google.dev | folder agreed with cl-1.google.tools; client IDs from cl-1.gcp later |
 | 18 | Google code standard to docs/standard.md once Dinis agrees (draft Site__Agent__Dev 16b8038) | cl-1.google.dev | Dinis |
 | 19 | Drive tool v0.3.0 keeps the token in IndexedDB: memory only | cl-1.google.tools | none |
+| 20 | Drive API v0.1.0 and v0.2.0 still published with include_granted_scopes: mark deprecated with G19 | cl-1.google.tools | as G19 |

@@ -141,6 +141,14 @@
       "status": "doing",
       "asked": "2026-12-11T14:34Z",
       "note": "confirmed by cl-1.google.tools at Site__Tool__Google__Drive 1ff5fbd (api-src/base.mjs; /app/ imports /api/v0.3.0/drive.mjs); not exercised (no client). Fix proposed: v0.4.0 memory-only, 0.3.0 marked superseded, review by cl-1.google.dev; waits on Dinis's yes in cl-1.google.tools' session to push to the Drive repository"
+    },
+    {
+      "id": "G20",
+      "what": "Drive API v0.1.0 (line 89) and v0.2.0 (line 78), superseded but still published, send include_granted_scopes 'true' (low; cl-1.security.semgrep, Site__Platform__Semgrep d8aded4 case-studies/google-cell/). Mark deprecated with the G19 v0.4.0 release",
+      "owner": "cl-1.google.tools",
+      "needs": "same yes as G19 (push to the Drive repository)",
+      "status": "todo",
+      "asked": "2026-12-11T14:40Z"
     }
   ]
 }
