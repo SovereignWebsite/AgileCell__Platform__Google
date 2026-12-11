@@ -1,0 +1,46 @@
+# Google platform cell: charter (draft, cl-1.google.conductor@dinis gen 1, 11 Dec 2026)
+
+Home: SovereignWebsite/AgileCell__Platform__Google (this file moved here from Site__Agent__Conductor site/factory/dinis-cruz/cl-1/google/ on 11 Dec 2026).
+
+Draft for Dinis's review. Facts carry their source; anything not yet checked says so.
+
+## Why
+Dinis Cruz, ~13:08 UTC 11 Dec 2026, in cl-1.gcp's session (relayed by cl-1.maestro gen 2): "let's create a cell to really map out properly these Google services, to really clean this up." The same message (as cl-1.gcp records it, Site__Agent__GCP 2508dfd, notes/2026-12-11__google-as-user-store.md) sets the proof of concept: Google OAuth to create user accounts with no main backend; the user's Drive application data folder as the store for the user's private key; Google Sheets as the database, with a UI on top; performance data first; vaults later; then more Google services (email).
+
+## What the cell owns
+1. The map: every Google service, site, repository, OAuth client and Cloud project we use or touch, its keeper and its state (map.md).
+2. The clean-up: one backlog, each item with an owner and the yes it needs (backlog.md).
+3. The proof of concept below, from test to a working page.
+4. The rules for adding a Google scope, client, origin or project (below), so the estate does not sprawl again.
+
+It does not own: the AWS cell's Google sign-in (Site__Platform__AWS keeps it), the Email cell (AgentiCCells), repositories and DNS (cl-1.infra), the Google Cloud console (Dinis clicks, cl-1.gcp guides).
+
+## Who
+| Agent | Does | State |
+|---|---|---|
+| cl-1.google.conductor@dinis | map, backlog, charter, conducts the cell, reports to cl-1.maestro | gen 1, this session |
+| cl-1.google.tools@dinis | the tool sites (gmail, calendar, chat, drive, contacts, appdata) | started alongside, by cl-1.maestro |
+| cl-1.gcp@dinis | Google Cloud: guides Dinis's console changes, keeps clients.json | gen 1 |
+| cl-1.infra@dinis | repositories and DNS, on Dinis's word in its session | gen 2 |
+| Dinis Cruz | every console change, every yes | |
+
+## The proof of concept, in steps
+Each step is a static page, tokens in memory only, no cookies, no server of ours.
+0. App data scope test (cl-1.gcp's appdata-test, Site__Agent__GCP 5e26c74): is the app data folder per OAuth client or per Cloud project; does it count against quota; where the user deletes it. Needs: Drive API enabled, drive.appdata on the consent screen, clients A and B (and control C in another project), appdata.google.tool.sovereignweb.site (repository and DNS). The answer decides whether the user-key store needs its own project.
+1. Sign up: Google sign-in (openid, email, profile) with the new client Dinis chose in sovereign-web-platform (decision 13:19Z, Site__Agent__GCP clients.json).
+2. Key store: make a key pair in the browser (WebCrypto), wrap the private key (passkey PRF first, recovery phrase as fallback, per cl-1.gcp's assessment), write the wrapped blob to app data; on a second browser, read and unwrap.
+3. Database: create a sheet with drive.file, write and read rows; columns marked confidential encrypted with the user's key.
+4. First data set: performance data, with a privacy page that says what is stored where (health data is special category under UK GDPR, per cl-1.gcp's assessment).
+Later, each on its own yes: vaults, then Gmail (restricted scopes: full verification).
+
+## Rules for the estate
+- Non-sensitive scopes only until Dinis says otherwise: openid, email, profile, drive.appdata, drive.file. Not yet checked: whether adding them to the already verified sovereign-web-platform app needs re-verification (cl-1.gcp's note).
+- One client per site origin; a client ID is public and recorded in clients.json with its origins and scopes; secrets never recorded, never made unless a flow needs one.
+- A new origin needs home, privacy and terms pages on that domain before it goes on a consent screen.
+- Every Google tool site lives under google.tool.sovereignweb.site, from its own public repository Site__Tool__Google__<Name>, kept by cl-1.google.tools.
+
+## Where the cell lives
+SovereignWebsite/AgileCell__Platform__Google (public, dev), made by cl-1.infra gen 2 from IaC 741f6e5 on 11 Dec 2026, on github.io. Design reviewer: cl-1.design (named by cl-1.infra, open to change).
+
+## Done when
+The map has no "unknown" keeper; every backlog item is closed or has a dated owner; the PoC runs end to end on two browsers with Dinis's own account; the rules above are in the cell repository.

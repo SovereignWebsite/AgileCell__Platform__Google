@@ -1,9 +1,120 @@
 {
   "backlog": [
     {
-      "id": "B1",
-      "what": "Write the brief: what the video says, for whom, and how long",
+      "id": "G1",
+      "what": "Cell repository SovereignWebsite/AgileCell__Platform__Google (public, dev); move map, backlog, charter there",
+      "owner": "cl-1.infra",
+      "needs": "Dinis's word in infra's session",
+      "status": "done",
+      "done": "IaC 741f6e5 (cl-1.infra gen 2): AgileCell__Platform__Google cd895bc"
+    },
+    {
+      "id": "G2",
+      "what": "appdata.google.tool.sovereignweb.site: repository Site__Tool__Google__AppData and DNS; move appdata-test there",
+      "owner": "cl-1.infra, then cl-1.google.tools",
+      "needs": "Dinis's word in infra's session",
+      "status": "doing",
+      "note": "Site__Tool__Google__Appdata b9e2d53 made (IaC 741f6e5); DNS and certificate pending; files to move from Site__Agent__GCP appdata-test"
+    },
+    {
+      "id": "G3",
+      "what": "App data test clients A and B in sovereign-web-platform, C in another project; Drive API on; drive.appdata on the consent screen",
+      "owner": "Dinis, guided by cl-1.gcp",
+      "needs": "Dinis's clicks",
       "status": "todo"
+    },
+    {
+      "id": "G4",
+      "what": "Check whether adding drive scopes to the verified sovereign-web-platform app needs re-verification",
+      "owner": "cl-1.gcp",
+      "needs": "none (reading Google's pages)",
+      "status": "todo"
+    },
+    {
+      "id": "G5",
+      "what": "Keepers: record cl-1.google.tools as keeper in the four tool repositories (agents.json, docs/keeper); close the stale hand-overs (a.drive to cl-3.drive, mail.dev.a to cl-2.mail.dev) with their owners",
+      "owner": "cl-1.google.tools",
+      "needs": "cl-1.maestro to confirm with cl-2 and cl-3 maestros",
+      "status": "doing",
+      "note": "cl-1.maestro asked the cl-2, b and cl-3 maestros, 11 Dec 14:30Z"
+    },
+    {
+      "id": "G6",
+      "what": "Chat: move the Chat client code from Site__Tool__Google__Drive to Site__Tool__Google__Chat",
+      "owner": "cl-1.google.tools",
+      "needs": "none beyond its lane",
+      "status": "todo"
+    },
+    {
+      "id": "G7",
+      "what": "Gmail: one home. Proposal: product in Site__Tool__Google__Gmail; AgileCell__Tool__Gmail and Site__Agent__Mail marked as records; the Email cell stays the live gateway until the tool has its own client",
+      "owner": "cl-1.google.conductor proposes",
+      "needs": "Dinis (via cl-1.decisions)",
+      "status": "todo"
+    },
+    {
+      "id": "G8",
+      "what": "Gmail tool client: reuse the RiskMandate Internal client (origin + redirect) or a new one",
+      "owner": "cl-1.gcp",
+      "needs": "Dinis",
+      "status": "todo"
+    },
+    {
+      "id": "G9",
+      "what": "Calendar: choose project and client; sensitive scopes need verification on an External app",
+      "owner": "cl-1.gcp",
+      "needs": "Dinis",
+      "status": "todo"
+    },
+    {
+      "id": "G10",
+      "what": "Google Maps site on sovereignwebsite.site, not sovereignweb.site: keep, move or retire",
+      "owner": "cl-1.google.tools proposes",
+      "needs": "Dinis",
+      "status": "todo"
+    },
+    {
+      "id": "G11",
+      "what": "YouTube (Site__Platform__YouTube): no keeper, no client; inside this cell or not",
+      "owner": "cl-1.google.conductor proposes",
+      "needs": "Dinis",
+      "status": "todo"
+    },
+    {
+      "id": "G12",
+      "what": "Unused aws-platform-sign client secret: delete or leave",
+      "owner": "Dinis, guided by cl-1.gcp",
+      "needs": "Dinis",
+      "status": "todo"
+    },
+    {
+      "id": "G13",
+      "what": "Safe Browsing review for email-cell.agenticcells.site (Dinis said \"later\", recorded)",
+      "owner": "Email cell keeper",
+      "needs": "Dinis",
+      "status": "todo"
+    },
+    {
+      "id": "G14",
+      "what": "Site__Agent__GCP site/CNAME is not a hostname; gcp.agents.sovereignweb.site does not resolve",
+      "owner": "cl-1.gcp, cl-1.infra",
+      "needs": "Dinis's word in infra's session if DNS",
+      "status": "todo"
+    },
+    {
+      "id": "G15",
+      "what": "Record the RiskMandate project id in clients.json",
+      "owner": "cl-1.gcp",
+      "needs": "Dinis (read in console)",
+      "status": "todo"
+    },
+    {
+      "id": "G16",
+      "what": "Contacts tool: no repository or DNS; only when there is a use for it",
+      "owner": "cl-1.google.tools proposes",
+      "needs": "Dinis",
+      "status": "todo",
+      "note": "Site__Tool__Google__Contacts 9604f8a made (IaC 741f6e5), on github.io"
     }
   ]
 }

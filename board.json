@@ -6,9 +6,84 @@
   ],
   "cards": [
     {
-      "id": "B1",
+      "id": "G1",
+      "column": "done",
+      "what": "Cell repository SovereignWebsite/AgileCell__Platform__Google (public, dev); move map, back"
+    },
+    {
+      "id": "G2",
+      "column": "doing",
+      "what": "appdata.google.tool.sovereignweb.site: repository Site__Tool__Google__AppData and DNS; mov"
+    },
+    {
+      "id": "G3",
       "column": "todo",
-      "what": "Write the brief"
+      "what": "App data test clients A and B in sovereign-web-platform, C in another project; Drive API o"
+    },
+    {
+      "id": "G4",
+      "column": "todo",
+      "what": "Check whether adding drive scopes to the verified sovereign-web-platform app needs re-veri"
+    },
+    {
+      "id": "G5",
+      "column": "doing",
+      "what": "Keepers: record cl-1.google.tools as keeper in the four tool repositories (agents.json, do"
+    },
+    {
+      "id": "G6",
+      "column": "todo",
+      "what": "Chat: move the Chat client code from Site__Tool__Google__Drive to Site__Tool__Google__Chat"
+    },
+    {
+      "id": "G7",
+      "column": "todo",
+      "what": "Gmail: one home. Proposal: product in Site__Tool__Google__Gmail; AgileCell__Tool__Gmail an"
+    },
+    {
+      "id": "G8",
+      "column": "todo",
+      "what": "Gmail tool client: reuse the RiskMandate Internal client (origin + redirect) or a new one"
+    },
+    {
+      "id": "G9",
+      "column": "todo",
+      "what": "Calendar: choose project and client; sensitive scopes need verification on an External app"
+    },
+    {
+      "id": "G10",
+      "column": "todo",
+      "what": "Google Maps site on sovereignwebsite.site, not sovereignweb.site: keep, move or retire"
+    },
+    {
+      "id": "G11",
+      "column": "todo",
+      "what": "YouTube (Site__Platform__YouTube): no keeper, no client; inside this cell or not"
+    },
+    {
+      "id": "G12",
+      "column": "todo",
+      "what": "Unused aws-platform-sign client secret: delete or leave"
+    },
+    {
+      "id": "G13",
+      "column": "todo",
+      "what": "Safe Browsing review for email-cell.agenticcells.site (Dinis said \"later\", recorded)"
+    },
+    {
+      "id": "G14",
+      "column": "todo",
+      "what": "Site__Agent__GCP site/CNAME is not a hostname; gcp.agents.sovereignweb.site does not resol"
+    },
+    {
+      "id": "G15",
+      "column": "todo",
+      "what": "Record the RiskMandate project id in clients.json"
+    },
+    {
+      "id": "G16",
+      "column": "todo",
+      "what": "Contacts tool: no repository or DNS; only when there is a use for it"
     }
   ]
 }
