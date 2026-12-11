@@ -89,6 +89,16 @@
       "id": "G17",
       "column": "doing",
       "what": "PoC browser library, charter steps 1 to 3 (cl-1.google.dev)"
+    },
+    {
+      "id": "G18",
+      "column": "doing",
+      "what": "Google code standard (cl-1.google.dev), for Dinis's agreement"
+    },
+    {
+      "id": "G19",
+      "column": "todo",
+      "what": "Drive tool: token in IndexedDB, move to memory only (cl-1.google.tools)"
     }
   ]
 }

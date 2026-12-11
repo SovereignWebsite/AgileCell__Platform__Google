@@ -123,6 +123,22 @@
       "needs": "folder agreed with cl-1.google.tools; client IDs from cl-1.gcp later",
       "status": "doing",
       "asked": "2026-12-11T14:33Z"
+    },
+    {
+      "id": "G18",
+      "what": "Google code standard (secure, API driven, to our specs, documented, easy to clone): Site__Agent__Dev 16b8038 google-dev/standard.md draft; to docs/standard.md once Dinis agrees",
+      "owner": "cl-1.google.dev",
+      "needs": "Dinis's agreement",
+      "status": "doing",
+      "asked": "2026-12-11T14:34Z"
+    },
+    {
+      "id": "G19",
+      "what": "Site__Tool__Google__Drive v0.3.0 keeps the access token AES-GCM encrypted in IndexedDB, not in memory only (finding by cl-1.google.dev)",
+      "owner": "cl-1.google.tools",
+      "needs": "none beyond its lane; review by cl-1.google.dev",
+      "status": "todo",
+      "asked": "2026-12-11T14:34Z"
     }
   ]
 }

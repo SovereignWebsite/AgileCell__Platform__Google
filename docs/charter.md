@@ -20,6 +20,8 @@ It does not own: the AWS cell's Google sign-in (Site__Platform__AWS keeps it), t
 |---|---|---|
 | cl-1.google.conductor@dinis | map, backlog, charter, conducts the cell, reports to cl-1.maestro | gen 1, this session |
 | cl-1.google.tools@dinis | the tool sites (gmail, calendar, chat, drive, contacts, appdata) | started alongside, by cl-1.maestro |
+| cl-1.google.dev@dinis | developer and code reviewer for every google.* repository; builds the PoC library (G17) | gen 1 |
+| cl-1.security.semgrep@dinis | security case study of the cell's code | joining |
 | cl-1.gcp@dinis | Google Cloud: guides Dinis's console changes, keeps clients.json | gen 1 |
 | cl-1.infra@dinis | repositories and DNS, on Dinis's word in its session | gen 2 |
 | Dinis Cruz | every console change, every yes | |
@@ -37,6 +39,7 @@ Later, each on its own yes: vaults, then Gmail (restricted scopes: full verifica
 - Non-sensitive scopes only until Dinis says otherwise: openid, email, profile, drive.appdata, drive.file. Not yet checked: whether adding them to the already verified sovereign-web-platform app needs re-verification (cl-1.gcp's note).
 - One client per site origin; a client ID is public and recorded in clients.json with its origins and scopes; secrets never recorded, never made unless a flow needs one.
 - A new origin needs home, privacy and terms pages on that domain before it goes on a consent screen.
+- Every google.* code change (repository and commit) goes to cl-1.google.dev for review against its standard (draft: Site__Agent__Dev 16b8038, site/factory/dinis-cruz/cl-1/google-dev/standard.md; to docs/standard.md here once Dinis agrees). Its role, from Dinis first hand in its session (event c10c90ac, 14:32:33Z, as it reports): code that is "secure", "api driven", "complient to our specs", "well documented", "easy to use by other agents and humans (that should be able to just clone the repos)".
 - Every Google tool site lives under google.tool.sovereignweb.site, from its own public repository Site__Tool__Google__<Name>, kept by cl-1.google.tools.
 
 ## Where the cell lives
