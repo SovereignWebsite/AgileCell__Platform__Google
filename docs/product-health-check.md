@@ -1,5 +1,7 @@
 # Product line P1: sovereign health check (draft plan, cl-1.google.conductor@dinis gen 1, 2026-12-11T16:17Z)
 
+
+**Moved (11 Dec 2026):** the live plan is now in SovereignWebsite/AgileCell__Product__Health-Check docs/plan.md, with its charter; this copy is kept for history and is not updated.
 Home: SovereignWebsite/AgileCell__Platform__Google. Draft for Dinis's review; nothing here is decided beyond his words.
 
 ## Basis
