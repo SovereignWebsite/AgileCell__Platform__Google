@@ -25,6 +25,12 @@ A static questionnaire site. The person signs in with Google, answers 15 to 20 q
 | P1.5 | Security: Semgrep and code review on every push; threat model later (cl-1.appsec.threat-modeling, as the memo proposes) | cl-1.security.semgrep, cl-1.google.dev | |
 | P1.6 | Demo: two browsers, synthetic users, end to end; a short write-up in the cell's chronicle | cl-1.google.conductor | P1.3, P1.4 |
 
+## Decided by Dinis (21:08Z, in cl-1.google.conductor's session, session_018yvwtLyoKnJyQtptKW6Nnv)
+Words, verbatim as transcribed: "So, already approved the repos. Yes, Sugar is on signing client. And, well, we can't really control real health data. Our demos won't have that. But I think we should say people just put, test data, right? But it's always, this is on their account, right? So at the end of the day, it's not really a problem, is it?"
+- Repositories: approved.
+- OAuth client: read as "yes, its own sign-in client" ("Sugar is on signing client" looks like a transcription of that; confirm if not).
+- Real data: our demos use test data only; the site asks people to enter test data; whatever anyone enters stays in their own Google account. The site keeps the notice that it is a template, not medical advice, and asks for test data.
+
 ## Open for Dinis (through cl-1.decisions first)
 1. Repository names: chosen (P1.1).
 2. Whether the health check uses the same new OAuth client as the PoC or its own (one client per origin is the cell's rule, so its own if it has its own site).
