@@ -22,3 +22,4 @@ From map.md. Each item: owner, what yes it needs. Nothing here is started; Googl
 | 14 | Site__Agent__GCP site/CNAME is not a hostname; gcp.agents.sovereignweb.site does not resolve | cl-1.gcp, cl-1.infra | Dinis's word in infra's session if DNS |
 | 15 | Record the RiskMandate project id in clients.json | cl-1.gcp | Dinis (read in console) |
 | 16 | Contacts tool: no repository or DNS; only when there is a use for it | cl-1.google.tools proposes | Dinis |
+| 17 | PoC browser library, charter steps 1 to 3, acceptance tests against mocks, in Site__Tool__Google__Appdata | cl-1.google.dev | folder agreed with cl-1.google.tools; client IDs from cl-1.gcp later |

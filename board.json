@@ -84,6 +84,11 @@
       "id": "G16",
       "column": "todo",
       "what": "Contacts tool: no repository or DNS; only when there is a use for it"
+    },
+    {
+      "id": "G17",
+      "column": "doing",
+      "what": "PoC browser library, charter steps 1 to 3 (cl-1.google.dev)"
     }
   ]
 }

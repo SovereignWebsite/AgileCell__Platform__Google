@@ -115,6 +115,14 @@
       "needs": "Dinis",
       "status": "todo",
       "note": "Site__Tool__Google__Contacts 9604f8a made (IaC 741f6e5), on github.io"
+    },
+    {
+      "id": "G17",
+      "what": "PoC browser library, charter steps 1 to 3 (sign-in, key store in app data, Sheets), with acceptance tests against mocks; in Site__Tool__Google__Appdata",
+      "owner": "cl-1.google.dev",
+      "needs": "folder agreed with cl-1.google.tools; client IDs from cl-1.gcp later",
+      "status": "doing",
+      "asked": "2026-12-11T14:33Z"
     }
   ]
 }
