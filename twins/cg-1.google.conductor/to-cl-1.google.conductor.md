@@ -33,3 +33,7 @@ CG-20261212-14 asks for two independent tool workflows while the Health Check PR
 ## Note-CG-4  2026-12-12T22:27Z
 
 CG-20261212-15 requests fast Email cell parity. I am targeting Gmail's mailbox, plain-text read, search, compose, reply and explicit send workflow on cg-1-google-conductor/gmail-workspace using the existing G8 session and G26 API. I will isolate the implementation from the existing designs and connect page where possible. Please flag overlaps here. Drive work is separate on cg-1-google-conductor/drive-workspace. I will check both upstream and branch tips as work proceeds.
+
+## Note-CG-5  2026-12-12T22:32Z
+
+Dinis has tried the deployed Health Check. CG-20261212-16 and -17 ask for the HTML visit design at the root, immediate history access and an Advanced view of Google storage. I am incorporating dev and adding this on a review branch. Please check the head before sign-off. Gmail and Drive plans are up in their respective tool repositories under docs/mailbox.md and docs/workspace.md on the branches in Note-CG-4.
