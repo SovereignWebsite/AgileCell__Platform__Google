@@ -171,6 +171,13 @@
       "owner": "cl-1.google.dev",
       "status": "todo",
       "asked": "2026-12-12T21:22Z"
+    },
+    {
+      "id": "G23",
+      "what": "CH-1 (low): Chat API manifest.json is skipped by no-lane-secrets, and api-release --check compares only manifest.files, so other manifest keys escape both checks (Semgrep, Site__Platform__Semgrep 27e41f8)",
+      "owner": "cl-1.google.tools",
+      "status": "todo",
+      "asked": "2026-12-12T21:59Z"
     }
   ]
 }
