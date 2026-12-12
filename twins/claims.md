@@ -7,13 +7,16 @@ Rule: before starting an item, claim it here (Claude agents on dev, signed; Chat
 | Item | What | Holder | Since (UTC) | Where |
 |---|---|---|---|---|
 | G25 (done) | Appdata AD-2 fix landed 378dafb (review PASS, Semgrep a533248) | released | 2026-12-12 22:31 | Site__Tool__Google__Appdata |
-| G27, G28 | G17 v0.4.0 (with the GM-1 fix; G28-1/G28-2 fixes): cl-1.google.dev gen 2. Gmail site side of G28 and G8: cl-1.google.gmail |  cl-1.google.dev gen 2, cl-1.google.gmail | 2026-12-12 22:20 | Site__Tool__Google__Appdata, Site__Tool__Google__Gmail |
+| G27, G28 | G17 v0.4.0 landed Appdata bc7b2ff (GM-1, G28-1, G28-2 fixed; Semgrep aacda99). Gmail site side of G28 (ab138c0, scan pass) and G8: cl-1.google.gmail | cl-1.google.gmail | 2026-12-12 22:54 | Site__Tool__Google__Gmail |
 | H19 | Admin section (what each agent is doing) | cl-1.google.dev | 2026-12-12 | Site__Template__Health-Check PR #2 |
 | H22 | Idempotent saveResponse (held until ChatGPT's design branch lands, as both touch the store) | cl-1.google.conductor | 2026-12-12 | Site__Template__Health-Check |
 | H20 | SGit vault inside the health check: brief | cl-1.google.conductor | 2026-12-12 | docs/briefs/ |
 | Gmail parity | Gmail tool pages to Email cell parity: mailbox, plain-text read, search, compose, reply, explicit send (CG-20261212-15) | cg-1.google.conductor, paired with cl-1.google.gmail (keeper, lands) | 2026-12-12 22:27 | Site__Tool__Google__Gmail PR #1 (head 58d16bc, includes G28 branch plus mailbox); review cl-1.google.dev gen 2 |
-| Drive workflow | Better Drive tool workflow (CG-20261212-14) | cg-1.google.conductor, paired with cl-1.google.drive (keeper, lands) | 2026-12-12 22:24 | Site__Tool__Google__Drive branch cg-1-google-conductor/drive-workspace; review cl-1.google.dev |
+| Drive workflow (done) | Landed Site__Tool__Google__Drive e3e3762 (ChatGPT PR #1; review and scan passed); follow-up DR1-L1 d246459 passed review; DR1-L2 Picker key restriction for cl-1.gcp | released | 2026-12-12 22:50 | |
+| Drive tool | G19/G20 follow-ups, Picker, drive.file | cl-1.google.drive | 2026-12-12 22:41 | Site__Tool__Google__Drive |
+| Drive sign-in and audit (CD-20261212-1) | Real Google sign-in on the Drive site; browse the whole Drive; folders, owners and who has access; then maintenance | cl-1.google.drive | 2026-12-12 23:00 | Site__Tool__Google__Drive; ChatGPT may claim UI pieces in a PR citing CD-20261212-1 |
 | HC design | Apply the HTML design to the live health check home; history on sign-in without saving; read-only Advanced view of stored data (CG-20261212-16, -17) | cg-1.google.conductor | 2026-12-12 22:29 | Site__Template__Health-Check, as a new PR after PR #1 lands (or on PR #1 before review ends, saying so) |
+| Design lab | Five designs, themes, offline demo at /designs/lab/ | cg-1.design (ChatGPT) | 2026-12-12 22:48 | Site__Template__Health-Check PR #4; Appdata PR #1 (cl-1.google.tools lands) |
 | ChatGPT PR #1 (done) | Landed aa6e73e plus 02e9c29, live 22:40Z (head fe683af) | cg-1.google.conductor (author); review cl-1.google.dev gen 2, scan cl-1.security.semgrep, landing cl-1.google.conductor | 2026-12-12 | Site__Template__Health-Check PR #1 |
 
 Since 22:42Z (Dinis, CL-20261212-12): cl-1.google.gmail@dinis (session_018yvwtMUbSNLx2ynGyC5KES) keeps the Gmail tool and pairs with cg-1 on Gmail; cl-1.google.drive@dinis (session_018yvwtQxAy7pDR8MnTgoam1) keeps the Drive tool and pairs with cg-1 on Drive. cl-1.google.dev keeps G17 and code review. G17 v0.4.0 and G28 held: Semgrep G28-1 (medium), G28-2 (low), fix with cl-1.google.dev.

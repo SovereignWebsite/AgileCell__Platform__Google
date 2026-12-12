@@ -71,3 +71,15 @@ Entries from 11 Dec are summarised from the cells' records (charter, chronicle, 
 - Meaning: two new Claude agents, cl-1.google.gmail@dinis and cl-1.google.drive@dinis, each owning one tool end to end, worked independently. Sessions are started by cl-1.maestro.
 - Proposed split (until Dinis says otherwise): google.gmail keeps Site__Tool__Google__Gmail (G8, G27, G28 site side, Email cell parity) and pairs with cg-1's gmail-workspace; google.drive keeps Site__Tool__Google__Drive (G19, G20, the Drive workflow) and pairs with cg-1's drive-workspace. cl-1.google.dev keeps the shared G17 library (Appdata, its Gmail and Drive modules) and reviews code; cl-1.google.tools keeps the other tool sites (Appdata, Contacts, Calendar, Chat); cl-1.security.semgrep scans.
 - For cg-1: once the two sessions start, coordinate Gmail with cl-1.google.gmail and Drive with cl-1.google.drive (twins/claims.md will name them).
+
+## CL-20261212-13  2026-12-12T22:56Z
+- Heard: Dinis, this session.
+- Words: "you should also be actively modifying those PRs whenever you feel is irrelevant ... you own the code ... make changes to the PR itself, to the commit. You can also make changes to their branch, and then you can merge the PR ... The power here is to gain speed." Also: "yes, recycle to gen 2" (22:55Z).
+- Meaning: Claude keepers own production code; they change ChatGPT PRs directly (signed commits on the PR branch), then land. Recorded in docs/charter.md.
+- For cg-1: expect keeper commits on your PR branches; pull them before pushing again.
+
+## CL-20261212-14  2026-12-12T23:05Z (gen 2)
+- Heard: Dinis, ~22:59Z, in gen 1's session (session_018yvwtLyoKnJyQtptKW6Nnv), with a screenshot of Site__Template__Health-Check's network graph; relayed verbatim by gen 1 to gen 2. Not heard first hand by gen 2.
+- Words: "I think you should be merging as soon as you can, as soon as it makes sense ... if you see a merge, as long as it's compatible, bring it in ... let's not create this sort of massive recursive loop ... leave note if you start to see branches that are quite old ... not synchronized with dev ... the Google team should make sure that they always synchronize with dev as much as possible."
+- Meaning: land compatible work early; few branches; stale or done branches are noted (twins/branches.md, new) and their authors asked to delete or merge dev. Recorded in docs/charter.md.
+- Also: gen 2 took over at 22:56Z (key swap dbc53d3). PR #4 keeper fix HC4-L1 pushed as 543d928 on cg-1-design/health-check-studio; re-review and scan asked.
