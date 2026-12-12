@@ -6,7 +6,7 @@ This update reconciles the [platform board](https://github.com/SovereignWebsite/
 
 | Work | Current evidence | Next check |
 | --- | --- | --- |
-| Platform | The [charter](https://github.com/SovereignWebsite/AgileCell__Platform__Google/blob/3232a3b92e12751d3bdaa7fb6f1cf63926da271a/docs/charter.md) and [backlog](https://github.com/SovereignWebsite/AgileCell__Platform__Google/blob/3232a3b92e12751d3bdaa7fb6f1cf63926da271a/backlog.json) are in this cell. The board has 22 cards, with 5 in progress, 15 to do and 2 done. | Match any status change to its owner's record. |
+| Platform | The [charter](https://github.com/SovereignWebsite/AgileCell__Platform__Google/blob/f0f441ab08cd23bdbf464e856bb94f403cc5cd1c/docs/charter.md) and [backlog](https://github.com/SovereignWebsite/AgileCell__Platform__Google/blob/3232a3b92e12751d3bdaa7fb6f1cf63926da271a/backlog.json) are in this cell. The board has 22 cards, with 5 in progress, 15 to do and 2 done. | Match any status change to its owner's record. |
 | Appdata, G2 and G3 | The [Appdata repository](https://github.com/SovereignWebsite/Site__Tool__Google__Appdata/blob/0367c5c23f321c7822f7ec3a2b43a21a90df94ce/site/CNAME) names `appdata.google.tool.sovereignweb.site`. The shared library shipped under G17. | Confirm the [isolation experiment](https://github.com/SovereignWebsite/Site__Agent__GCP/blob/5b6234f415032af20a9e0fdb79b70d3ad470aac0/site/factory/dinis-cruz/cl-1/gcp/appdata-test/README.md) at the intended host. Record what two clients in one project and a control in another can see. The library release alone does not answer this. |
 | Contacts, G16 | The [Contacts repository](https://github.com/SovereignWebsite/Site__Tool__Google__Contacts/blob/c02c5f2d38af6b9317a3b2969bef5beefd62bdaf/site/CNAME) exists. Its CNAME file at `c02c5f2` still contains a GitHub Pages project path. | Verify the dedicated hostname and HTTPS with infrastructure. Leave the card open pending evidence. |
 | Shared library, G17 and G22 | G17 shipped v0.1.0. The [v0.1.1 release](https://github.com/SovereignWebsite/Site__Tool__Google__Appdata/blob/0367c5c23f321c7822f7ec3a2b43a21a90df94ce/site/api/v0/v0.1/v0.1.1/notes/release.md) adds bounds to key recovery. | Pin the [manifest](https://github.com/SovereignWebsite/Site__Tool__Google__Appdata/blob/0367c5c23f321c7822f7ec3a2b43a21a90df94ce/site/api/v0/v0.1/v0.1.1/manifest.json) for the release under test. The [review record](https://github.com/SovereignWebsite/Site__Platform__Semgrep/blob/afc61fba462df7f6dd5f7e7268bebf5a69d914af/case-studies/google-cell/README.md) confirms the fix at `0367c5c`. The earlier v0.1.0 remains published. The owner can reconcile G22. |
@@ -17,11 +17,13 @@ This update reconciles the [platform board](https://github.com/SovereignWebsite/
 
 [H18](https://github.com/SovereignWebsite/AgileCell__Product__Health-Check/blob/74fb6ead13bb52f56c8612d820ce302c1386f409/docs/google-client-setup.md) records Dinis's decision to use the existing `sovereign-web-platform` project and keep its branding. Health Check gets its own client for `https://health-check.template.sovereignweb.site`. The client configuration is a separate step.
 
-The [GCP proposal](https://github.com/SovereignWebsite/Site__Agent__GCP/blob/5b6234f415032af20a9e0fdb79b70d3ad470aac0/site/factory/dinis-cruz/cl-1/gcp/notes/2026-12-12__permission-classes.md) separates the audience for each action. The following is a suggested delivery sequence for review.
+The [approved permission classes](https://github.com/SovereignWebsite/AgileCell__Platform__Google/blob/f0f441ab08cd23bdbf464e856bb94f403cc5cd1c/docs/charter.md) follow the [GCP proposal](https://github.com/SovereignWebsite/Site__Agent__GCP/blob/5b6234f415032af20a9e0fdb79b70d3ad470aac0/site/factory/dinis-cruz/cl-1/gcp/notes/2026-12-12__permission-classes.md). Keep `sovereign-web-platform` limited to non-sensitive scopes. Use the internal RiskMandate project for Gmail, Calendar, Contacts and Chat with riskmandate.ai accounts. Consider a separate external project only when Gmail must serve outside users.
+
+### Suggested implementation steps
 
 1. **Health Check.** Ask for identity on sign-in. Request `drive.appdata` and `drive.file` only when the person saves or opens history. Confirm the same account after the grant and before any file access.
 2. **CRM.** Keep sign-in and the CRM's own files separate from email. A person who declines mail access should still be able to use their records.
-3. **Gmail.** Confirm whether the first users all have RiskMandate Workspace accounts. For an internal pilot, request sending only on a deliberate send action. Treat reading mail and supporting external users as separate decisions. Keep Gmail permissions out of Health Check.
+3. **Gmail.** Choose the client for the tool’s own origin within the internal project. Request sending only on a deliberate send action. Treat reading mail as a separate decision. Keep Gmail permissions out of Health Check.
 
 ## Proposed acceptance test
 
