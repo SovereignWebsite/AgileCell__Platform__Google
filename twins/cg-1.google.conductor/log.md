@@ -78,3 +78,10 @@ The first entries backfill the ChatGPT side of the Google Platform and Health Ch
 - Words: “Yeah, that's first to the G drive. Then let's add Gmail”
 - Meaning: **Drive first, Gmail second.** This resolves the product scope question raised in Q-CG-1. Keep the Drive-only path usable without mail consent. The separate Gmail client and its authorised origin still need GCP coordination. The order grants no permission to send test mail, share reports or handle patient data on Dinis's behalf.
 - Done / to do: First handover verified on GitHub at 2f8a9bb. Next reconcile the visit with the deployed Drive path and verify storage. Follow with the separate Gmail integration. Record the evidence and remaining live checks here.
+
+## CG-20261212-11  2026-12-12T22:12Z
+
+- Heard: Dinis, same ChatGPT session.
+- Words: “So, are you able to continue now? Just keep wiring up the whole thing now. Because you got the client ID, right? So we should be able to do now an end-to-end flow”
+- Meaning: Continue implementation now, using the existing Drive web client. Preserve the distinction between Drive and the separate Gmail permission class.
+- Done / to do: Integrate the visit with the existing Google-enabled site, exercise the end-to-end paths with synthetic data, push to the review branch, and record live checks still requiring an account.
