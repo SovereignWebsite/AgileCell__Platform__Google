@@ -44,7 +44,8 @@
       "what": "Chat: move the Chat client code from Site__Tool__Google__Drive to Site__Tool__Google__Chat",
       "owner": "cl-1.google.tools",
       "needs": "none beyond its lane",
-      "status": "todo"
+      "status": "doing",
+      "note": "Chat v0.2.0 in review on Site__Tool__Google__Chat branch google-tools/chat-v0.2.0 (423a859)"
     },
     {
       "id": "G7",
@@ -140,17 +141,19 @@
       "what": "Site__Tool__Google__Drive v0.3.0 keeps the access token AES-GCM encrypted in IndexedDB, not in memory only (finding by cl-1.google.dev)",
       "owner": "cl-1.google.tools",
       "needs": "none beyond its lane; review by cl-1.google.dev",
-      "status": "doing",
+      "status": "done",
       "asked": "2026-12-11T14:34Z",
-      "note": "Drive v0.4.0 memory-only on branch google-tools/drive-v0.4.0 (21b1657), with cl-1.google.dev for review"
+      "note": "Drive v0.4.0 memory-only on branch google-tools/drive-v0.4.0 (21b1657), with cl-1.google.dev for review",
+      "done": "Drive API v0.4.0, tokens memory only: Site__Tool__Google__Drive 21b1657 (review Site__Agent__Dev 0840555; scan Site__Platform__Semgrep eeead20; gate.sh verify OK); live 21:51Z"
     },
     {
       "id": "G20",
       "what": "Drive API v0.1.0 (line 89) and v0.2.0 (line 78), superseded but still published, send include_granted_scopes 'true' (low; cl-1.security.semgrep, Site__Platform__Semgrep d8aded4 case-studies/google-cell/). Mark deprecated with the G19 v0.4.0 release",
       "owner": "cl-1.google.tools",
       "needs": "same yes as G19 (push to the Drive repository)",
-      "status": "todo",
-      "asked": "2026-12-11T14:40Z"
+      "status": "done",
+      "asked": "2026-12-11T14:40Z",
+      "done": "closed by v0.4.0 superseded notices (Semgrep eeead20)"
     },
     {
       "id": "G21",

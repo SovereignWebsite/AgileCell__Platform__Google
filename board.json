@@ -32,7 +32,7 @@
     },
     {
       "id": "G6",
-      "column": "todo",
+      "column": "doing",
       "what": "Chat: move the Chat client code from Site__Tool__Google__Drive to Site__Tool__Google__Chat"
     },
     {
@@ -97,12 +97,12 @@
     },
     {
       "id": "G19",
-      "column": "doing",
+      "column": "done",
       "what": "Site__Tool__Google__Drive v0.3.0 keeps the access token AES-GCM encrypted in IndexedDB, no"
     },
     {
       "id": "G20",
-      "column": "todo",
+      "column": "done",
       "what": "Drive API v0.1.0 (line 89) and v0.2.0 (line 78), superseded but still published, send incl"
     },
     {
