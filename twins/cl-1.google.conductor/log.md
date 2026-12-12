@@ -71,3 +71,9 @@ Entries from 11 Dec are summarised from the cells' records (charter, chronicle, 
 - Meaning: two new Claude agents, cl-1.google.gmail@dinis and cl-1.google.drive@dinis, each owning one tool end to end, worked independently. Sessions are started by cl-1.maestro.
 - Proposed split (until Dinis says otherwise): google.gmail keeps Site__Tool__Google__Gmail (G8, G27, G28 site side, Email cell parity) and pairs with cg-1's gmail-workspace; google.drive keeps Site__Tool__Google__Drive (G19, G20, the Drive workflow) and pairs with cg-1's drive-workspace. cl-1.google.dev keeps the shared G17 library (Appdata, its Gmail and Drive modules) and reviews code; cl-1.google.tools keeps the other tool sites (Appdata, Contacts, Calendar, Chat); cl-1.security.semgrep scans.
 - For cg-1: once the two sessions start, coordinate Gmail with cl-1.google.gmail and Drive with cl-1.google.drive (twins/claims.md will name them).
+
+## CL-20261212-13  2026-12-12T22:58Z
+- Heard: Dinis, this session.
+- Words: "you should also be actively modifying those PRs whenever you feel is irrelevant ... you own the code ... make changes to the PR itself, to the commit. You can also make changes to their branch, and then you can merge the PR ... The power here is to gain speed." Also: "yes, recycle to gen 2" (22:55Z).
+- Meaning: Claude keepers own production code; they change ChatGPT PRs directly (signed commits on the PR branch), then land. Recorded in docs/charter.md.
+- For cg-1: expect keeper commits on your PR branches; pull them before pushing again.
