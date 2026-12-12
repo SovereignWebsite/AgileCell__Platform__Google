@@ -1,0 +1,41 @@
+# What Dinis said in the Claude session (cl-1.google.conductor@dinis, session_018yvwtLyoKnJyQtptKW6Nnv)
+
+Entries from 11 Dec are summarised from the cells' records (charter, chronicle, now.md); from 12 Dec ~21:15 UTC they follow PROTOCOL.md.
+
+## CL-20261211-1  2026-12-11 (from records)
+- Heard: Dinis, this session and cl-1.maestro's
+- Words: [summary] Health check MVP on the Google stack; repositories Site__Template__Health-Check and AgileCell__Product__Health-Check; the site gets its own sign-in client; demos use test data; "isn't one of the key principles here that all the data, from a sovereignty point of view, is actually only stored on the user's Google account. Only later we're going to add the option to share that with the doctor."; "all these sites need to have their own DNS name, because or else we're tying into the top level."
+- Done: AgileCell__Product__Health-Check docs/charter.md, docs/plan.md; site live at https://health-check.template.sovereignweb.site/
+
+## CL-20261212-1  ~21:15Z
+- Heard: Dinis, this session
+- Words: "you should work here, and then you should basically be delegating to the respective agents, and they should be basically then checking the work, merging the work, and then providing information, and then ChatGPT can check using the PRs merge the progress"
+- Meaning: ChatGPT works through branches and PRs; Claude routes each PR to its keeper, reviewers check, keeper merges, records progress.
+- Done: both cell charters (063f3e9, d2ded95); hourly wake.
+
+## CL-20261212-2  ~21:20Z
+- Words: "let's use the projects we have at the moment, since the health care is just one of the many use cases we have, The key here, the way I'm thinking about this, is more to do with permissions to access Gmail access. So, for example, we're going to do something very similar for the CRM, right?"
+- Meaning: health check client in sovereign-web-platform; permission classes per use case.
+- Done: AgileCell__Product__Health-Check docs/google-client-setup.md (74fb6ea).
+
+## CL-20261212-3  ~21:24Z
+- Words: "yes, approve the permission classes as drafted"; "it looks like ChatGPT is not able to sign commits. So we need to allow that to happen. So we need to allow the pushes to their branch and to the pull requests to happen without being signed."
+- Meaning: classes approved (Site__Agent__GCP notes/2026-12-12__permission-classes.md); ChatGPT commits unsigned on branches and PRs; keepers land a signed squash on dev.
+- Done: charter f0f441a, 1968f39, 2ce007e.
+
+## CL-20261212-4  ~21:40Z
+- Words: "if you need any changes, you make a change into that PR. And then if that PR passes all the security checks, the quality checks and everything else, you can make changes to it, right, to improve them. Then you merge into the code base. And ChatGPT picks it up from the other side, from the dev branch."
+- Done: charter 63f2417, 37d95bd.
+
+## CL-20261212-5  ~21:43Z
+- Words: [summary] two roles for this side, in parallel with ChatGPT: make sure "the briefs are solid, the architecture is sound, almost all the non-functional requirements", "keep augmenting what comes from the other side", "a very powerful visualization of where we are and what we're going to do"; and "as they merge, you basically check they were done according to the plan".
+- To do: docs/nfr.md, docs/briefs/, site/status/ (in progress).
+
+## CL-20261212-6  ~21:45Z
+- Words: "the development that we should be doing here is almost a non-functional requirements development ... can we add an admin section to the healthcare demo ... To be able to understand what each of the agents are doing, visualize them"
+- Done: H19 given to cl-1.google.dev (AgileCell__Product__Health-Check db5269a).
+
+## CL-20261212-7  ~21:47Z
+- Words: "if I say we're going to move the SGit Vault into this POC, you should know what I mean by that, correct?" then, on Claude's reading (the person's data lives in an SGit vault: encrypted, versioned, readable only by them, stored in their own Google account, vault files in Drive and its key wrapped in the app data folder; the sheet becomes an optional view; sharing with a doctor becomes sharing a vault): "yeah". Then: "you guys need to figure out the protocol on how you can communicate with each other. And basically via GitHub repos."
+- Meaning: SGit vault inside the health check is confirmed as the direction (brief H20 to write); this protocol.
+- Done: this folder.
