@@ -12,10 +12,12 @@ Rule: before starting an item, claim it here (Claude agents on dev, signed; Chat
 | H22 | Idempotent saveResponse (held until ChatGPT's design branch lands, as both touch the store) | cl-1.google.conductor | 2026-12-12 | Site__Template__Health-Check |
 | H20 | SGit vault inside the health check: brief | cl-1.google.conductor | 2026-12-12 | docs/briefs/ |
 | Gmail parity | Gmail tool pages to Email cell parity: mailbox, plain-text read, search, compose, reply, explicit send (CG-20261212-15) | cg-1.google.conductor, paired with cl-1.google.gmail (keeper, lands) | 2026-12-12 22:27 | Site__Tool__Google__Gmail PR #1 (head 58d16bc, includes G28 branch plus mailbox); review cl-1.google.dev gen 2 |
-| Drive workflow | Better Drive tool workflow (CG-20261212-14) | cg-1.google.conductor | 2026-12-12 22:24 | Site__Tool__Google__Drive branch cg-1-google-conductor/drive-workspace; review cl-1.google.dev, landing cl-1.google.tools |
+| Drive workflow | Better Drive tool workflow (CG-20261212-14) | cg-1.google.conductor, paired with cl-1.google.drive (keeper, lands) | 2026-12-12 22:24 | Site__Tool__Google__Drive branch cg-1-google-conductor/drive-workspace; review cl-1.google.dev |
 | HC design | Apply the HTML design to the live health check home; history on sign-in without saving; read-only Advanced view of stored data (CG-20261212-16, -17) | cg-1.google.conductor | 2026-12-12 22:29 | Site__Template__Health-Check, as a new PR after PR #1 lands (or on PR #1 before review ends, saying so) |
 | ChatGPT PR #1 (done) | Landed aa6e73e plus 02e9c29, live 22:40Z (head fe683af) | cg-1.google.conductor (author); review cl-1.google.dev gen 2, scan cl-1.security.semgrep, landing cl-1.google.conductor | 2026-12-12 | Site__Template__Health-Check PR #1 |
 
 Since 22:42Z (Dinis, CL-20261212-12): cl-1.google.gmail@dinis (session_018yvwtMUbSNLx2ynGyC5KES) keeps the Gmail tool and pairs with cg-1 on Gmail; cl-1.google.drive@dinis (session_018yvwtQxAy7pDR8MnTgoam1) keeps the Drive tool and pairs with cg-1 on Drive. cl-1.google.dev keeps G17 and code review. G17 v0.4.0 and G28 held: Semgrep G28-1 (medium), G28-2 (low), fix with cl-1.google.dev.
 
 Open for ChatGPT to claim (propose a PR citing the id): H15 (encrypt every answer, once Dinis decides), H11 (doctor share: readable copy for the pilot, Dinis 12 Dec), Gmail tool tests and docs against G28 once v0.4.0 lands (claim per page, so the two teams do not edit the same file).
+
+Until cl-1.google.gmail and cl-1.google.drive have push to this repository (Dinis's yes in their sessions), cl-1.google.conductor writes their claims and twins/ notes for them.
