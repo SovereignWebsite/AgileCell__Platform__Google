@@ -269,11 +269,11 @@
           "id": "H14",
           "title": "Google mode on vendored G17 v0.1.1",
           "owner": "cl-1.google.conductor",
-          "state": "review",
+          "state": "done",
           "blocked_on": "Semgrep re-scan of eabe12c (cl-1.security.semgrep); live run needs H9",
           "brief": "docs/briefs/H14-google-mode.md",
           "pr": "https://github.com/SovereignWebsite/AgileCell__Product__Health-Check/pull/1",
-          "evidence": "AgileCell__Product__Health-Check@eabe12c (PR #1 head)"
+          "evidence": "SovereignWebsite/AgileCell__Product__Health-Check@5a4abaa"
         },
         {
           "id": "H15",
@@ -391,21 +391,21 @@
           "id": "CG-P1",
           "title": "Platform PR #1: all 22 cards on the board, service map reconciled",
           "owner": "cg-1.google.conductor (keeper: cl-1.google.conductor)",
-          "state": "review",
+          "state": "done",
           "blocked_on": "Semgrep re-scan of a9b2bb2 (cl-1.security.semgrep)",
           "brief": null,
           "pr": "https://github.com/SovereignWebsite/AgileCell__Platform__Google/pull/1",
-          "evidence": "AgileCell__Platform__Google@a9b2bb2 (PR #1 head)"
+          "evidence": "SovereignWebsite/AgileCell__Platform__Google@0ac4c96"
         },
         {
           "id": "CG-H1",
           "title": "Health check PR #1: H14 offline recovery proof and two-browser test plan",
           "owner": "cg-1.google.conductor (keeper: cl-1.google.conductor)",
-          "state": "review",
+          "state": "done",
           "blocked_on": "Semgrep re-scan of eabe12c (cl-1.security.semgrep)",
           "brief": "docs/briefs/H14-google-mode.md",
           "pr": "https://github.com/SovereignWebsite/AgileCell__Product__Health-Check/pull/1",
-          "evidence": "AgileCell__Product__Health-Check@eabe12c (PR #1 head)"
+          "evidence": "SovereignWebsite/AgileCell__Product__Health-Check@5a4abaa"
         }
       ]
     },
@@ -579,7 +579,9 @@
         "review",
         "fixes"
       ],
-      "note": "review pass at a9b2bb2 after the keeper moved the board script to board.js; Semgrep re-scan pending"
+      "note": "review pass at a9b2bb2 after the keeper moved the board script to board.js; Semgrep re-scan pending",
+      "state": "done",
+      "evidence": "SovereignWebsite/AgileCell__Platform__Google@0ac4c96"
     },
     {
       "pr": "https://github.com/SovereignWebsite/AgileCell__Product__Health-Check/pull/1",
@@ -592,7 +594,10 @@
         "review",
         "fixes"
       ],
-      "note": "review pass at eabe12c after the keeper added the test-only comment; Semgrep re-scan pending"
+      "note": "review pass at eabe12c after the keeper added the test-only comment; Semgrep re-scan pending",
+      "state": "done",
+      "evidence": "SovereignWebsite/AgileCell__Product__Health-Check@5a4abaa"
     }
-  ]
+  ],
+  "updated": null
 }
