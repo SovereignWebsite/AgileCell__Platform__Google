@@ -19,3 +19,4 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - 2026-12-12T21:16Z: Dinis: a ChatGPT team joins through branches and PRs; the conductor routes each PR to its keeper for review and merge (charter rule). Hourly check updated.
 - 2026-12-12T21:19Z: cl-1.google.tools, cl-1.google.dev and cl-1.security.semgrep confirmed the PR route; keepers' merge checks added to the charter. cl-1.google.tools needs Dinis's add_repo (push) in its session before it can merge.
 - 2026-12-12T21:19Z: G17 library v0.1.0 pushed (Site__Tool__Google__Appdata 2edb488) on Dinis's yes in cl-1.google.dev's session; tokens memory only confirmed. Next: the health check's Google back end imports it (H14).
+- 2026-12-12T21:22Z: first Licence to Push trial done: G17 (Appdata 2edb488) attested pass; AD-1 low logged as G22 for cl-1.google.dev.

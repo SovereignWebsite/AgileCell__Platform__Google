@@ -159,6 +159,13 @@
       "status": "doing",
       "asked": "2026-12-11T16:17Z",
       "basis": "Dinis's voice note in cl-1.maestro gen 2's session ~16:16 UTC, memo Site__Agent__Maestro__Claude__1 f0f30c8"
+    },
+    {
+      "id": "G22",
+      "what": "AD-1 (low): Appdata library keystore.mjs takes PBKDF2 iterations from the stored entry unbounded (same class as HC-1); bound them (Semgrep, Site__Platform__Semgrep a833b93; G17 2edb488 otherwise attested pass)",
+      "owner": "cl-1.google.dev",
+      "status": "todo",
+      "asked": "2026-12-12T21:22Z"
     }
   ]
 }

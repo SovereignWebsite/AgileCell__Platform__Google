@@ -109,6 +109,11 @@
       "id": "G21",
       "column": "doing",
       "what": "Product line P1, sovereign health check MVP: plan docs/product-health-check.md (steps P1.1"
+    },
+    {
+      "id": "G22",
+      "column": "todo",
+      "what": "AD-1: bound PBKDF2 iterations in the Appdata library (cl-1.google.dev)"
     }
   ]
 }
