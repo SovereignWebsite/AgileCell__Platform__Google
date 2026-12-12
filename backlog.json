@@ -13,8 +13,9 @@
       "what": "appdata.google.tool.sovereignweb.site: repository Site__Tool__Google__AppData and DNS; move appdata-test there",
       "owner": "cl-1.infra, then cl-1.google.tools",
       "needs": "Dinis's word in infra's session",
-      "status": "doing",
-      "note": "Site__Tool__Google__Appdata b9e2d53 made (IaC 741f6e5); DNS and certificate pending; files to move from Site__Agent__GCP appdata-test"
+      "status": "done",
+      "note": "Site__Tool__Google__Appdata b9e2d53 made (IaC 741f6e5); DNS and certificate pending; files to move from Site__Agent__GCP appdata-test",
+      "done": "Appdata repo with test page at /test/ (Site__Tool__Google__Appdata 1692308); domain live"
     },
     {
       "id": "G3",
@@ -114,7 +115,7 @@
       "owner": "cl-1.google.tools proposes",
       "needs": "Dinis",
       "status": "todo",
-      "note": "Site__Tool__Google__Contacts 9604f8a made (IaC 741f6e5), on github.io"
+      "note": "Contacts on contacts.google.tool.sovereignweb.site (48fb291)"
     },
     {
       "id": "G17",
@@ -141,7 +142,7 @@
       "needs": "none beyond its lane; review by cl-1.google.dev",
       "status": "doing",
       "asked": "2026-12-11T14:34Z",
-      "note": "confirmed by cl-1.google.tools at Site__Tool__Google__Drive 1ff5fbd (api-src/base.mjs; /app/ imports /api/v0.3.0/drive.mjs); not exercised (no client). Fix proposed: v0.4.0 memory-only, 0.3.0 marked superseded, review by cl-1.google.dev; waits on Dinis's yes in cl-1.google.tools' session to push to the Drive repository; token rule settled by Dinis: memory only (cl-1.google.dev, standard S2)"
+      "note": "Drive v0.4.0 memory-only on branch google-tools/drive-v0.4.0 (21b1657), with cl-1.google.dev for review"
     },
     {
       "id": "G20",

@@ -12,7 +12,7 @@
     },
     {
       "id": "G2",
-      "column": "doing",
+      "column": "done",
       "what": "appdata.google.tool.sovereignweb.site: repository Site__Tool__Google__AppData and DNS; mov"
     },
     {
@@ -113,7 +113,7 @@
     {
       "id": "G22",
       "column": "todo",
-      "what": "AD-1: bound PBKDF2 iterations in the Appdata library (cl-1.google.dev)"
+      "what": "AD-1 (low): Appdata library keystore.mjs takes PBKDF2 iterations from the stored entry unb"
     }
   ]
 }
