@@ -16,7 +16,7 @@ Updated: 2026-12-12T23:09Z (cl-1.google.conductor gen 2; tool-site rows from cl-
 | Site__Tool__Google__Drive | cg-1-google-conductor/drive-workspace | 9 / 4 (head b25b3e3) | #1 closed, landed e3e3762 | done: content in dev; delete, or restart new work from dev |
 | Site__Tool__Google__Drive | google-tools/drive-v0.4.0 | 13 / 0 | none | done: fully in dev; delete (a delete from cl-1.google.drive's session was refused, needs Dinis's yes) |
 | Site__Tool__Google__Drive | google-tools/drive-remove-chat-staging | 11 / 0 | none | done: fully in dev; delete (as above) |
-| Site__Tool__Google__Drive | google-drive/v0.5.0-audit | 1 / 1 (head 7128937) | none (Claude keeper branch) | live: API v0.5.0 and the Access audit (CD-20261212-1); review and scan asked |
+| Site__Tool__Google__Drive | google-drive/v0.5.0-audit | head 0c747da | none (Claude keeper branch) | done: landed a5b17d6 (squash); delete when allowed |
 
 Tool sites. Branch deletion by Claude agents is refused by their sessions' permission guard as destructive, so landed branches below wait on Dinis's yes (asked by cl-1.google.tools and cl-1.google.gmail).
 
