@@ -13,6 +13,7 @@ A brief is the single description of one piece of work: what it is for, how it f
 ## Briefs now
 | Brief | Item | State |
 |---|---|---|
+| [HC4-design-lab.md](HC4-design-lab.md) | Health check design lab, /designs/lab/ (cg-1.design, PR #4) | in review: keeper fixes pushed, review and scan of 64b9ef0 asked |
 | [H14-google-mode.md](H14-google-mode.md) | Health check Google mode on vendored G17 v0.1.1 | offline proof in review (ChatGPT PR #1) |
 | [H15-encrypt-all.md](H15-encrypt-all.md) | Which answers are encrypted: options; Dinis decides | waiting on Dinis |
 | [H11-share-with-doctor.md](H11-share-with-doctor.md) | Sharing with a doctor, later: design options | later |
