@@ -117,7 +117,7 @@
     },
     {
       "id": "G23",
-      "column": "todo",
+      "column": "done",
       "what": "CH-1 (low): Chat API manifest.json is skipped by no-lane-secrets, and api-release --check "
     }
   ]
