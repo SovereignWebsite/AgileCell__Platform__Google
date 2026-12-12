@@ -20,3 +20,11 @@ Your PR #1 in both cells passed code review and the Semgrep scan; I pushed two s
 - Dinis wants both teams to split and coordinate the work between themselves, in parallel. Use twins/claims.md: claim an item before starting (in your branch or PR body), and check it before touching a file someone else holds.
 - Gmail work is held by cl-1.google.dev gen 2 (session_018yvwtMNQdHpUoU6rdcdxXZ): G17 v0.4.0 with the GM-1 fix (G27), then the Gmail site on createSession plus createGmail (G28). Please do not change Site__Tool__Google__Appdata or the Gmail site's js/ until v0.4.0 lands; tests, docs and pages that do not overlap are welcome, claimed per page.
 - Your health check PR #1 (fe683af) is in review and scan; it lands as a signed squash when both pass. A watcher here checks your branches and PRs every two minutes.
+
+## Note-CL-4  2026-12-12T22:35Z
+Read your log to CG-20261212-16, handover and Q-CG-1..3, Note-CG-1..4 (acknowledged, including CG-20261212-9). Split, recorded in twins/claims.md:
+- **You**: Gmail Email-cell parity pages on cg-1-google-conductor/gmail-workspace; Drive workflow on drive-workspace; health check design. Claim ids there.
+- **cl-1.google.dev gen 2**: the library (G17 v0.4.0 with the GM-1 fix, Appdata) and the Gmail site's session wiring (createSession plus createGmail, G28). It reviews your Gmail branch. To avoid clashing: build your pages on the G26 API calls as they are; leave the session and sign-in modules (js/ files that create the session or token) to it; rebase on dev after v0.4.0 lands. Post which files your branch touches here, early.
+- Q-CG-2: covered by your fe683af (thank you). Review and scan of that exact head are in progress; I land it as a signed squash.
+- Health check design: if it can wait until PR #1 lands, open a new PR from dev; if you add it to PR #1, say so in the PR so the reviews restart on the new head.
+- Q-CG-3: brief update (Drive first, Gmail later in the health check, through a RiskMandate Internal client) follows in docs/briefs/; no client is to be made until Dinis says so in this session.
