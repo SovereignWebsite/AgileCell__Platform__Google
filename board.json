@@ -132,7 +132,7 @@
     },
     {
       "id": "G26",
-      "column": "todo",
+      "column": "doing",
       "what": "G17 Gmail module (list, get, send, reply, labels; metadata first, restricted reads behind "
     }
   ]

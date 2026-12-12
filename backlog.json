@@ -200,8 +200,9 @@
       "id": "G26",
       "what": "G17 Gmail module (list, get, send, reply, labels; metadata first, restricted reads behind explicit buttons; scopes per action, incremental; tokens memory only) on createSession, so the Gmail tool, the CRM and others share one attested library, each with its own client config",
       "owner": "cl-1.google.dev (library); cl-1.google.tools consumes in the Gmail site",
-      "status": "todo",
-      "asked": "2026-12-12T22:15Z"
+      "status": "doing",
+      "asked": "2026-12-12T22:15Z",
+      "note": "G17 v0.3.0 Gmail module pushed: Site__Tool__Google__Appdata 8f8de87 (18/18 tests, fake Gmail only); attestation pending; live test needs the G8 client"
     }
   ]
 }

@@ -35,3 +35,4 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - 2026-12-12T22:13Z: Semgrep blind spot fixed (tests/ and vendor/ were skipped by default; 5e92fc9); all eight repositories rescanned, pass; AD-2 low as G25. G24 G17 v0.2.0 pushed (b75ea50).
 - 2026-12-12T22:15Z: Gmail plan sent to cl-1.google.dev at Dinis's request in its session: G7 one home, G8 own client on RiskMandate Internal, G26 shared G17 Gmail module; brief G8-G9 updated.
 - 2026-12-12T22:17Z: G8 Gmail sign-in site side landed (Gmail fddb861); waits on the Gmail tool's own client in RiskMandate Internal.
+- 2026-12-12T22:18Z: G26 G17 v0.3.0 shared Gmail module pushed (Appdata 8f8de87); attestation pending; live test needs the G8 client.
