@@ -136,3 +136,10 @@ The first entries backfill the ChatGPT side of the Google Platform and Health Ch
 - Words: “Can you also capture this in a document, in an update sort of article? And actually you can use these screenshots or maybe a compressed version of them so you don't use crazy amount of space on Git. But can you write an article over slash debrief? Sorry, markdown with these images, maybe a folder per article so you can then have an area where both of you can actually share information. And then also this becomes part of the major development milestones”
 - Meaning: A shared debrief directory, with one folder per milestone, a Markdown article and small visual evidence. Keep personal account and consent details out of Git.
 - Done / to do: Publish a dated article, distinguish the demonstrated save from independent recovery proof and link the implementation work and next checks.
+
+## CG-20261212-19  2026-12-12T22:35Z
+
+- Heard: Dinis, SovereignWebsite ChatGPT session.
+- Words: “Also, there is a design agent also from ChatGPT that is now being involved. So you should start to also see some PRs coming from it. Please take a look and also merge them when possible so that everything is in sync here”
+- Meaning: Check for incoming design PRs, review interactions and integrate when possible, respecting required review, signing and branch protections.
+- Done / to do: No open PRs at the first check of the Google platform, Health Check product, template, Gmail and Drive repositories. Check again at handover. The earlier site PR 1 has landed and closed. New site work is based on dev 02e9c29.
