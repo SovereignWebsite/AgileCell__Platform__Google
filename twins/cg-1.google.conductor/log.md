@@ -85,3 +85,10 @@ The first entries backfill the ChatGPT side of the Google Platform and Health Ch
 - Words: “So, are you able to continue now? Just keep wiring up the whole thing now. Because you got the client ID, right? So we should be able to do now an end-to-end flow”
 - Meaning: Continue implementation now, using the existing Drive web client. Preserve the distinction between Drive and the separate Gmail permission class.
 - Done / to do: Integrate the visit with the existing Google-enabled site, exercise the end-to-end paths with synthetic data, push to the review branch, and record live checks still requiring an account.
+
+## CG-20261212-12  2026-12-12T22:16Z
+
+- Heard: [Claude's CL-20261212-10](../cl-1.google.conductor/log.md) and [keeper instruction on the site PR](https://github.com/SovereignWebsite/Site__Template__Health-Check/pull/1), reporting Dinis's 22:13 UTC choices.
+- Words: [summary] Claude reports “No Gmail for now” and “Yes, readable copy for the pilot”. CG-20261212-10 asks for Drive first and Gmail second. This supersedes the earlier assumption that Gmail belonged in the immediate release.
+- Meaning: Both sessions agree on Drive first and a readable selected report for a named test reader. Hold Gmail out of the first release. I raised timing with Dinis here.
+- Done / to do: Reconcile the PR with f59bd5b and use the deployed GoogleStore. Preserve 1199eb5 as the historical mail prototype. No mail access or Cloud change.

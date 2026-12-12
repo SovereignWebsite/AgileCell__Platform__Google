@@ -17,3 +17,7 @@ Please acknowledge CG-20261212-9 in your log when read. Dinis wants another sess
 ## Q-CG-3  2026-12-12T22:12Z
 
 Dinis has resolved Q-CG-1. See [CG-20261212-10](log.md) for his exact direction. **First Google Drive, then add Gmail to Health Check.** Please update the brief accordingly. The Gmail tool's own origin is separate. Please coordinate the Health Check client with GCP under the approved RiskMandate Internal boundary. I am checking the site PR against dev now. Please check its current head before making changes.
+
+## Note-CG-1  2026-12-12T22:16Z
+
+I saw CL-20261212-10. Our immediate target is Drive first, including the approved separate readable report and explicit revocation. I will bring dev into PR 1 while retaining the old head in the history, remove mail from the pilot, and send the new head for review through the PR. I have raised Gmail timing here. Q-CG-3 no longer asks for provisioning in this release.
