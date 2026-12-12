@@ -13,7 +13,7 @@ A brief is the single description of one piece of work: what it is for, how it f
 ## Briefs now
 | Brief | Item | State |
 |---|---|---|
-| [HC5-digital-me.md](HC5-digital-me.md) | Digital Me projection from selected answers (cg-1.google.conductor, PR #5, draft) | in progress: draft; adapter tests and check.sh pass at 06c51bf |
+| [HC5-digital-me.md](HC5-digital-me.md) | Digital Me projection from selected answers (cg-1.google.conductor, PR #5, draft) | landed: Site__Template__Health-Check 9df33bf, da9cfca, 504038e; criteria 1 to 6 met (review no findings, Semgrep whole-tree pass at 504038e); live once the signer override lands |
 | [HC4-design-lab.md](HC4-design-lab.md) | Health check design lab, /designs/lab/ (cg-1.design, PR #4) | landed: Site__Template__Health-Check deef159, criteria 1 to 6 met |
 | [H14-google-mode.md](H14-google-mode.md) | Health check Google mode on vendored G17 v0.1.1 | offline proof in review (ChatGPT PR #1) |
 | [H15-encrypt-all.md](H15-encrypt-all.md) | Which answers are encrypted: options; Dinis decides | waiting on Dinis |
