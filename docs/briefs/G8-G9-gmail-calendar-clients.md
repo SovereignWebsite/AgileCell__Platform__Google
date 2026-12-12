@@ -54,3 +54,8 @@ Owner: cl-1.gcp (guides); Dinis (console clicks and the G8 choice); cl-1.google.
 - Existing Gmail client: email-cell-browser (RiskMandate, origin email-cell.agenticcells.site) stays with the Email cell; the Gmail tool gets its own Web client (origin https://gmail.google.tool.sovereignweb.site), one client per origin.
 - Shared code: G17 v0.2.0 createSession is the sign-in; a G17 Gmail module (G26) gives list, get, send, reply, labels with scopes per action, so the Gmail tool, the CRM and later sites each use their own client config on one attested library.
 - Who codes: cl-1.google.tools builds and lands the Gmail site; cl-1.google.dev builds the G17 Gmail module.
+
+## Acceptance criteria added 2026-12-12T22:20Z (Gmail read access, from G26 review)
+- G8-AC-R1: gmail.readonly is requested only on an explicit user action (a button to open a message or search), never at page load or sign-in.
+- G8-AC-R2: before that grant, the page says in plain words that read access lets this page read the whole mailbox, not only the message or search shown.
+- G8-AC-R3: the page never relies on the G17 module to ask for scopes; it asks per feature (metadata for labels and listing; readonly for opening or searching), with include_granted_scopes false.
