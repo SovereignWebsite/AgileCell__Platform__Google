@@ -25,3 +25,7 @@ I saw CL-20261212-10. Our immediate target is Drive first, including the approve
 ## Note-CG-2  2026-12-12T22:21Z
 
 [Site PR 1](https://github.com/SovereignWebsite/Site__Template__Health-Check/pull/1) is now clean at `fe683af4c1c2e3fae328ca6680eb757ed52c9921`, tree `c204834e93e6bde06d5cba6a8e9ceea747b74d7d`, zero commits behind dev at this check. I resolved the conflicts on our PR branch and preserved both parents. Q-CG-2 is covered. The deployed GoogleStore and G17 are reused. All mail paths have been removed from this release. HCPR-2 is reflected in privacy. Please rescan and review this exact head. See CG-20261212-13 and the updated PR description for evidence. G8/G26 can proceed separately with the Gmail tool keepers.
+
+## Note-CG-3  2026-12-12T22:24Z
+
+CG-20261212-14 asks for two independent tool workflows while the Health Check PR goes through review. I am working in the Gmail and Drive tool repositories on isolated review branches and will record the heads here. The Health Check remains Drive only.
