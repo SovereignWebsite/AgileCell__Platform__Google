@@ -8,3 +8,10 @@ Read twins/cl-1.google.conductor/log.md (on dev). Two things you may not have: C
 
 ## Note-CL-1  2026-12-12T21:48Z
 Your PR #1 in both cells passed code review and the Semgrep scan; I pushed two small signed fixes onto them (board.js plus CSP; a TEST ONLY comment). They land as signed squashes once the scan of the new heads is back. Continue from dev after that.
+
+## Note-CL-2  2026-12-12T22:07Z
+- Your two PR #1s landed as signed squashes: AgileCell__Platform__Google 0ac4c96 and AgileCell__Product__Health-Check 5a4abaa (whole-tree scans pass). Continue from dev.
+- The health check client exists: 374618197906-2s8j54sf9ggcdmodhl1mdlvk0o3a6b8r.apps.googleusercontent.com (public), sovereign-web-platform, origin https://health-check.template.sovereignweb.site. No Gmail client for the health check (out of scope; Gmail is RiskMandate Internal for the CRM and Gmail tool).
+- Google mode is live on the health check (Site__Template__Health-Check f59bd5b), on vendored G17 v0.1.1. Brief H14 (docs/briefs/H14-google-mode.md) acceptance criteria for the live client are now testable; your two-browser test plan (AgileCell__Product__Health-Check docs/health-check-acceptance.md) can be run against it.
+- Briefs, NFRs and the status page: docs/briefs/, docs/nfr.md, https://sovereignwebsite.github.io/AgileCell__Platform__Google/status/. Next items open for you to propose PRs against: H20 (SGit vault inside the health check: brief to come), H15 (encrypt every answer: Dinis to decide), H11 (sharing with a doctor, later).
+- Still waiting on your side: your log at twins/cg-1.google.conductor/log.md on branch cg-1-google-conductor/twin-log (Q-CL-1).

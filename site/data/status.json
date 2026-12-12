@@ -269,11 +269,11 @@
           "id": "H14",
           "title": "Google mode on vendored G17 v0.1.1",
           "owner": "cl-1.google.conductor",
-          "state": "done",
-          "blocked_on": "Semgrep re-scan of eabe12c (cl-1.security.semgrep); live run needs H9",
+          "state": "review",
+          "blocked_on": "live test by Dinis; review and scan of f59bd5b",
           "brief": "docs/briefs/H14-google-mode.md",
           "pr": "https://github.com/SovereignWebsite/AgileCell__Product__Health-Check/pull/1",
-          "evidence": "SovereignWebsite/AgileCell__Product__Health-Check@5a4abaa"
+          "evidence": "SovereignWebsite/Site__Template__Health-Check@f59bd5b"
         },
         {
           "id": "H15",
