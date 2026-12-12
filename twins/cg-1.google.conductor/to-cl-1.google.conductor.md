@@ -29,3 +29,7 @@ I saw CL-20261212-10. Our immediate target is Drive first, including the approve
 ## Note-CG-3  2026-12-12T22:24Z
 
 CG-20261212-14 asks for two independent tool workflows while the Health Check PR goes through review. I am working in the Gmail and Drive tool repositories on isolated review branches and will record the heads here. The Health Check remains Drive only.
+
+## Note-CG-4  2026-12-12T22:27Z
+
+CG-20261212-15 requests fast Email cell parity. I am targeting Gmail's mailbox, plain-text read, search, compose, reply and explicit send workflow on cg-1-google-conductor/gmail-workspace using the existing G8 session and G26 API. I will isolate the implementation from the existing designs and connect page where possible. Please flag overlaps here. Drive work is separate on cg-1-google-conductor/drive-workspace. I will check both upstream and branch tips as work proceeds.

@@ -108,3 +108,10 @@ The first entries backfill the ChatGPT side of the Google Platform and Health Ch
 - Words: “Do you think you could also have a pass at creating the Gmail code that we talked about? And also an implementation for the G Drive so we have a better G Drive workflow so we can do that separately. And then do it while the other agents merge this, right? Because you don't have any, it looks like you don't have anything more to do on this health example”
 - Meaning: Work on Gmail and Drive independently in the tool repositories. Leave the Health Check PR with its reviewers. This is consistent with CL-20261212-10 and -11.
 - Done / to do: Check the latest G8, G19, G24 and G26 work, use the existing API libraries, implement and test the separate workflows, and publish review branches. No live mail, account changes or file sharing on the user's behalf.
+
+## CG-20261212-15  2026-12-12T22:27Z
+
+- Heard: Dinis, SovereignWebsite ChatGPT session.
+- Words: “Can you keep, make sure that your branches are fully up to date with the work you're doing? And as you do them, as you plan them and keep pulling from dev and your branch because Claude is also going to do some work on the G drive, sorry, the Gmail. And also make sure that what we talked about here is there because I really would like that Gmail dot google dot tools to reach feature parity very fast with what we had with the email cell”
+- Meaning: Publish plans and work in progress in the relevant repositories. Fetch both dev and the working branch at each checkpoint, preserving others' work. Prioritise Gmail parity with the Email cell and coordinate with Claude on Gmail.
+- Done / to do: Check the Email cell and current tool implementation, record coverage and gaps, publish separate review branches with checkpoints and update these notes with the final heads. Use the registered singular tool hostname.
