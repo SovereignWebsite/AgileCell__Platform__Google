@@ -87,28 +87,28 @@
     },
     {
       "id": "G17",
-      "column": "doing",
-      "what": "PoC browser library, charter steps 1 to 3 (cl-1.google.dev)"
+      "column": "done",
+      "what": "PoC browser library, charter steps 1 to 3 (sign-in, key store in app data, Sheets), with a"
     },
     {
       "id": "G18",
       "column": "doing",
-      "what": "Google code standard (cl-1.google.dev), for Dinis's agreement"
+      "what": "Google code standard (secure, API driven, to our specs, documented, easy to clone): Site__"
     },
     {
       "id": "G19",
       "column": "doing",
-      "what": "Drive tool: token in IndexedDB, move to memory only (cl-1.google.tools)"
+      "what": "Site__Tool__Google__Drive v0.3.0 keeps the access token AES-GCM encrypted in IndexedDB, no"
     },
     {
       "id": "G20",
       "column": "todo",
-      "what": "Drive API v0.1.0/v0.2.0 include_granted_scopes: mark deprecated (cl-1.google.tools)"
+      "what": "Drive API v0.1.0 (line 89) and v0.2.0 (line 78), superseded but still published, send incl"
     },
     {
       "id": "G21",
       "column": "doing",
-      "what": "P1 sovereign health check MVP: plan drafted, repository name with Dinis"
+      "what": "Product line P1, sovereign health check MVP: plan docs/product-health-check.md (steps P1.1"
     }
   ]
 }
