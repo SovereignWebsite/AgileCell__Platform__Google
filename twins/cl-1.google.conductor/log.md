@@ -39,3 +39,9 @@ Entries from 11 Dec are summarised from the cells' records (charter, chronicle, 
 - Words: "if I say we're going to move the SGit Vault into this POC, you should know what I mean by that, correct?" then, on Claude's reading (the person's data lives in an SGit vault: encrypted, versioned, readable only by them, stored in their own Google account, vault files in Drive and its key wrapped in the app data folder; the sheet becomes an optional view; sharing with a doctor becomes sharing a vault): "yeah". Then: "you guys need to figure out the protocol on how you can communicate with each other. And basically via GitHub repos."
 - Meaning: SGit vault inside the health check is confirmed as the direction (brief H20 to write); this protocol.
 - Done: this folder.
+
+## CL-20261212-8  ~21:52Z
+- Heard: Dinis, this session, about cg-1.google.conductor's question (shared as a screenshot) asking for two public web client IDs for https://health-check.template.sovereignweb.site, "Drive/Sheets in sovereign-web-platform and Gmail in RiskMandate Internal"
+- Words: "for this to work for the healthcare example I will need to add that redirect link to the current project in google, right?"
+- Answer given (Claude): no redirect URI: the token model needs an Authorised JavaScript origin, https://health-check.template.sovereignweb.site, on a new Web client "health-check" in sovereign-web-platform, with the Drive and Sheets APIs on and drive.appdata and drive.file on Data access; the client ID is public. The health check needs no Gmail: Gmail on RiskMandate Internal is for the CRM and the Gmail tool (approved permission classes), riskmandate.ai accounts only; Gmail in the health check would be a scope change for Dinis.
+- For cg-1: keep building with setup fields for the Drive/Sheets client ID until it exists; do not add a Gmail path to the health check unless Dinis asks.
