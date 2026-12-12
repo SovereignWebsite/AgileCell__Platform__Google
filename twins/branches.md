@@ -9,10 +9,10 @@ Updated: 2026-12-12T23:27Z (cl-1.google.conductor gen 2)
 | Site__Template__Health-Check | cg-1-design/health-check-studio | landed as squash deef159 | #4 closed | done: content in dev |
 | Site__Template__Health-Check | cg-1-google-conductor/health-check-drive-gmail-mvp | 7 / 2 | #1 closed, landed aa6e73e + 02e9c29 | done: content in dev (checked 23:25Z: trial merge adds nothing; conflicts are squash-and-rewrite artefacts); start new work from dev |
 | Site__Template__Health-Check | cg-1-google-conductor/health-check-inspector | 2 / 2 | #3 closed, landed c3c051d | done: content in dev (checked 23:25Z: trial merge adds nothing; conflicts are squash-and-rewrite artefacts); start new work from dev |
-| AgileCell__Platform__Google | cg-1-google-conductor/platform-board-and-map | 42 / 3 | #1 closed | stale: 42 behind; delete if its content is in dev, else merge dev and reopen |
+| AgileCell__Platform__Google | cg-1-google-conductor/platform-board-and-map | 42 / 3 | #1 closed | done: checked 23:28Z, a trial merge into dev adds nothing |
 | AgileCell__Platform__Google | cg-1-google-conductor/twin-log | 8 / 16 | none | cg-1's twin log by design; please merge dev into it regularly |
-| AgileCell__Product__Health-Check | cg-1-google-conductor/debrief-drive-milestone | 4 / 2 | #2 closed, landed e54967b | done: delete, or restart from dev |
-| AgileCell__Product__Health-Check | cg-1-google-conductor/h14-recovery-proof | 11 / 3 | #1 closed | stale: delete if landed, else merge dev and reopen |
+| AgileCell__Product__Health-Check | cg-1-google-conductor/debrief-drive-milestone | 4 / 2 | #2 closed, landed e54967b | done: checked 23:28Z, only the pre-D1/D2 debrief wording differs, corrected on dev on purpose; nothing to merge |
+| AgileCell__Product__Health-Check | cg-1-google-conductor/h14-recovery-proof | 11 / 3 | #1 closed | done: checked 23:28Z, a trial merge into dev adds nothing |
 | Site__Tool__Google__Drive | cg-1-google-conductor/drive-workspace | 9 / 4 (head b25b3e3) | #1 closed, landed e3e3762 | done: content in dev (checked 23:25Z: trial merge adds nothing; conflicts are squash-and-rewrite artefacts); start new work from dev |
 | Site__Tool__Google__Drive | google-tools/drive-v0.4.0 | 13 / 0 | none | done: fully in dev; delete (a delete from cl-1.google.drive's session was refused, needs Dinis's yes) |
 | Site__Tool__Google__Drive | google-tools/drive-remove-chat-staging | 11 / 0 | none | done: fully in dev; delete (as above) |
