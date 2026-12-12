@@ -60,7 +60,8 @@
       "what": "Gmail tool client: reuse the RiskMandate Internal client (origin + redirect) or a new one",
       "owner": "cl-1.gcp",
       "needs": "Dinis",
-      "status": "todo"
+      "status": "doing",
+      "note": "site side built to brief G8-G9: Site__Tool__Google__Gmail branch google-tools/gmail-signin (a7a81c5) in review; client in RiskMandate Internal waits on Dinis"
     },
     {
       "id": "G9",
@@ -179,6 +180,13 @@
       "status": "done",
       "asked": "2026-12-12T21:59Z",
       "done": "fixed on Chat branch 79208c9 (whole manifest compared); confirmed by Semgrep e1077ba"
+    },
+    {
+      "id": "G24",
+      "what": "G17 v0.2.0: configurable session createSession({clientId, scopes, hosts, domain}) so Gmail and Calendar import the shared attested sign-in; verify account before holding a token; revoke refused tokens",
+      "owner": "cl-1.google.dev",
+      "status": "todo",
+      "asked": "2026-12-12T22:07Z"
     }
   ]
 }

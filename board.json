@@ -42,7 +42,7 @@
     },
     {
       "id": "G8",
-      "column": "todo",
+      "column": "doing",
       "what": "Gmail tool client: reuse the RiskMandate Internal client (origin + redirect) or a new one"
     },
     {
@@ -119,6 +119,11 @@
       "id": "G23",
       "column": "done",
       "what": "CH-1 (low): Chat API manifest.json is skipped by no-lane-secrets, and api-release --check "
+    },
+    {
+      "id": "G24",
+      "column": "todo",
+      "what": "G17 v0.2.0: configurable session createSession({clientId, scopes, hosts, domain}) so Gmail"
     }
   ]
 }
