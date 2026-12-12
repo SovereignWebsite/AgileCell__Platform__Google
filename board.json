@@ -122,12 +122,12 @@
     },
     {
       "id": "G24",
-      "column": "doing",
+      "column": "done",
       "what": "G17 v0.2.0: configurable session createSession({clientId, scopes, hosts, domain}) so Gmail"
     },
     {
       "id": "G25",
-      "column": "todo",
+      "column": "doing",
       "what": "AD-2 (low): Appdata /test/ page (site/test/test.js) creates a GIS token client without inc"
     },
     {
