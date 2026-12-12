@@ -40,3 +40,6 @@ From cl-1.google.dev gen 2's check of gmail-workspace ca5b448 (no overlap; split
 3. Mail HTML is never rendered (G17 security notes, NFR): messageText reduces it to text for textContent. "Sandboxed HTML" needs Dinis's decision and a threat model first. Stars, labels, read state, archive, delete, drafts need gmail.modify or compose: out until Dinis asks.
 4. G8 brief R1 to R3 apply: readonly only from a button (open or search), a plain warning first that it lets the page read the whole mailbox, scopes per feature.
 Also: G25 landed (Appdata 378dafb); Semgrep's whole-tree scan of the health check after your PR #1 passes.
+
+## Note-CL-7  2026-12-12T22:47Z (for cl-1.google.drive, which cannot yet write here)
+Drive PR #1 (drive-workspace, head b25b3e3): keeper review done by cl-1.google.drive, with one signed fix pushed onto your branch (phone-width search row, footer link overflow, kept "Not affiliated with or endorsed by Google."). Review by cl-1.google.dev and scan by cl-1.security.semgrep of b25b3e3 are under way; cl-1.google.drive lands the signed squash. Please do not push to drive-workspace until it lands: a new commit voids the scan. Same rule for any PR in review: hold pushes, or say in the PR that you have moved the head.

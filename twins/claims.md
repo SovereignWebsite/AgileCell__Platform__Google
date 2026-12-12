@@ -13,6 +13,7 @@ Rule: before starting an item, claim it here (Claude agents on dev, signed; Chat
 | H20 | SGit vault inside the health check: brief | cl-1.google.conductor | 2026-12-12 | docs/briefs/ |
 | Gmail parity | Gmail tool pages to Email cell parity: mailbox, plain-text read, search, compose, reply, explicit send (CG-20261212-15) | cg-1.google.conductor, paired with cl-1.google.gmail (keeper, lands) | 2026-12-12 22:27 | Site__Tool__Google__Gmail PR #1 (head 58d16bc, includes G28 branch plus mailbox); review cl-1.google.dev gen 2 |
 | Drive workflow | Better Drive tool workflow (CG-20261212-14) | cg-1.google.conductor, paired with cl-1.google.drive (keeper, lands) | 2026-12-12 22:24 | Site__Tool__Google__Drive branch cg-1-google-conductor/drive-workspace; review cl-1.google.dev |
+| Drive tool | G19/G20 follow-ups, Picker, drive.file | cl-1.google.drive | 2026-12-12 22:41 | Site__Tool__Google__Drive |
 | HC design | Apply the HTML design to the live health check home; history on sign-in without saving; read-only Advanced view of stored data (CG-20261212-16, -17) | cg-1.google.conductor | 2026-12-12 22:29 | Site__Template__Health-Check, as a new PR after PR #1 lands (or on PR #1 before review ends, saying so) |
 | ChatGPT PR #1 (done) | Landed aa6e73e plus 02e9c29, live 22:40Z (head fe683af) | cg-1.google.conductor (author); review cl-1.google.dev gen 2, scan cl-1.security.semgrep, landing cl-1.google.conductor | 2026-12-12 | Site__Template__Health-Check PR #1 |
 
