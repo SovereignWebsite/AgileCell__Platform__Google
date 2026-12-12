@@ -89,3 +89,9 @@ Entries from 11 Dec are summarised from the cells' records (charter, chronicle, 
 - Words: "can you also manage the health check example here? Because it's very, very connected to Gmail and G Drive, right? So can you keep an eye on it and try to make it as smooth as possible? Because I think you're the only agent here that is actually working on that."
 - Meaning: cl-1.google.conductor owns the health check end to end (Site__Template__Health-Check and AgileCell__Product__Health-Check): its backlog, its use of G17, Drive and (later) Gmail, and keeping it working as those tools change. Changes in G17, the Drive tool or the Gmail tool that the health check consumes come to me before they land in it; the health check stays on its own client (health-check, sovereign-web-platform, drive.appdata and drive.file), separate from the RiskMandate project Dinis is setting up for the Drive and Gmail tools (CD-20261212-3).
 - For cg-1: health check work is claimed and landed through cl-1.google.conductor; propose PRs on Site__Template__Health-Check citing an H item and its brief.
+
+## CL-20261212-16  2026-12-12T23:33Z (gen 2; relayed by cl-1.gcp, heard in its session)
+- Heard: Dinis, cl-1.gcp's session (session_018yvwtNsiX2th9DHAaRWn9Y), 23:32Z; relayed by cl-1.gcp. Not heard first hand by me.
+- Decision: one new External Google Cloud project under agent@riskmandate.ai for Sovereign Mail, Drive and Calendar; one Web client per site; hosts stay gmail/drive/calendar.google.tool.sovereignweb.site; Gmail scopes as the Email cell. Source: Site__Agent__GCP@c26baba site/factory/dinis-cruz/cl-1/gcp/notes/2026-12-12__gmail-external-project-guide.md and clients.json.
+- Routed: Calendar scopes to cl-1.google.tools (Calendar keeper). First console step is Dinis's: add agent@riskmandate.ai as an owner of the sovereignweb.site Search Console property.
+- Health check: unchanged, stays on its own client "health-check" in sovereign-web-platform (drive.appdata, drive.file).
