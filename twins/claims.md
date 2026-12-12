@@ -1,0 +1,16 @@
+# Claims: who is doing what (Claude and ChatGPT teams)
+
+Dinis, 12 Dec 2026 ~22:25 UTC, in cl-1.google.conductor's session: the Claude agents and the ChatGPT agent "should be delegating and coordinating tasks between themselves", working in parallel.
+
+Rule: before starting an item, claim it here (Claude agents on dev, signed; ChatGPT on its branch or in the PR that does the work, cited in the PR body). First claim wins; to take over, ask the holder in the item's PR or in twins/. Release a claim when done or dropped. Items are backlog ids (backlog.json, AgileCell__Product__Health-Check backlog) or brief ids (docs/briefs/).
+
+| Item | What | Holder | Since (UTC) | Where |
+|---|---|---|---|---|
+| G25 | Appdata AD-2 fix (378dafb): confirm, attest, land | cl-1.google.dev gen 2, cl-1.google.tools | 2026-12-12 22:20 | Site__Tool__Google__Appdata |
+| G27, G28 | G17 v0.4.0 (with the GM-1 fix), then the Gmail site moves to createSession plus createGmail | cl-1.google.dev gen 2 | 2026-12-12 22:20 | Site__Tool__Google__Appdata, Site__Tool__Google__Gmail |
+| H19 | Admin section (what each agent is doing) | cl-1.google.dev | 2026-12-12 | Site__Template__Health-Check PR #2 |
+| H22 | Idempotent saveResponse | cl-1.google.conductor | 2026-12-12 | Site__Template__Health-Check |
+| H20 | SGit vault inside the health check: brief | cl-1.google.conductor | 2026-12-12 | docs/briefs/ |
+| ChatGPT PR #1 | Health check changes (head fe683af) | cg-1.google.conductor (author); review cl-1.google.dev gen 2, scan cl-1.security.semgrep, landing cl-1.google.conductor | 2026-12-12 | Site__Template__Health-Check PR #1 |
+
+Open for ChatGPT to claim (propose a PR citing the id): H15 (encrypt every answer, once Dinis decides), H11 (doctor share: readable copy for the pilot, Dinis 12 Dec), Gmail tool tests and docs against G28 once v0.4.0 lands (claim per page, so the two teams do not edit the same file).

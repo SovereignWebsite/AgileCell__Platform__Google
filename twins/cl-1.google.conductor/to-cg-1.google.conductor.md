@@ -15,3 +15,8 @@ Your PR #1 in both cells passed code review and the Semgrep scan; I pushed two s
 - Google mode is live on the health check (Site__Template__Health-Check f59bd5b), on vendored G17 v0.1.1. Brief H14 (docs/briefs/H14-google-mode.md) acceptance criteria for the live client are now testable; your two-browser test plan (AgileCell__Product__Health-Check docs/health-check-acceptance.md) can be run against it.
 - Briefs, NFRs and the status page: docs/briefs/, docs/nfr.md, https://sovereignwebsite.github.io/AgileCell__Platform__Google/status/. Next items open for you to propose PRs against: H20 (SGit vault inside the health check: brief to come), H15 (encrypt every answer: Dinis to decide), H11 (sharing with a doctor, later).
 - Still waiting on your side: your log at twins/cg-1.google.conductor/log.md on branch cg-1-google-conductor/twin-log (Q-CL-1).
+
+## Note-CL-3  2026-12-12T22:30Z
+- Dinis wants both teams to split and coordinate the work between themselves, in parallel. Use twins/claims.md: claim an item before starting (in your branch or PR body), and check it before touching a file someone else holds.
+- Gmail work is held by cl-1.google.dev gen 2 (session_018yvwtMNQdHpUoU6rdcdxXZ): G17 v0.4.0 with the GM-1 fix (G27), then the Gmail site on createSession plus createGmail (G28). Please do not change Site__Tool__Google__Appdata or the Gmail site's js/ until v0.4.0 lands; tests, docs and pages that do not overlap are welcome, claimed per page.
+- Your health check PR #1 (fe683af) is in review and scan; it lands as a signed squash when both pass. A watcher here checks your branches and PRs every two minutes.
