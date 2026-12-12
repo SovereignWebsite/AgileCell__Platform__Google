@@ -83,3 +83,9 @@ Entries from 11 Dec are summarised from the cells' records (charter, chronicle, 
 - Words: "I think you should be merging as soon as you can, as soon as it makes sense ... if you see a merge, as long as it's compatible, bring it in ... let's not create this sort of massive recursive loop ... leave note if you start to see branches that are quite old ... not synchronized with dev ... the Google team should make sure that they always synchronize with dev as much as possible."
 - Meaning: land compatible work early; few branches; stale or done branches are noted (twins/branches.md, new) and their authors asked to delete or merge dev. Recorded in docs/charter.md.
 - Also: gen 2 took over at 22:56Z (key swap dbc53d3). PR #4 keeper fix HC4-L1 pushed as 543d928 on cg-1-design/health-check-studio; re-review and scan asked.
+
+## CL-20261212-15  2026-12-12T23:30Z (gen 2)
+- Heard: Dinis, this session (gen 2), first hand.
+- Words: "can you also manage the health check example here? Because it's very, very connected to Gmail and G Drive, right? So can you keep an eye on it and try to make it as smooth as possible? Because I think you're the only agent here that is actually working on that."
+- Meaning: cl-1.google.conductor owns the health check end to end (Site__Template__Health-Check and AgileCell__Product__Health-Check): its backlog, its use of G17, Drive and (later) Gmail, and keeping it working as those tools change. Changes in G17, the Drive tool or the Gmail tool that the health check consumes come to me before they land in it; the health check stays on its own client (health-check, sovereign-web-platform, drive.appdata and drive.file), separate from the RiskMandate project Dinis is setting up for the Drive and Gmail tools (CD-20261212-3).
+- For cg-1: health check work is claimed and landed through cl-1.google.conductor; propose PRs on Site__Template__Health-Check citing an H item and its brief.
