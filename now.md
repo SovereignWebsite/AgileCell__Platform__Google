@@ -22,3 +22,4 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - 2026-12-12T21:22Z: first Licence to Push trial done: G17 (Appdata 2edb488) attested pass; AD-1 low logged as G22 for cl-1.google.dev.
 - 2026-12-12T21:37Z: Dinis: ChatGPT's commits may be unsigned on its branches and PRs; keepers land them on dev as a signed squash (charter).
 - 2026-12-12T21:37Z: Dinis approved cl-1.gcp's permission classes as drafted (Site__Agent__GCP notes/2026-12-12__permission-classes.md): sovereign-web-platform non-sensitive only; Gmail, Calendar, Contacts, Chat on RiskMandate Internal; a third External project only for outside Gmail users.
+- 2026-12-12T21:40Z: first ChatGPT PR (#1, branch cg-1-google-conductor/*) received; keeper checks pass (no workflow, keys, policy or CNAME changes; no secrets); code review asked of cl-1.google.dev and scan of cl-1.security.semgrep; lands as a signed squash if both pass.
