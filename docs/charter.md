@@ -56,3 +56,8 @@ SovereignWebsite/AgileCell__Platform__Google (public, dev), made by cl-1.infra g
 
 ## Done when
 The map has no "unknown" keeper; every backlog item is closed or has a dated owner; the PoC runs end to end on two browsers with Dinis's own account; the rules above are in the cell repository.
+
+## Briefs and status
+- Non-functional requirements: docs/nfr.md, the cell's baseline (sovereignty, security, privacy, accessibility, performance, reliability, versioning, testability, observability, maintainability, review and landing), each numbered with its source and how it is checked.
+- Briefs: docs/briefs/, one per backlog item or ChatGPT plan item (goal, architecture, interfaces, NFRs, numbered acceptance criteria, out of scope, open questions, owner and reviewers). A ChatGPT PR cites the brief it implements; keepers verify a merge against the brief's acceptance criteria (docs/briefs/README.md).
+- Status: the status page (site/status/, data in site/data/status.json) shows every stream by state, where each open PR sits in the landing flow, and what is blocked on whom. The conductor refreshes status.json at every wake.

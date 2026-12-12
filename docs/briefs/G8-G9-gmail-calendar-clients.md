@@ -1,0 +1,49 @@
+# G8 and G9: Gmail and Calendar clients under the approved permission classes
+
+## Goal
+The Gmail and Calendar tool sites each get their own OAuth Web client on the RiskMandate Internal project, for riskmandate.ai accounts, with only the scopes each feature needs, recorded (public IDs only) in cl-1.gcp's clients.json.
+
+## Context and sources
+- G8 (Gmail client: reuse the RiskMandate Internal client or a new one) and G9 (Calendar: choose project and client), both todo, owner cl-1.gcp, needs Dinis: AgileCell__Platform__Google@46aa18d:backlog.json.
+- Permission classes approved by Dinis (~21:24 UTC 12 Dec, "yes, approve the permission classes as drafted"): Gmail, Calendar, Contacts and Chat scopes on RiskMandate (Internal); sovereign-web-platform non-sensitive only; a third External project only for outside Gmail users: Site__Agent__GCP@2958637:site/factory/dinis-cruz/cl-1/gcp/notes/2026-12-12__permission-classes.md.
+- The existing Internal client email-cell-browser (origin https://email-cell.agenticcells.site, implicit flow, gmail scopes on separate buttons): AgileCell__Platform__Google@46aa18d:docs/map.md.
+- Tool sites: Site__Tool__Google__Gmail@3816784 and Site__Tool__Google__Calendar@46a7ffa (demo on synthetic data, no client).
+- RiskMandate project id is not recorded (G15).
+
+## Architecture
+```
+ RiskMandate project (Internal, riskmandate.ai only)
+   client gmail-tool     origin https://gmail.google.tool.sovereignweb.site
+   client calendar-tool  origin https://calendar.google.tool.sovereignweb.site
+   client email-cell-browser (existing, unchanged)
+ sovereign-web-platform: untouched (non-sensitive only)
+```
+
+## Options for G8
+| | Reuse email-cell-browser | New gmail-tool client (recommended) |
+|---|---|---|
+| Rule fit | breaks "one client per site origin" | fits it |
+| Blast radius | one client for two sites | revoking one leaves the other |
+| Effort | add origin | one new client |
+
+## Interfaces
+Each tool asks incrementally, one scope per feature: Gmail read features gmail.readonly or gmail.metadata, send gmail.send; Calendar read-only first. GIS token model; tokens memory only; the client ID from clients.json into each site's config.
+
+## NFRs that apply
+NFR-SOV-3, NFR-SEC-1 to 3, NFR-SEC-7, NFR-PRI-1, NFR-PRI-3, NFR-TEST-1, NFR-FLOW-1 to 3.
+
+## Acceptance criteria
+1. Dinis's choice for G8 recorded with his words; G9 project recorded as RiskMandate Internal under the classes.
+2. clients.json lists each client: name, project, audience Internal, origin, scopes, scope class; no secret.
+3. No sensitive or restricted scope is added to sovereign-web-platform (checked in clients.json).
+4. Each site has home, privacy and terms pages live before its client is made.
+5. A test per site refuses a token with scopes beyond those asked; a non-riskmandate.ai account sees a plain message, not an error page (live check, not yet checked how Google words it).
+
+## Out of scope
+An External Gmail project, verification and the yearly assessment (only when outside users need it); the CRM; Contacts and Chat clients.
+
+## Open questions
+Which riskmandate.ai accounts will use them (classes note, "For Dinis to confirm" 2); Calendar and Contacts scope classes are not on the Google pages cl-1.gcp read (the console shows them when added).
+
+## Owner and reviewers
+Owner: cl-1.gcp (guides); Dinis (console clicks and the G8 choice); cl-1.google.tools (sites). Reviewers: cl-1.google.dev, cl-1.security.semgrep.

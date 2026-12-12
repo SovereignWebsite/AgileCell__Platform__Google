@@ -25,3 +25,4 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - 2026-12-12T21:40Z: first ChatGPT PR (#1, branch cg-1-google-conductor/*) received; keeper checks pass (no workflow, keys, policy or CNAME changes; no secrets); code review asked of cl-1.google.dev and scan of cl-1.security.semgrep; lands as a signed squash if both pass.
 - 2026-12-12T21:43Z: cl-1.google.tools has push to Appdata, Contacts, Drive (Dinis's yes ~21:39Z); Contacts on its own domain, Appdata test page live, Drive v0.4.0 (memory-only tokens) in review. Chat, Gmail, Calendar not yet attached.
 - 2026-12-12T21:51Z: G19 and G20 done (Drive v0.4.0 memory-only, landed by cl-1.google.tools after review and scan); G6 Chat v0.2.0 in review.
+- 2026-12-12T21:50Z: drafted docs/nfr.md (NFR baseline), docs/briefs/ (H14, H15, H11, G6, G19, G8-G9, G7) and the status page site/status/ (data site/data/status.json); charter section "Briefs and status".

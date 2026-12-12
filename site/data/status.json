@@ -1,0 +1,598 @@
+{
+  "about": "Status of the Google platform cell and the health check product, for site/status/. Built by hand from both cells' backlog.json and the PR records; each item names its evidence as repo@commit. Refresh at every wake.",
+  "as_of": "2026-12-12T21:49Z",
+  "sources": [
+    "AgileCell__Platform__Google@46aa18d:backlog.json",
+    "AgileCell__Product__Health-Check@37d95bd:backlog.json",
+    "AgileCell__Platform__Google PR #1 (head a9b2bb2)",
+    "AgileCell__Product__Health-Check PR #1 (head eabe12c)"
+  ],
+  "states": [
+    "todo",
+    "doing",
+    "review",
+    "done",
+    "blocked"
+  ],
+  "streams": [
+    {
+      "id": "platform",
+      "name": "Google platform",
+      "items": [
+        {
+          "id": "G1",
+          "title": "Cell repository and record moved in",
+          "owner": "cl-1.infra",
+          "state": "done",
+          "blocked_on": null,
+          "brief": null,
+          "pr": null,
+          "evidence": "AgileCell__Platform__Google@46aa18d:backlog.json"
+        },
+        {
+          "id": "G3",
+          "title": "App data test clients A, B and C; Drive API on",
+          "owner": "Dinis, guided by cl-1.gcp",
+          "state": "blocked",
+          "blocked_on": "Dinis's clicks in Google Cloud, guided by cl-1.gcp",
+          "brief": null,
+          "pr": null,
+          "evidence": "AgileCell__Platform__Google@46aa18d:backlog.json"
+        },
+        {
+          "id": "G4",
+          "title": "Does adding drive scopes to the verified app need re-verification?",
+          "owner": "cl-1.gcp",
+          "state": "todo",
+          "blocked_on": null,
+          "brief": null,
+          "pr": null,
+          "evidence": "AgileCell__Platform__Google@46aa18d:backlog.json"
+        },
+        {
+          "id": "G7",
+          "title": "Gmail: one home",
+          "owner": "cl-1.google.conductor proposes",
+          "state": "blocked",
+          "blocked_on": "Dinis, via cl-1.decisions",
+          "brief": "docs/briefs/G7-gmail-one-home.md",
+          "pr": null,
+          "evidence": "AgileCell__Platform__Google@46aa18d:backlog.json"
+        },
+        {
+          "id": "G8",
+          "title": "Gmail tool client on RiskMandate Internal",
+          "owner": "cl-1.gcp",
+          "state": "blocked",
+          "blocked_on": "Dinis: reuse email-cell-browser or a new client; then his clicks",
+          "brief": "docs/briefs/G8-G9-gmail-calendar-clients.md",
+          "pr": null,
+          "evidence": "AgileCell__Platform__Google@46aa18d:backlog.json"
+        },
+        {
+          "id": "G9",
+          "title": "Calendar client on RiskMandate Internal",
+          "owner": "cl-1.gcp",
+          "state": "blocked",
+          "blocked_on": "Dinis's clicks, guided by cl-1.gcp",
+          "brief": "docs/briefs/G8-G9-gmail-calendar-clients.md",
+          "pr": null,
+          "evidence": "AgileCell__Platform__Google@46aa18d:backlog.json"
+        },
+        {
+          "id": "G11",
+          "title": "YouTube: inside this cell or not",
+          "owner": "cl-1.google.conductor proposes",
+          "state": "todo",
+          "blocked_on": "Dinis, after the proposal",
+          "brief": null,
+          "pr": null,
+          "evidence": "AgileCell__Platform__Google@46aa18d:backlog.json"
+        },
+        {
+          "id": "G12",
+          "title": "Unused aws-platform-sign client secret: delete or leave",
+          "owner": "Dinis, guided by cl-1.gcp",
+          "state": "blocked",
+          "blocked_on": "Dinis",
+          "brief": null,
+          "pr": null,
+          "evidence": "AgileCell__Platform__Google@46aa18d:backlog.json"
+        },
+        {
+          "id": "G13",
+          "title": "Safe Browsing review for the Email cell site",
+          "owner": "Email cell keeper",
+          "state": "blocked",
+          "blocked_on": "Dinis (\"later\")",
+          "brief": null,
+          "pr": null,
+          "evidence": "AgileCell__Platform__Google@46aa18d:backlog.json"
+        },
+        {
+          "id": "G14",
+          "title": "Site__Agent__GCP CNAME and DNS",
+          "owner": "cl-1.gcp, cl-1.infra",
+          "state": "todo",
+          "blocked_on": null,
+          "brief": null,
+          "pr": null,
+          "evidence": "AgileCell__Platform__Google@46aa18d:backlog.json"
+        },
+        {
+          "id": "G15",
+          "title": "Record the RiskMandate project id",
+          "owner": "cl-1.gcp",
+          "state": "blocked",
+          "blocked_on": "Dinis reads it in the console",
+          "brief": null,
+          "pr": null,
+          "evidence": "AgileCell__Platform__Google@46aa18d:backlog.json"
+        },
+        {
+          "id": "G17",
+          "title": "G17 PoC browser library (v0.1.0, then v0.1.1)",
+          "owner": "cl-1.google.dev",
+          "state": "done",
+          "blocked_on": null,
+          "brief": null,
+          "pr": null,
+          "evidence": "Site__Tool__Google__Appdata@1692308:site/api/v0/v0.1/v0.1.1/"
+        },
+        {
+          "id": "G21",
+          "title": "Product line P1: sovereign health check MVP",
+          "owner": "cl-1.google.conductor",
+          "state": "doing",
+          "blocked_on": null,
+          "brief": null,
+          "pr": null,
+          "evidence": "AgileCell__Platform__Google@46aa18d:backlog.json"
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "name": "Health check product",
+      "items": [
+        {
+          "id": "H1",
+          "title": "Charter and plan",
+          "owner": "cl-1.google.conductor",
+          "state": "done",
+          "blocked_on": null,
+          "brief": null,
+          "pr": null,
+          "evidence": "AgileCell__Product__Health-Check@37d95bd:backlog.json"
+        },
+        {
+          "id": "H2",
+          "title": "Site seeded",
+          "owner": "cl-1.infra",
+          "state": "done",
+          "blocked_on": null,
+          "brief": null,
+          "pr": null,
+          "evidence": "AgileCell__Product__Health-Check@37d95bd:backlog.json"
+        },
+        {
+          "id": "H3",
+          "title": "Question set: 18 synthetic questions",
+          "owner": "cl-1.google.conductor (lead)",
+          "state": "done",
+          "blocked_on": null,
+          "brief": null,
+          "pr": null,
+          "evidence": "AgileCell__Product__Health-Check@37d95bd:backlog.json"
+        },
+        {
+          "id": "H4",
+          "title": "Questionnaire, results, export",
+          "owner": "cl-1.google.conductor (lead)",
+          "state": "done",
+          "blocked_on": null,
+          "brief": null,
+          "pr": null,
+          "evidence": "AgileCell__Product__Health-Check@37d95bd:backlog.json"
+        },
+        {
+          "id": "H5",
+          "title": "Storage: demo back end done; Google back end",
+          "owner": "cl-1.google.conductor (lead)",
+          "state": "doing",
+          "blocked_on": "H14 and H9",
+          "brief": null,
+          "pr": null,
+          "evidence": "AgileCell__Product__Health-Check@37d95bd:backlog.json"
+        },
+        {
+          "id": "H6",
+          "title": "Synthetic users",
+          "owner": "cl-1.google.conductor (lead)",
+          "state": "done",
+          "blocked_on": null,
+          "brief": null,
+          "pr": null,
+          "evidence": "AgileCell__Product__Health-Check@37d95bd:backlog.json"
+        },
+        {
+          "id": "H7",
+          "title": "Docs, privacy, terms, notice",
+          "owner": "cl-1.google.conductor (lead)",
+          "state": "done",
+          "blocked_on": null,
+          "brief": null,
+          "pr": null,
+          "evidence": "AgileCell__Product__Health-Check@37d95bd:backlog.json"
+        },
+        {
+          "id": "H8",
+          "title": "Tests and live demo",
+          "owner": "cl-1.google.conductor (lead)",
+          "state": "done",
+          "blocked_on": null,
+          "brief": null,
+          "pr": null,
+          "evidence": "Site__Template__Health-Check@4b45fb3"
+        },
+        {
+          "id": "H9",
+          "title": "The site's own OAuth client and origin",
+          "owner": "Dinis, guided by cl-1.gcp",
+          "state": "blocked",
+          "blocked_on": "Dinis's clicks in sovereign-web-platform (client health-check)",
+          "brief": null,
+          "pr": null,
+          "evidence": "AgileCell__Product__Health-Check@37d95bd:docs/google-client-setup.md"
+        },
+        {
+          "id": "H11",
+          "title": "Sharing with a doctor (later)",
+          "owner": "cl-1.google.conductor proposes",
+          "state": "todo",
+          "blocked_on": "later; Dinis decides the design",
+          "brief": "docs/briefs/H11-share-with-doctor.md",
+          "pr": null,
+          "evidence": "AgileCell__Product__Health-Check@37d95bd:backlog.json"
+        },
+        {
+          "id": "H13",
+          "title": "Review fixes for 4b45fb3",
+          "owner": "cl-1.google.conductor",
+          "state": "done",
+          "blocked_on": null,
+          "brief": null,
+          "pr": null,
+          "evidence": "Site__Template__Health-Check@746f565"
+        },
+        {
+          "id": "H14",
+          "title": "Google mode on vendored G17 v0.1.1",
+          "owner": "cl-1.google.conductor",
+          "state": "review",
+          "blocked_on": "Semgrep re-scan of eabe12c (cl-1.security.semgrep); live run needs H9",
+          "brief": "docs/briefs/H14-google-mode.md",
+          "pr": "https://github.com/SovereignWebsite/AgileCell__Product__Health-Check/pull/1",
+          "evidence": "AgileCell__Product__Health-Check@eabe12c (PR #1 head)"
+        },
+        {
+          "id": "H15",
+          "title": "Encrypt all answers by default?",
+          "owner": "cl-1.google.conductor proposes",
+          "state": "blocked",
+          "blocked_on": "Dinis decides (options in the brief)",
+          "brief": "docs/briefs/H15-encrypt-all.md",
+          "pr": null,
+          "evidence": "AgileCell__Product__Health-Check@37d95bd:backlog.json"
+        },
+        {
+          "id": "H17",
+          "title": "Own domain health-check.template.sovereignweb.site",
+          "owner": "cl-1.infra",
+          "state": "done",
+          "blocked_on": null,
+          "brief": null,
+          "pr": null,
+          "evidence": "Site__Template__Health-Check@b759b1a"
+        },
+        {
+          "id": "H18",
+          "title": "Google Cloud project: sovereign-web-platform",
+          "owner": "Dinis",
+          "state": "done",
+          "blocked_on": null,
+          "brief": null,
+          "pr": null,
+          "evidence": "AgileCell__Product__Health-Check@37d95bd:docs/google-client-setup.md"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "name": "Tool sites",
+      "items": [
+        {
+          "id": "G2",
+          "title": "Appdata site and test page",
+          "owner": "cl-1.infra, then cl-1.google.tools",
+          "state": "done",
+          "blocked_on": null,
+          "brief": null,
+          "pr": null,
+          "evidence": "Site__Tool__Google__Appdata@1692308"
+        },
+        {
+          "id": "G5",
+          "title": "Record cl-1.google.tools as keeper; close stale hand-overs",
+          "owner": "cl-1.google.tools",
+          "state": "doing",
+          "blocked_on": "cl-1.maestro, with the cl-2 and cl-3 maestros",
+          "brief": null,
+          "pr": null,
+          "evidence": "AgileCell__Platform__Google@46aa18d:backlog.json"
+        },
+        {
+          "id": "G6",
+          "title": "Move the Chat client from Drive to Chat",
+          "owner": "cl-1.google.tools",
+          "state": "todo",
+          "blocked_on": "push to Site__Tool__Google__Chat in cl-1.google.tools's session (Dinis's add_repo)",
+          "brief": "docs/briefs/G6-chat-move.md",
+          "pr": null,
+          "evidence": "Site__Tool__Google__Drive@20c566e:docs/chat-plan.md"
+        },
+        {
+          "id": "G10",
+          "title": "Google Maps site domain: keep, move or retire",
+          "owner": "cl-1.google.tools proposes",
+          "state": "todo",
+          "blocked_on": "Dinis, after the proposal",
+          "brief": null,
+          "pr": null,
+          "evidence": "AgileCell__Platform__Google@46aa18d:backlog.json"
+        },
+        {
+          "id": "G16",
+          "title": "Contacts tool",
+          "owner": "cl-1.google.tools proposes",
+          "state": "todo",
+          "blocked_on": null,
+          "brief": null,
+          "pr": null,
+          "evidence": "AgileCell__Platform__Google@46aa18d:backlog.json (note: 48fb291)"
+        },
+        {
+          "id": "G19",
+          "title": "Drive v0.4.0: tokens in memory only",
+          "owner": "cl-1.google.tools",
+          "state": "done",
+          "blocked_on": null,
+          "brief": "docs/briefs/G19-drive-memory-tokens.md",
+          "pr": null,
+          "evidence": "SovereignWebsite/Site__Tool__Google__Drive@21b1657"
+        },
+        {
+          "id": "G20",
+          "title": "Mark Drive API v0.1.0 to v0.3.0 superseded",
+          "owner": "cl-1.google.tools",
+          "state": "done",
+          "blocked_on": null,
+          "brief": "docs/briefs/G19-drive-memory-tokens.md",
+          "pr": null,
+          "evidence": "SovereignWebsite/Site__Tool__Google__Drive@21b1657"
+        }
+      ]
+    },
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT contributions",
+      "items": [
+        {
+          "id": "CG-P1",
+          "title": "Platform PR #1: all 22 cards on the board, service map reconciled",
+          "owner": "cg-1.google.conductor (keeper: cl-1.google.conductor)",
+          "state": "review",
+          "blocked_on": "Semgrep re-scan of a9b2bb2 (cl-1.security.semgrep)",
+          "brief": null,
+          "pr": "https://github.com/SovereignWebsite/AgileCell__Platform__Google/pull/1",
+          "evidence": "AgileCell__Platform__Google@a9b2bb2 (PR #1 head)"
+        },
+        {
+          "id": "CG-H1",
+          "title": "Health check PR #1: H14 offline recovery proof and two-browser test plan",
+          "owner": "cg-1.google.conductor (keeper: cl-1.google.conductor)",
+          "state": "review",
+          "blocked_on": "Semgrep re-scan of eabe12c (cl-1.security.semgrep)",
+          "brief": "docs/briefs/H14-google-mode.md",
+          "pr": "https://github.com/SovereignWebsite/AgileCell__Product__Health-Check/pull/1",
+          "evidence": "AgileCell__Product__Health-Check@eabe12c (PR #1 head)"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security and review",
+      "items": [
+        {
+          "id": "SR-1",
+          "title": "Code review of both ChatGPT PRs (pass after keeper fixes)",
+          "owner": "cl-1.google.dev",
+          "state": "done",
+          "blocked_on": null,
+          "brief": null,
+          "pr": null,
+          "evidence": "Site__Agent__Dev@06975c7:site/factory/dinis-cruz/cl-1/google-dev/reviews/"
+        },
+        {
+          "id": "SR-2",
+          "title": "Semgrep re-scan of the new PR heads a9b2bb2 and eabe12c",
+          "owner": "cl-1.security.semgrep",
+          "state": "doing",
+          "blocked_on": null,
+          "brief": null,
+          "pr": null,
+          "evidence": "AgileCell__Platform__Google@46aa18d:docs/charter.md (a new commit voids the scan)"
+        },
+        {
+          "id": "SR-3",
+          "title": "First Licence to Push trial: G17 2edb488 attested pass",
+          "owner": "cl-1.security.semgrep",
+          "state": "done",
+          "blocked_on": null,
+          "brief": null,
+          "pr": null,
+          "evidence": "Site__Platform__Semgrep@a833b93"
+        },
+        {
+          "id": "G18",
+          "title": "Google code standard to docs/standard.md",
+          "owner": "cl-1.google.dev",
+          "state": "doing",
+          "blocked_on": "Dinis's agreement",
+          "brief": null,
+          "pr": null,
+          "evidence": "Site__Agent__Dev@06975c7:site/factory/dinis-cruz/cl-1/google-dev/standard.md"
+        },
+        {
+          "id": "G22",
+          "title": "AD-1: bound PBKDF2 iterations in the Appdata keystore",
+          "owner": "cl-1.google.dev",
+          "state": "review",
+          "blocked_on": "fix published in v0.1.1; backlog not yet closed; rescan of v0.1.1 not yet checked",
+          "brief": null,
+          "pr": null,
+          "evidence": "Site__Tool__Google__Appdata@1692308:site/api/v0/v0.1/v0.1.1/notes/release.md"
+        },
+        {
+          "id": "H10",
+          "title": "Review and scan on each health check push",
+          "owner": "cl-1.google.dev, cl-1.security.semgrep",
+          "state": "doing",
+          "blocked_on": null,
+          "brief": null,
+          "pr": null,
+          "evidence": "AgileCell__Product__Health-Check@37d95bd:backlog.json"
+        },
+        {
+          "id": "H16",
+          "title": "Seeded workflows pin GitHub Actions by tag, not hash (HC-4)",
+          "owner": "cl-1.infra (IaC seed, every site)",
+          "state": "todo",
+          "blocked_on": null,
+          "brief": null,
+          "pr": null,
+          "evidence": "AgileCell__Product__Health-Check@37d95bd:backlog.json"
+        }
+      ]
+    }
+  ],
+  "agents": [
+    {
+      "name": "Dinis Cruz",
+      "role": "owner: every yes and every Google Cloud console click"
+    },
+    {
+      "name": "cl-1.google.conductor@dinis",
+      "role": "cell lead: map, backlog, briefs, routes ChatGPT PRs, keeper of the cell repositories"
+    },
+    {
+      "name": "cl-1.google.dev@dinis",
+      "role": "developer and code reviewer for every google.* repository; G17 library"
+    },
+    {
+      "name": "cl-1.google.tools@dinis",
+      "role": "keeper of the Google tool sites"
+    },
+    {
+      "name": "cl-1.security.semgrep@dinis",
+      "role": "Semgrep scans and Licence to Push attestations"
+    },
+    {
+      "name": "cl-1.gcp@dinis",
+      "role": "Google Cloud: guides Dinis's console changes, keeps clients.json"
+    },
+    {
+      "name": "cl-1.infra@dinis",
+      "role": "repositories and DNS"
+    },
+    {
+      "name": "cg-1.google.conductor@dinis",
+      "role": "ChatGPT team: plans and pull requests from branches"
+    }
+  ],
+  "flow": [
+    {
+      "id": "branch",
+      "label": "ChatGPT branch and PR",
+      "who": "cg-1.google.conductor"
+    },
+    {
+      "id": "keeper",
+      "label": "Keeper checks",
+      "who": "keeper"
+    },
+    {
+      "id": "review",
+      "label": "Code review",
+      "who": "cl-1.google.dev"
+    },
+    {
+      "id": "scan",
+      "label": "Semgrep scan",
+      "who": "cl-1.security.semgrep"
+    },
+    {
+      "id": "fixes",
+      "label": "Keeper fixes on branch",
+      "who": "keeper (then review and scan again)"
+    },
+    {
+      "id": "gate",
+      "label": "gate.sh verify",
+      "who": "keeper"
+    },
+    {
+      "id": "squash",
+      "label": "Signed squash on dev",
+      "who": "keeper"
+    },
+    {
+      "id": "closed",
+      "label": "PR closed with link",
+      "who": "keeper"
+    },
+    {
+      "id": "continue",
+      "label": "ChatGPT continues from dev",
+      "who": "cg-1.google.conductor"
+    }
+  ],
+  "prs": [
+    {
+      "pr": "https://github.com/SovereignWebsite/AgileCell__Platform__Google/pull/1",
+      "name": "Platform PR #1",
+      "head": "a9b2bb2",
+      "at": "scan",
+      "done": [
+        "branch",
+        "keeper",
+        "review",
+        "fixes"
+      ],
+      "note": "review pass at a9b2bb2 after the keeper moved the board script to board.js; Semgrep re-scan pending"
+    },
+    {
+      "pr": "https://github.com/SovereignWebsite/AgileCell__Product__Health-Check/pull/1",
+      "name": "Health check PR #1",
+      "head": "eabe12c",
+      "at": "scan",
+      "done": [
+        "branch",
+        "keeper",
+        "review",
+        "fixes"
+      ],
+      "note": "review pass at eabe12c after the keeper added the test-only comment; Semgrep re-scan pending"
+    }
+  ]
+}
