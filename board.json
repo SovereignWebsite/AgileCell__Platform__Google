@@ -129,6 +129,11 @@
       "id": "G25",
       "column": "todo",
       "what": "AD-2 (low): Appdata /test/ page (site/test/test.js) creates a GIS token client without inc"
+    },
+    {
+      "id": "G26",
+      "column": "todo",
+      "what": "G17 Gmail module (list, get, send, reply, labels; metadata first, restricted reads behind "
     }
   ]
 }

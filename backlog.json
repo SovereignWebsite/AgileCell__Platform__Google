@@ -195,6 +195,13 @@
       "owner": "cl-1.gcp via keeper cl-1.google.tools",
       "status": "todo",
       "asked": "2026-12-12T22:13Z"
+    },
+    {
+      "id": "G26",
+      "what": "G17 Gmail module (list, get, send, reply, labels; metadata first, restricted reads behind explicit buttons; scopes per action, incremental; tokens memory only) on createSession, so the Gmail tool, the CRM and others share one attested library, each with its own client config",
+      "owner": "cl-1.google.dev (library); cl-1.google.tools consumes in the Gmail site",
+      "status": "todo",
+      "asked": "2026-12-12T22:15Z"
     }
   ]
 }
