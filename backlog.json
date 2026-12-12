@@ -185,8 +185,16 @@
       "id": "G24",
       "what": "G17 v0.2.0: configurable session createSession({clientId, scopes, hosts, domain}) so Gmail and Calendar import the shared attested sign-in; verify account before holding a token; revoke refused tokens",
       "owner": "cl-1.google.dev",
+      "status": "doing",
+      "asked": "2026-12-12T22:07Z",
+      "note": "G17 v0.2.0 pushed: Site__Tool__Google__Appdata b75ea50 (11/11 tests); attestation pending"
+    },
+    {
+      "id": "G25",
+      "what": "AD-2 (low): Appdata /test/ page (site/test/test.js) creates a GIS token client without include_granted_scopes false and does not refuse extra scopes (Semgrep 5e92fc9 rescan)",
+      "owner": "cl-1.gcp via keeper cl-1.google.tools",
       "status": "todo",
-      "asked": "2026-12-12T22:07Z"
+      "asked": "2026-12-12T22:13Z"
     }
   ]
 }
