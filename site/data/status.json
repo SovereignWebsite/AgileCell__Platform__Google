@@ -64,10 +64,10 @@
           "title": "Gmail tool client on RiskMandate Internal",
           "owner": "cl-1.gcp",
           "state": "blocked",
-          "blocked_on": "Dinis: reuse email-cell-browser or a new client; then his clicks",
+          "blocked_on": "Gmail tool client in RiskMandate Internal (Dinis, with cl-1.gcp)",
           "brief": "docs/briefs/G8-G9-gmail-calendar-clients.md",
           "pr": null,
-          "evidence": "AgileCell__Platform__Google@46aa18d:backlog.json"
+          "evidence": "SovereignWebsite/Site__Tool__Google__Gmail@fddb861"
         },
         {
           "id": "G9",

@@ -61,7 +61,7 @@
       "owner": "cl-1.gcp",
       "needs": "Dinis",
       "status": "doing",
-      "note": "site side built to brief G8-G9: Site__Tool__Google__Gmail branch google-tools/gmail-signin (a7a81c5) in review; client in RiskMandate Internal waits on Dinis"
+      "note": "site side landed: Site__Tool__Google__Gmail fddb861 (review PASS, scan PASS a97ccdd); remaining: the Gmail tool's own client in RiskMandate Internal (Dinis's clicks, cl-1.gcp guides)"
     },
     {
       "id": "G9",
@@ -185,8 +185,42 @@
       "id": "G24",
       "what": "G17 v0.2.0: configurable session createSession({clientId, scopes, hosts, domain}) so Gmail and Calendar import the shared attested sign-in; verify account before holding a token; revoke refused tokens",
       "owner": "cl-1.google.dev",
+      "status": "done",
+      "asked": "2026-12-12T22:07Z",
+      "note": "G17 v0.2.0 pushed: Site__Tool__Google__Appdata b75ea50 (11/11 tests); attestation pending",
+      "done": "G17 v0.2.0 Appdata b75ea50, attested pass (Site__Platform__Semgrep 03fd0d4)"
+    },
+    {
+      "id": "G25",
+      "what": "AD-2 (low): Appdata /test/ page (site/test/test.js) creates a GIS token client without include_granted_scopes false and does not refuse extra scopes (Semgrep 5e92fc9 rescan)",
+      "owner": "cl-1.gcp via keeper cl-1.google.tools",
+      "status": "doing",
+      "asked": "2026-12-12T22:13Z",
+      "note": "rebased fix 728fb26 attested pass (349deb2); close when it lands"
+    },
+    {
+      "id": "G26",
+      "what": "G17 Gmail module (list, get, send, reply, labels; metadata first, restricted reads behind explicit buttons; scopes per action, incremental; tokens memory only) on createSession, so the Gmail tool, the CRM and others share one attested library, each with its own client config",
+      "owner": "cl-1.google.dev (library); cl-1.google.tools consumes in the Gmail site",
+      "status": "done",
+      "asked": "2026-12-12T22:15Z",
+      "note": "G17 v0.3.0 Gmail module pushed: Site__Tool__Google__Appdata 8f8de87 (18/18 tests, fake Gmail only); attestation pending; live test needs the G8 client",
+      "done": "G17 v0.3.0 Gmail module, Appdata 8f8de87, attested pass (Site__Platform__Semgrep 349deb2); live test waits on the G8 client"
+    },
+    {
+      "id": "G27",
+      "what": "GM-1 (low): G17 gmail.mjs ADDRESS accepts unbalanced <> and unquoted commas in display names (no extra address possible; ambiguous header)",
+      "owner": "cl-1.google.dev gen 2",
       "status": "todo",
-      "asked": "2026-12-12T22:07Z"
+      "asked": "2026-12-12T22:25Z"
+    },
+    {
+      "id": "G28",
+      "what": "G17 v0.4.0 for the Gmail pages: text(message) plain text only, thread(id), search notes, GM-1 fix; then the Gmail site moves to createSession plus createGmail (cl-1.google.tools); gmail.modify and drafts out until Dinis asks",
+      "owner": "cl-1.google.dev gen 2; cl-1.google.tools",
+      "status": "todo",
+      "asked": "2026-12-12T22:26Z",
+      "basis": "Dinis in cl-1.google.dev's session 22:20:50Z: the Gmail connector and the Gmail pages"
     }
   ]
 }

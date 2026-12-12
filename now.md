@@ -32,3 +32,10 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - 2026-12-12T22:03Z: whole-tree scans of both landed ChatGPT squashes pass (Semgrep e1077ba); G23 closed.
 - 2026-12-12T22:04Z: Chat 79208c9 and Drive 8ae3470 landed by cl-1.google.tools (review and scan pass); G8 Gmail sign-in next, to the G8-G9 brief, on RiskMandate Internal per the approved permission classes.
 - 2026-12-12T22:07Z: G8 Gmail sign-in site side in review (a7a81c5); G24 G17 v0.2.0 shared session agreed with cl-1.google.dev (after H19).
+- 2026-12-12T22:13Z: Semgrep blind spot fixed (tests/ and vendor/ were skipped by default; 5e92fc9); all eight repositories rescanned, pass; AD-2 low as G25. G24 G17 v0.2.0 pushed (b75ea50).
+- 2026-12-12T22:15Z: Gmail plan sent to cl-1.google.dev at Dinis's request in its session: G7 one home, G8 own client on RiskMandate Internal, G26 shared G17 Gmail module; brief G8-G9 updated.
+- 2026-12-12T22:17Z: G8 Gmail sign-in site side landed (Gmail fddb861); waits on the Gmail tool's own client in RiskMandate Internal.
+- 2026-12-12T22:18Z: G26 G17 v0.3.0 shared Gmail module pushed (Appdata 8f8de87); attestation pending; live test needs the G8 client.
+- 2026-12-12T22:21Z: G24 done (G17 v0.2.0 attested); G25 fix attested on branch, lands via cl-1.google.tools.
+- 2026-12-12T22:25Z: G26 done (G17 v0.3.0 attested); G25 rebased fix attested; GM-1 low as G27 for cl-1.google.dev gen 2.
+- 2026-12-12T22:26Z: G28 Gmail pages plan agreed with cl-1.google.dev gen 2 (after its re-review of ChatGPT health check PR #1 fe683af).

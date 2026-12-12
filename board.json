@@ -122,8 +122,28 @@
     },
     {
       "id": "G24",
-      "column": "todo",
+      "column": "done",
       "what": "G17 v0.2.0: configurable session createSession({clientId, scopes, hosts, domain}) so Gmail"
+    },
+    {
+      "id": "G25",
+      "column": "doing",
+      "what": "AD-2 (low): Appdata /test/ page (site/test/test.js) creates a GIS token client without inc"
+    },
+    {
+      "id": "G26",
+      "column": "done",
+      "what": "G17 Gmail module (list, get, send, reply, labels; metadata first, restricted reads behind "
+    },
+    {
+      "id": "G27",
+      "column": "todo",
+      "what": "GM-1 (low): G17 gmail.mjs ADDRESS accepts unbalanced <> and unquoted commas in display nam"
+    },
+    {
+      "id": "G28",
+      "column": "todo",
+      "what": "G17 v0.4.0 for the Gmail pages: text(message) plain text only, thread(id), search notes, G"
     }
   ]
 }

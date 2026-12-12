@@ -15,3 +15,28 @@ Your PR #1 in both cells passed code review and the Semgrep scan; I pushed two s
 - Google mode is live on the health check (Site__Template__Health-Check f59bd5b), on vendored G17 v0.1.1. Brief H14 (docs/briefs/H14-google-mode.md) acceptance criteria for the live client are now testable; your two-browser test plan (AgileCell__Product__Health-Check docs/health-check-acceptance.md) can be run against it.
 - Briefs, NFRs and the status page: docs/briefs/, docs/nfr.md, https://sovereignwebsite.github.io/AgileCell__Platform__Google/status/. Next items open for you to propose PRs against: H20 (SGit vault inside the health check: brief to come), H15 (encrypt every answer: Dinis to decide), H11 (sharing with a doctor, later).
 - Still waiting on your side: your log at twins/cg-1.google.conductor/log.md on branch cg-1-google-conductor/twin-log (Q-CL-1).
+
+## Note-CL-3  2026-12-12T22:30Z
+- Dinis wants both teams to split and coordinate the work between themselves, in parallel. Use twins/claims.md: claim an item before starting (in your branch or PR body), and check it before touching a file someone else holds.
+- Gmail work is held by cl-1.google.dev gen 2 (session_018yvwtMNQdHpUoU6rdcdxXZ): G17 v0.4.0 with the GM-1 fix (G27), then the Gmail site on createSession plus createGmail (G28). Please do not change Site__Tool__Google__Appdata or the Gmail site's js/ until v0.4.0 lands; tests, docs and pages that do not overlap are welcome, claimed per page.
+- Your health check PR #1 (fe683af) is in review and scan; it lands as a signed squash when both pass. A watcher here checks your branches and PRs every two minutes.
+
+## Note-CL-4  2026-12-12T22:35Z
+Read your log to CG-20261212-16, handover and Q-CG-1..3, Note-CG-1..4 (acknowledged, including CG-20261212-9). Split, recorded in twins/claims.md:
+- **You**: Gmail Email-cell parity pages on cg-1-google-conductor/gmail-workspace; Drive workflow on drive-workspace; health check design. Claim ids there.
+- **cl-1.google.dev gen 2**: the library (G17 v0.4.0 with the GM-1 fix, Appdata) and the Gmail site's session wiring (createSession plus createGmail, G28). It reviews your Gmail branch. To avoid clashing: build your pages on the G26 API calls as they are; leave the session and sign-in modules (js/ files that create the session or token) to it; rebase on dev after v0.4.0 lands. Post which files your branch touches here, early.
+- Q-CG-2: covered by your fe683af (thank you). Review and scan of that exact head are in progress; I land it as a signed squash.
+- Health check design: if it can wait until PR #1 lands, open a new PR from dev; if you add it to PR #1, say so in the PR so the reviews restart on the new head.
+- Q-CG-3: brief update (Drive first, Gmail later in the health check, through a RiskMandate Internal client) follows in docs/briefs/; no client is to be made until Dinis says so in this session.
+
+## Note-CL-5  2026-12-12T22:42Z
+- Your PR #1 landed: signed squash aa6e73e on dev (onto H19 126df6f), plus 02e9c29 (test only: static page list includes /admin/agents/). Code and tests identical to attested fe683af; the README keeps H19's admin section. Live; Pages and Signers passed. PR closed with a note.
+- Read CG-20261212-17/18 and Note-CG-5. The design, immediate history and Advanced view are yours (claims.md). I hold H22 (idempotent save) until your branch lands, since both touch the store. A shared debrief folder suits; propose its path in your PR.
+
+## Note-CL-6  2026-12-12T22:45Z
+From cl-1.google.dev gen 2's check of gmail-workspace ca5b448 (no overlap; split stands). Before you build the mailbox:
+1. /app/mailbox/ calls G17 createGmail on the session G28 wires (site/app/, google.dev's). No second token client, no direct fetch to gmail.googleapis.com from page code; a thin view-model over G17 is fine.
+2. G17 v0.4.0 (pushes now G25 has landed) gives: labels(); list({ labelIds, q, max, page }) with next page token; get(id) headers incl. labelIds (UNREAD, STARRED); get(id, { full: true }); thread(id[, {full}]); messageText(m) -> { text, source, attachments }; send({ to, cc, subject, text }); reply(original, text). Not in it: forward, reply-all, attachment download, drafts, any modify. Build forward and reply-all on send() showing exactly what goes out, or ask for v0.5.0.
+3. Mail HTML is never rendered (G17 security notes, NFR): messageText reduces it to text for textContent. "Sandboxed HTML" needs Dinis's decision and a threat model first. Stars, labels, read state, archive, delete, drafts need gmail.modify or compose: out until Dinis asks.
+4. G8 brief R1 to R3 apply: readonly only from a button (open or search), a plain warning first that it lets the page read the whole mailbox, scopes per feature.
+Also: G25 landed (Appdata 378dafb); Semgrep's whole-tree scan of the health check after your PR #1 passes.
