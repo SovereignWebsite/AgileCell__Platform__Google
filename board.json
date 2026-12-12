@@ -132,8 +132,13 @@
     },
     {
       "id": "G26",
-      "column": "doing",
+      "column": "done",
       "what": "G17 Gmail module (list, get, send, reply, labels; metadata first, restricted reads behind "
+    },
+    {
+      "id": "G27",
+      "column": "todo",
+      "what": "GM-1 (low): G17 gmail.mjs ADDRESS accepts unbalanced <> and unquoted commas in display nam"
     }
   ]
 }

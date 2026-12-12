@@ -196,15 +196,23 @@
       "owner": "cl-1.gcp via keeper cl-1.google.tools",
       "status": "doing",
       "asked": "2026-12-12T22:13Z",
-      "note": "fix attested pass on branch (8d53834; rebased 728fb26 needs its own scan); close when it lands"
+      "note": "rebased fix 728fb26 attested pass (349deb2); close when it lands"
     },
     {
       "id": "G26",
       "what": "G17 Gmail module (list, get, send, reply, labels; metadata first, restricted reads behind explicit buttons; scopes per action, incremental; tokens memory only) on createSession, so the Gmail tool, the CRM and others share one attested library, each with its own client config",
       "owner": "cl-1.google.dev (library); cl-1.google.tools consumes in the Gmail site",
-      "status": "doing",
+      "status": "done",
       "asked": "2026-12-12T22:15Z",
-      "note": "G17 v0.3.0 Gmail module pushed: Site__Tool__Google__Appdata 8f8de87 (18/18 tests, fake Gmail only); attestation pending; live test needs the G8 client"
+      "note": "G17 v0.3.0 Gmail module pushed: Site__Tool__Google__Appdata 8f8de87 (18/18 tests, fake Gmail only); attestation pending; live test needs the G8 client",
+      "done": "G17 v0.3.0 Gmail module, Appdata 8f8de87, attested pass (Site__Platform__Semgrep 349deb2); live test waits on the G8 client"
+    },
+    {
+      "id": "G27",
+      "what": "GM-1 (low): G17 gmail.mjs ADDRESS accepts unbalanced <> and unquoted commas in display names (no extra address possible; ambiguous header)",
+      "owner": "cl-1.google.dev gen 2",
+      "status": "todo",
+      "asked": "2026-12-12T22:25Z"
     }
   ]
 }
