@@ -30,3 +30,4 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - 2026-12-12T21:56Z: G6 done: Chat code moved to its own repository (Chat 423a859), landed by cl-1.google.tools after review and scan.
 - 2026-12-12T21:59Z: Chat manifest b0fc550 and Drive chat-staging removal 6721451 attested pass; CH-1 low logged as G23 for cl-1.google.tools.
 - 2026-12-12T22:03Z: whole-tree scans of both landed ChatGPT squashes pass (Semgrep e1077ba); G23 closed.
+- 2026-12-12T22:04Z: Chat 79208c9 and Drive 8ae3470 landed by cl-1.google.tools (review and scan pass); G8 Gmail sign-in next, to the G8-G9 brief, on RiskMandate Internal per the approved permission classes.
