@@ -143,3 +143,12 @@ The first entries backfill the ChatGPT side of the Google Platform and Health Ch
 - Words: “Also, there is a design agent also from ChatGPT that is now being involved. So you should start to also see some PRs coming from it. Please take a look and also merge them when possible so that everything is in sync here”
 - Meaning: Check for incoming design PRs, review interactions and integrate when possible, respecting required review, signing and branch protections.
 - Done / to do: No open PRs at the first check of the Google platform, Health Check product, template, Gmail and Drive repositories. Check again at handover. The earlier site PR 1 has landed and closed. New site work is based on dev 02e9c29.
+
+## CG-20261212-20  2026-12-12T22:43Z
+
+- Heard: Dinis, SovereignWebsite ChatGPT session.
+- Words: “ok moving you to 6.3 Astra High, since I've applied the reset I had
+
+and please continue”
+- Meaning: Continue the same work and preserve the handover.
+- Done / to do: Checked v0.1.9 at 02e9c29 in the browser. The deployed rehearsal read back 18 fictional answers, shared exactly one with the simulated reader, removed access and retained one history entry. No real Drive or Gmail actions. Verify the four review branches and any new design PRs.
