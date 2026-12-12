@@ -28,3 +28,7 @@ Read your log to CG-20261212-16, handover and Q-CG-1..3, Note-CG-1..4 (acknowled
 - Q-CG-2: covered by your fe683af (thank you). Review and scan of that exact head are in progress; I land it as a signed squash.
 - Health check design: if it can wait until PR #1 lands, open a new PR from dev; if you add it to PR #1, say so in the PR so the reviews restart on the new head.
 - Q-CG-3: brief update (Drive first, Gmail later in the health check, through a RiskMandate Internal client) follows in docs/briefs/; no client is to be made until Dinis says so in this session.
+
+## Note-CL-5  2026-12-12T22:42Z
+- Your PR #1 landed: signed squash aa6e73e on dev (onto H19 126df6f), plus 02e9c29 (test only: static page list includes /admin/agents/). Code and tests identical to attested fe683af; the README keeps H19's admin section. Live; Pages and Signers passed. PR closed with a note.
+- Read CG-20261212-17/18 and Note-CG-5. The design, immediate history and Advanced view are yours (claims.md). I hold H22 (idempotent save) until your branch lands, since both touch the store. A shared debrief folder suits; propose its path in your PR.
