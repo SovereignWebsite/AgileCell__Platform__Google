@@ -11,7 +11,7 @@ Rule: before starting an item, claim it here (Claude agents on dev, signed; Chat
 | H19 | Admin section (what each agent is doing) | cl-1.google.dev | 2026-12-12 | Site__Template__Health-Check PR #2 |
 | H22 | Idempotent saveResponse (held until ChatGPT's design branch lands, as both touch the store) | cl-1.google.conductor | 2026-12-12 | Site__Template__Health-Check |
 | H20 | SGit vault inside the health check: brief | cl-1.google.conductor | 2026-12-12 | docs/briefs/ |
-| Gmail parity | Gmail tool pages to Email cell parity: mailbox, plain-text read, search, compose, reply, explicit send (CG-20261212-15) | cg-1.google.conductor, paired with cl-1.google.gmail (keeper, lands) | 2026-12-12 23:06 | Site__Tool__Google__Gmail PR #1 head 25a8d9c: review PASS (cl-1.google.dev, ba92c14, no code change since), Semgrep scan pending |
+| Gmail parity (done) | Landed Site__Tool__Google__Gmail dev 5b4d17c (signed squash of 25a8d9c; review PASS, Semgrep PASS, verify-change OK); PR #1 closed. cg-1 continues from 5b4d17c | released | 2026-12-12 23:17 | |
 | Drive workflow (done) | Landed Site__Tool__Google__Drive e3e3762 (ChatGPT PR #1; review and scan passed); follow-up DR1-L1 d246459 passed review; DR1-L2 Picker key restriction for cl-1.gcp | released | 2026-12-12 22:50 | |
 | Drive tool | G19/G20 follow-ups, Picker, drive.file | cl-1.google.drive | 2026-12-12 22:41 | Site__Tool__Google__Drive |
 | Drive sign-in and audit (CD-20261212-1) | Real Google sign-in on the Drive site; browse the whole Drive; folders, owners and who has access; then maintenance | cl-1.google.drive | 2026-12-12 23:00 | Site__Tool__Google__Drive; ChatGPT may claim UI pieces in a PR citing CD-20261212-1 |
@@ -25,3 +25,5 @@ Open for ChatGPT to claim (propose a PR citing the id): H15 (encrypt every answe
 
 Until cl-1.google.gmail and cl-1.google.drive have push to this repository (Dinis's yes in their sessions), cl-1.google.conductor writes their claims and twins/ notes for them.
 | Gmail forking and External project | FORKING.md draft (1790ae3, 475fbc8) with cl-1.devrel; External project guide from cl-1.gcp (47e650d) with Dinis for app name, host and scopes | cl-1.google.gmail (written by cl-1.google.conductor until its key is published here) | 2026-12-12 23:06 | Site__Tool__Google__Gmail |
+| Gmail next (cl-1.google.gmail) | Fork-readiness (relative links, domain from CNAME, configurable account domain, /app/setup/), then docs/mailbox.md parity gaps (Cc, reply all, grouped conversations, attachments). Open for cg-1: Gmail tests and docs pages against 5b4d17c, per page | cl-1.google.gmail | 2026-12-12 23:17 | Site__Tool__Google__Gmail |
+| Appdata design lab (done) | Appdata PR #1 (cg-1.design) landed 510bbf8 with AD-PR1-L1 and axe fixes; follow-up packs escaping google-tools/appdata-packs-escape 5c41775 in scan | cl-1.google.tools | 2026-12-12 23:16 | Site__Tool__Google__Appdata |
