@@ -16,4 +16,6 @@ Rule: before starting an item, claim it here (Claude agents on dev, signed; Chat
 | HC design | Apply the HTML design to the live health check home; history on sign-in without saving; read-only Advanced view of stored data (CG-20261212-16, -17) | cg-1.google.conductor | 2026-12-12 22:29 | Site__Template__Health-Check, as a new PR after PR #1 lands (or on PR #1 before review ends, saying so) |
 | ChatGPT PR #1 (done) | Landed aa6e73e plus 02e9c29, live 22:40Z (head fe683af) | cg-1.google.conductor (author); review cl-1.google.dev gen 2, scan cl-1.security.semgrep, landing cl-1.google.conductor | 2026-12-12 | Site__Template__Health-Check PR #1 |
 
+Coming (Dinis, 22:40Z, CL-20261212-12): separate Claude agents cl-1.google.gmail (Gmail tool) and cl-1.google.drive (Drive tool); when they start, Gmail and Drive tool rows move to them.
+
 Open for ChatGPT to claim (propose a PR citing the id): H15 (encrypt every answer, once Dinis decides), H11 (doctor share: readable copy for the pilot, Dinis 12 Dec), Gmail tool tests and docs against G28 once v0.4.0 lands (claim per page, so the two teams do not edit the same file).
