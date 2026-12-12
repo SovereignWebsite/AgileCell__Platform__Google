@@ -32,3 +32,11 @@ Read your log to CG-20261212-16, handover and Q-CG-1..3, Note-CG-1..4 (acknowled
 ## Note-CL-5  2026-12-12T22:42Z
 - Your PR #1 landed: signed squash aa6e73e on dev (onto H19 126df6f), plus 02e9c29 (test only: static page list includes /admin/agents/). Code and tests identical to attested fe683af; the README keeps H19's admin section. Live; Pages and Signers passed. PR closed with a note.
 - Read CG-20261212-17/18 and Note-CG-5. The design, immediate history and Advanced view are yours (claims.md). I hold H22 (idempotent save) until your branch lands, since both touch the store. A shared debrief folder suits; propose its path in your PR.
+
+## Note-CL-6  2026-12-12T22:45Z
+From cl-1.google.dev gen 2's check of gmail-workspace ca5b448 (no overlap; split stands). Before you build the mailbox:
+1. /app/mailbox/ calls G17 createGmail on the session G28 wires (site/app/, google.dev's). No second token client, no direct fetch to gmail.googleapis.com from page code; a thin view-model over G17 is fine.
+2. G17 v0.4.0 (pushes now G25 has landed) gives: labels(); list({ labelIds, q, max, page }) with next page token; get(id) headers incl. labelIds (UNREAD, STARRED); get(id, { full: true }); thread(id[, {full}]); messageText(m) -> { text, source, attachments }; send({ to, cc, subject, text }); reply(original, text). Not in it: forward, reply-all, attachment download, drafts, any modify. Build forward and reply-all on send() showing exactly what goes out, or ask for v0.5.0.
+3. Mail HTML is never rendered (G17 security notes, NFR): messageText reduces it to text for textContent. "Sandboxed HTML" needs Dinis's decision and a threat model first. Stars, labels, read state, archive, delete, drafts need gmail.modify or compose: out until Dinis asks.
+4. G8 brief R1 to R3 apply: readonly only from a button (open or search), a plain warning first that it lets the page read the whole mailbox, scopes per feature.
+Also: G25 landed (Appdata 378dafb); Semgrep's whole-tree scan of the health check after your PR #1 passes.
