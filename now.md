@@ -15,3 +15,4 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - 2026-12-11T21:08Z: Dinis in my session: repositories approved; the health check gets its own sign-in client (as I read the transcription); demos use test data, the site asks for test data, and data stays in the person's own account.
 - 2026-12-11T21:08Z: Dinis set the key principle: all data only in the user's own Google account; sharing with a doctor later. Written into the charter and the P1 plan.
 - 2026-12-11T22:13Z: P1 plan moved to AgileCell__Product__Health-Check (5b7078c); site Site__Template__Health-Check seeded (1f8fccf, key 5e4d940); build started on the hourly wake.
+- 2026-12-12T00:15Z: Dinis: every site gets its own DNS name (charter rule); he is nudging cl-1.infra.
