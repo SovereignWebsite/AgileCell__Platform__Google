@@ -139,6 +139,11 @@
       "id": "G27",
       "column": "todo",
       "what": "GM-1 (low): G17 gmail.mjs ADDRESS accepts unbalanced <> and unquoted commas in display nam"
+    },
+    {
+      "id": "G28",
+      "column": "todo",
+      "what": "G17 v0.4.0 for the Gmail pages: text(message) plain text only, thread(id), search notes, G"
     }
   ]
 }

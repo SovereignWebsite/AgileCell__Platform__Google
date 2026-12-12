@@ -213,6 +213,14 @@
       "owner": "cl-1.google.dev gen 2",
       "status": "todo",
       "asked": "2026-12-12T22:25Z"
+    },
+    {
+      "id": "G28",
+      "what": "G17 v0.4.0 for the Gmail pages: text(message) plain text only, thread(id), search notes, GM-1 fix; then the Gmail site moves to createSession plus createGmail (cl-1.google.tools); gmail.modify and drafts out until Dinis asks",
+      "owner": "cl-1.google.dev gen 2; cl-1.google.tools",
+      "status": "todo",
+      "asked": "2026-12-12T22:26Z",
+      "basis": "Dinis in cl-1.google.dev's session 22:20:50Z: the Gmail connector and the Gmail pages"
     }
   ]
 }
