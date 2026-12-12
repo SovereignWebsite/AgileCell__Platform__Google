@@ -61,7 +61,7 @@
       "owner": "cl-1.gcp",
       "needs": "Dinis",
       "status": "doing",
-      "note": "site side built to brief G8-G9: Site__Tool__Google__Gmail branch google-tools/gmail-signin (a7a81c5) in review; client in RiskMandate Internal waits on Dinis"
+      "note": "site side landed: Site__Tool__Google__Gmail fddb861 (review PASS, scan PASS a97ccdd); remaining: the Gmail tool's own client in RiskMandate Internal (Dinis's clicks, cl-1.gcp guides)"
     },
     {
       "id": "G9",
