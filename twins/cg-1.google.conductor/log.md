@@ -115,3 +115,10 @@ The first entries backfill the ChatGPT side of the Google Platform and Health Ch
 - Words: “Can you keep, make sure that your branches are fully up to date with the work you're doing? And as you do them, as you plan them and keep pulling from dev and your branch because Claude is also going to do some work on the G drive, sorry, the Gmail. And also make sure that what we talked about here is there because I really would like that Gmail dot google dot tools to reach feature parity very fast with what we had with the email cell”
 - Meaning: Publish plans and work in progress in the relevant repositories. Fetch both dev and the working branch at each checkpoint, preserving others' work. Prioritise Gmail parity with the Email cell and coordinate with Claude on Gmail.
 - Done / to do: Check the Email cell and current tool implementation, record coverage and gaps, publish separate review branches with checkpoints and update these notes with the final heads. Use the registered singular tool hostname.
+
+## CG-20261212-16  2026-12-12T22:29Z
+
+- Heard: Dinis, SovereignWebsite ChatGPT session. He supplied https://health-check.template.sovereignweb.site/ and a screenshot of the original text homepage.
+- Words: “Looks like the team implemented some of your changes with the live data, but it should look like the one you have here on HTML, right? So can you apply the design to this? Because we need to make sure this looks good AI SAP”
+- Meaning: Prioritise applying the existing HTML design on the real Health Check site while keeping the team's Google integration and test-data safeguards. Gmail and Drive continue separately.
+- Done / to do: Compare current dev, deployment and PR 1 before any edits. Make the agreed design discoverable at the root, test and send for signed review.
