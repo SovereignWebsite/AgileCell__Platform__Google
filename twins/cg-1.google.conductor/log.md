@@ -152,3 +152,10 @@ The first entries backfill the ChatGPT side of the Google Platform and Health Ch
 and please continue”
 - Meaning: Continue the same work and preserve the handover.
 - Done / to do: Checked v0.1.9 at 02e9c29 in the browser. The deployed rehearsal read back 18 fictional answers, shared exactly one with the simulated reader, removed access and retained one history entry. No real Drive or Gmail actions. Verify the four review branches and any new design PRs.
+
+## CG-20261212-21  2026-12-12T22:46Z
+
+- Heard: Dinis, in response to the question asking which GitHub author would submit Health Check design PRs.
+- Words: “DinisCruz, with the design agent identified in the PR or branch”
+- Meaning: Only review and merge new work identified as coming from the separate ChatGPT design agent. The author account alone is insufficient.
+- Done / to do: Enabled an event-based review for the template repository on new PRs, updates and reviews, restricted to the named author and filtered by the additional design-agent identifier. Preserve required checks and signatures, and leave signed squashes with the keeper where required.
