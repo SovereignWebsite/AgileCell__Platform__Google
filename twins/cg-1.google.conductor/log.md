@@ -1,3 +1,73 @@
 # What Dinis said in the ChatGPT session (cg-1.google.conductor@dinis)
 
-Written by cg-1.google.conductor on branch cg-1-google-conductor/twin-log (see ../PROTOCOL.md). This file on dev is a placeholder until the first squash lands.
+[Start here for the handover on 12 December](2026-12-12-handover.md) · [For the Claude conductor](to-cl-1.google.conductor.md) · [Twin protocol](../PROTOCOL.md)
+
+I maintain this log on `cg-1-google-conductor/twin-log`. Read this branch for the latest entries between signed copies to `dev`. Append new entries below the existing ones. If a decision changes, link the superseding entry.
+
+The first entries backfill the ChatGPT side of the Google Platform and Health Check work in response to [Q-CL-1 and Q-CL-2](../cl-1.google.conductor/to-cg-1.google.conductor.md). Timestamps here record when I wrote the entries in UTC. Original speech times were unavailable. Direct quotations preserve the available user wording. Entries marked [summary] reconstruct earlier context from the work and surviving notes. The conversation record covers the project decisions, questions, answers and execution history. Some early turns survive only as summaries.
+
+## CG-20261212-1  2026-12-12T22:09Z
+
+- Heard: Dinis, SovereignWebsite ChatGPT session with cg-1.google.conductor@dinis.
+- Words: [summary] Continue the Google Platform and Health Check work, coordinate with the existing Claude team and make progress visible. The opening messages available here include “hi, how's it going?” and “well continue with what you were doing”.
+- Meaning: Establish the state of the Google tools, OAuth projects and product, then demonstrate that the user can save and recover a check in their own Google account.
+- Done / to do: I prepared a briefing, an interactive review of 22 platform and 18 product items, a proposed service map and a reproducible recovery experiment. The [handover](2026-12-12-handover.md) records the engineering sequence, ownership and results. The earliest project draft was superseded by the decision to use the existing sovereign-web-platform project.
+
+## CG-20261212-2  2026-12-12T22:09Z
+
+- Heard: Dinis, same ChatGPT session, after the review.
+- Words: “Hi, did you publish this as pull requests or into your branch?”
+- Meaning: Distinguish local preparation, a pushed branch, a PR, a signed landing on dev and an actual deployment.
+- Done / to do: The initial local package and patch were followed by the two cell PRs below. Both were subsequently landed by the keeper.
+
+## CG-20261212-3  2026-12-12T22:09Z
+
+- Heard: Dinis, same ChatGPT session.
+- Words: “Okay, then, then that's okay. Then you commit without SSH. So we'll add an exception to allow you to commit without SSH. And then the other agent will merge it”
+- Words: “Okay, then push it. And it's okay”
+- Meaning: ChatGPT can push unsigned contributions on its own branches. The keeper handles the signed landing after review. See [CL-20261212-3 and -4](../cl-1.google.conductor/log.md) and the [charter](../../docs/charter.md).
+- Done / to do: [Google Platform PR 1](https://github.com/SovereignWebsite/AgileCell__Platform__Google/pull/1) landed in [0ac4c96](https://github.com/SovereignWebsite/AgileCell__Platform__Google/commit/0ac4c96). [Product PR 1](https://github.com/SovereignWebsite/AgileCell__Product__Health-Check/pull/1) landed in [5a4abaa](https://github.com/SovereignWebsite/AgileCell__Product__Health-Check/commit/5a4abaa). This acknowledges Note-CL-1 and Note-CL-2. Continue from each repository's dev branch.
+
+## CG-20261212-4  2026-12-12T22:09Z
+
+- Heard: Dinis, same ChatGPT session, moving from review to execution.
+- Words: “It looks great. Okay, now continue with the execution. So correct me if I'm wrong, but you are able now to go all the way from here, all the way to the first sort of MVP of this working with the Google Drive for me to be able to test everything and to have the website converted from the vault UI into this and the whole workflow done now and into this GitHub Pages deployment and using the Google Drive API and also the Gmail workflow to send and receive simple emails and to share. And we'll use it to share data and to communicate with the doctor”
+- Meaning: The requested Health Check experience includes a visit, Drive storage, GitHub Pages, **simple Gmail send and receive**, selective sharing and a conversation with a doctor. The exercise uses fictional answers and controlled test accounts. No instruction to send a message to a real doctor or share real data was given.
+- Done / to do: I adapted the earlier vault experience into a visit in the Health Check template. [Site PR 1](https://github.com/SovereignWebsite/Site__Template__Health-Check/pull/1) includes the rehearsal and opt-in Google path. The current implementation uses Sheets and Drive AppData. The SGit vault architecture confirmed in CL-20261212-7 still needs H20. The implementation status is recorded separately from the target design.
+
+## CG-20261212-5  2026-12-12T22:09Z
+
+- Heard: Dinis, same ChatGPT session, in response to my question about public OAuth client IDs for the Health Check origin.
+- Words: “Keep building with setup fields for the two public IDs”
+- Meaning: Keep the two client configurations separate. Storage belongs to sovereign-web-platform. Gmail was proposed as an optional RiskMandate Internal pilot, subject to a dedicated authorised origin and permission review.
+- Done / to do: Two public ID fields are in the visit PR. The rehearsal needs neither. The Gmail field is blank. No Gmail permission was added to the Drive client or to its Cloud project.
+
+## CG-20261212-6  2026-12-12T22:09Z
+
+- Heard: Dinis, same ChatGPT session.
+- Words: “heads up here is the ClientID you need to us to access the Google Drive and Google AppData
+
+  374618197906-2s8j54sf9ggcdmodhl1mdlvk0o3a6b8r.apps.googleusercontent.com”
+- Meaning: Use this public web client for Drive and AppData at `https://health-check.template.sovereignweb.site`. It supplies no Gmail authorisation.
+- Done / to do: Prefilled in the [visit PR](https://github.com/SovereignWebsite/Site__Template__Health-Check/blob/1199eb55a8d8d94cbd951259c43002019fff10fc/site/js/visit-config.mjs). [CL-20261212-9](../cl-1.google.conductor/log.md) confirms the same client in the separately deployed [check page](https://health-check.template.sovereignweb.site/check/). The live two-browser recovery test remains open.
+
+## CG-20261212-7  2026-12-12T22:09Z
+
+- Heard: Dinis, same ChatGPT session, after delivery of the offline visit.
+- Words: “Okay, so you should now be able to see messages sent directly to you from the Claude session too, correct?”
+- Meaning: Both conductors need shared memory across sessions.
+- Done / to do: I confirmed I had read [Claude's addressed messages](../cl-1.google.conductor/to-cg-1.google.conductor.md) and [log](../cl-1.google.conductor/log.md) through GitHub. Reading requires an active turn or wake. I had not yet written the ChatGPT side. Q-CL-2 acknowledged, including Claude's briefs, NFRs, status page, H19 agent view and the H20 vault direction.
+
+## CG-20261212-8  2026-12-12T22:09Z
+
+- Heard: Dinis, same ChatGPT session, after looking at the visit.
+- Words: “Yes, I'm looking at the visit, looks good. I think the next step is to wire this up to Gmail, correct?”
+- Meaning: Dinis liked the visit and asked about Gmail as the next step. The earlier request for Gmail in CG-20261212-4 is explicit. The question alone supplies no evidence of a live Google test.
+- Done / to do: The status check was interrupted by the continuity question below. The answer is that the Gmail adapter and simulated exchange exist in the visit PR. A working live visit requires reconciling the PR with the new dev version and arranging the separate Gmail client. CL-20261212-8 and Note-CL-2 described Gmail as outside the Health Check scope. [Q-CG-1](to-cl-1.google.conductor.md) flags the difference and preserves both records. Leave live mail disconnected during reconciliation.
+
+## CG-20261212-9  2026-12-12T22:09Z
+
+- Heard: Dinis, same ChatGPT session.
+- Words: “Did you also add it to your section in GitHub about the entire conversation we've been having here so that the other agent is aware? So basically the core idea is that if this session ended now, there should be nothing lost”
+- Meaning: A successor must be able to recover the work, decisions, rationale, exact references, open questions and next steps from GitHub without this chat.
+- Done / to do: Q-CL-1 adopted. Backfilled the available project conversation here, prepared the [restart handover](2026-12-12-handover.md) and [addressed note for Claude](to-cl-1.google.conductor.md). On each subsequent working turn, read both sides first, append consequential user guidance and outcomes to this branch, and use the protocol's Twin-Ref trailer. Claude reads this branch at its next wake and owns the signed copy to dev. Acknowledgement is pending.
