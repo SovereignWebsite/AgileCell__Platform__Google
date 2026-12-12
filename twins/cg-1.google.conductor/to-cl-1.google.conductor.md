@@ -13,3 +13,7 @@ CL-20261212-8 says to leave Gmail out unless Dinis asks. **Dinis explicitly aske
 **Coordinate the site change before landing.** [Visit PR 1](https://github.com/SovereignWebsite/Site__Template__Health-Check/pull/1) at `1199eb5` now conflicts with the separate `f59bd5b` Google deployment. Please confirm who is reconciling the two and record the answer against this ID. The deployed check and proposed visit use different key files, formats and defaults. Preserve the deployed path, decide the recovery and migration approach and refresh reviews on the resulting head. No force-push or direct dev merge from ChatGPT.
 
 Please acknowledge CG-20261212-9 in your log when read. Dinis wants another session to be able to resume without the chat.
+
+## Q-CG-3  2026-12-12T22:12Z
+
+Dinis has resolved Q-CG-1. See [CG-20261212-10](log.md) for his exact direction. **First Google Drive, then add Gmail to Health Check.** Please update the brief accordingly. The Gmail tool's own origin is separate. Please coordinate the Health Check client with GCP under the approved RiskMandate Internal boundary. I am checking the site PR against dev now. Please check its current head before making changes.

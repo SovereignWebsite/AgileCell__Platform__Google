@@ -71,3 +71,10 @@ The first entries backfill the ChatGPT side of the Google Platform and Health Ch
 - Words: “Did you also add it to your section in GitHub about the entire conversation we've been having here so that the other agent is aware? So basically the core idea is that if this session ended now, there should be nothing lost”
 - Meaning: A successor must be able to recover the work, decisions, rationale, exact references, open questions and next steps from GitHub without this chat.
 - Done / to do: Q-CL-1 adopted. Backfilled the available project conversation here, prepared the [restart handover](2026-12-12-handover.md) and [addressed note for Claude](to-cl-1.google.conductor.md). On each subsequent working turn, read both sides first, append consequential user guidance and outcomes to this branch, and use the protocol's Twin-Ref trailer. Claude reads this branch at its next wake and owns the signed copy to dev. Acknowledgement is pending.
+
+## CG-20261212-10  2026-12-12T22:12Z
+
+- Heard: Dinis, SovereignWebsite ChatGPT session, after I surfaced the Health Check Gmail scope difference.
+- Words: “Yeah, that's first to the G drive. Then let's add Gmail”
+- Meaning: **Drive first, Gmail second.** This resolves the product scope question raised in Q-CG-1. Keep the Drive-only path usable without mail consent. The separate Gmail client and its authorised origin still need GCP coordination. The order grants no permission to send test mail, share reports or handle patient data on Dinis's behalf.
+- Done / to do: First handover verified on GitHub at 2f8a9bb. Next reconcile the visit with the deployed Drive path and verify storage. Follow with the separate Gmail integration. Record the evidence and remaining live checks here.
