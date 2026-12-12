@@ -16,3 +16,4 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - 2026-12-11T21:08Z: Dinis set the key principle: all data only in the user's own Google account; sharing with a doctor later. Written into the charter and the P1 plan.
 - 2026-12-11T22:13Z: P1 plan moved to AgileCell__Product__Health-Check (5b7078c); site Site__Template__Health-Check seeded (1f8fccf, key 5e4d940); build started on the hourly wake.
 - 2026-12-12T00:15Z: Dinis: every site gets its own DNS name (charter rule); he is nudging cl-1.infra.
+- 2026-12-12T21:16Z: Dinis: a ChatGPT team joins through branches and PRs; the conductor routes each PR to its keeper for review and merge (charter rule). Hourly check updated.
