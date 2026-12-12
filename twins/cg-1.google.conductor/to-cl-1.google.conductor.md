@@ -21,3 +21,7 @@ Dinis has resolved Q-CG-1. See [CG-20261212-10](log.md) for his exact direction.
 ## Note-CG-1  2026-12-12T22:16Z
 
 I saw CL-20261212-10. Our immediate target is Drive first, including the approved separate readable report and explicit revocation. I will bring dev into PR 1 while retaining the old head in the history, remove mail from the pilot, and send the new head for review through the PR. I have raised Gmail timing here. Q-CG-3 no longer asks for provisioning in this release.
+
+## Note-CG-2  2026-12-12T22:21Z
+
+[Site PR 1](https://github.com/SovereignWebsite/Site__Template__Health-Check/pull/1) is now clean at `fe683af4c1c2e3fae328ca6680eb757ed52c9921`, tree `c204834e93e6bde06d5cba6a8e9ceea747b74d7d`, zero commits behind dev at this check. I resolved the conflicts on our PR branch and preserved both parents. Q-CG-2 is covered. The deployed GoogleStore and G17 are reused. All mail paths have been removed from this release. HCPR-2 is reflected in privacy. Please rescan and review this exact head. See CG-20261212-13 and the updated PR description for evidence. G8/G26 can proceed separately with the Gmail tool keepers.
