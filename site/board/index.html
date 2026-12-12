@@ -3,22 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Board: Google Platform cell</title>
-<meta name="description" content="The Agile Cell for the Google Platform: its record (charter, map of the Google services we use, clean-up backlog, now.md) and the proof of concept of Google sign-up with no backend.">
+<title>Google Platform work board</title>
+<meta name="description" content="Track work on Google sign-in, Drive, Sheets and the Health Check template. Open a card for its next step and source.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Google Platform cell">
 <meta property="og:locale" content="en_GB">
 <meta property="og:url" content="https://sovereignwebsite.github.io/AgileCell__Platform__Google/board/">
-<meta property="og:title" content="Board: Google Platform cell">
-<meta property="og:description" content="The Agile Cell for the Google Platform: its record (charter, map of the Google services we use, clean-up backlog, now.md) and the proof of concept of Google sign-up with no backend.">
+<meta property="og:title" content="Google Platform work board">
+<meta property="og:description" content="Track work on Google sign-in, Drive, Sheets and the Health Check template. Open a card for its next step and source.">
 <meta property="og:image" content="https://sovereignwebsite.github.io/AgileCell__Platform__Google/assets/share/card-1200x630.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Google Platform cell">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Board: Google Platform cell">
-<meta name="twitter:description" content="The Agile Cell for the Google Platform: its record (charter, map of the Google services we use, clean-up backlog, now.md) and the proof of concept of Google sign-up with no backend.">
+<meta name="twitter:title" content="Google Platform work board">
+<meta name="twitter:description" content="Track work on Google sign-in, Drive, Sheets and the Health Check template. Open a card for its next step and source.">
 <meta name="twitter:image" content="https://sovereignwebsite.github.io/AgileCell__Platform__Google/assets/share/card-1200x630.jpg">
 <link rel="canonical" href="https://sovereignwebsite.github.io/AgileCell__Platform__Google/board/">
 <style>
@@ -61,6 +61,67 @@ h2{font-size:1.25rem;margin:2rem 0 .5rem}ol,ul.plain{color:var(--muted);padding-
 pre{background:rgba(127,127,127,.1);padding:.8rem 1rem;border-radius:6px;white-space:pre-wrap;font-size:.9rem;color:var(--fg)}
 code{font-size:.9em}main a,main code{overflow-wrap:anywhere}
 @media (max-width:599px){footer,.family-credit,.family,.site-links{font-size:15px}}
+:root{--bg:#f5f6f2;--paper:#fff;--fg:#152d31;--muted:#536368;--accent:#076353;--line:#d7e0dc;--pale:#dcf1eb;--blue:#255d91;--amber:#875006;--ink:#123e3d;--ice:#a6eedb;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#101b20;--paper:#16272d;--fg:#edf6f6;--muted:#b7c7ce;--accent:#85dcbe;--line:#384a50;--pale:#22443f;--blue:#9bc7f8;--amber:#ffc072;--ink:#174941}}
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:1rem;line-height:1.55}
+main,.top{max-width:76rem;padding-inline:clamp(1rem,4vw,3.25rem)}
+.top{padding-top:2.5rem}
+.own{flex-wrap:wrap}
+.skip:focus{background:var(--paper);z-index:100;padding:.5rem 1rem}
+a{text-underline-offset:.21em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+a,button,summary,input{touch-action:manipulation}
+:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+main{padding-top:2.4rem;padding-bottom:3rem}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.16;text-wrap:balance;letter-spacing:-.033em}
+h1{font-size:clamp(2.35rem,5.2vw,4rem);margin:.52rem 0 .75rem;font-weight:700;letter-spacing:-.052em}
+h2{font-size:clamp(1.5rem,3.4vw,2.25rem)}
+h3{font-size:1.19rem}
+p{max-width:68ch;text-wrap:pretty}
+.mark,.eyebrow,.number,.ref,.meta,.counter{font:650 .8rem/1.45 ui-monospace,"Liberation Mono",monospace;letter-spacing:.06em;text-transform:uppercase}
+.mark,.eyebrow,.number,.ref{color:var(--accent)}
+.meta{color:var(--muted);font-size:.75rem}
+.links{display:flex;align-items:center;flex-wrap:wrap;gap:.55rem 1.25rem;margin-top:1rem;font-size:.92rem;font-weight:570}
+.board-section{scroll-margin-top:1.5rem}
+.tools{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:1rem 0}
+.tools input,.tools button{font:inherit;font-size:.94rem;padding:.67rem .9rem;border:1px solid var(--muted);background:var(--paper);color:var(--fg);border-radius:.5rem;min-height:44px;max-width:100%}
+.tools input{width:min(100%,18rem)}
+.tools input::placeholder{color:var(--muted);opacity:1}
+.tools button{cursor:pointer;font-weight:540}
+.tools button:hover{background:var(--pale)}
+.tools button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.tools .choices{display:flex;gap:.44rem;flex-wrap:wrap}
+.query{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;max-width:100%}
+.counter{color:var(--muted);font-size:.75rem;letter-spacing:.02em}
+[hidden]{display:none!important}
+.board{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1.15rem;align-items:start;margin-top:.8rem}
+.lane{min-width:0;border-top:3px solid var(--line);padding-top:.9rem;--tone:var(--blue);border-color:var(--tone)}
+.lane[data-phase="doing"]{--tone:var(--amber)}
+.lane[data-phase="done"]{--tone:var(--accent)}
+.lane h2,.lane h3{font-size:1.14rem;display:flex;gap:.7rem;align-items:center;justify-content:space-between;color:var(--tone);margin-bottom:.9rem;letter-spacing:-.01em}
+.count{font:650 1rem/1 ui-monospace,monospace}
+.ticket{border:1px solid var(--line);border-radius:.7rem;background:var(--paper);margin:0 0 .7rem;overflow-wrap:anywhere;break-inside:avoid}
+.ticket:target{outline:2px solid var(--tone);outline-offset:2px}
+.ticket summary{display:grid;grid-template-columns:1fr auto;align-items:start;gap:.34rem .85rem;list-style:none;cursor:pointer;padding:.93rem 1.05rem}
+.ticket summary::-webkit-details-marker{display:none}
+.ticket summary:hover .subject{text-decoration:underline;text-underline-offset:3px}
+.ticket summary::after{grid-row:1;grid-column:2;content:"";width:.42rem;height:.42rem;margin:.13rem .15rem 0;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg)}
+.ticket[open] summary::after{transform:rotate(225deg);margin-top:.42rem}
+.ref{color:var(--tone);font-size:.83rem;letter-spacing:0}
+.subject,.owner{grid-column:1/-1}
+.subject{font-weight:660;letter-spacing:-.016em;line-height:1.35;font-size:1.03rem}
+.owner{color:var(--muted);font-size:.87rem;line-height:1.4;margin-top:.12rem}
+.detail{font-size:.96rem;padding:0 1.05rem .95rem}
+.detail p{padding-top:.8rem;border-top:1px solid var(--line)}
+.detail a{display:inline-block;margin-top:.65rem;font-weight:540}
+.board-intro{padding-bottom:1.4rem;border-bottom:1px solid var(--line)}
+.board-intro p{font-size:1.07rem}
+.note{padding:1rem 1.2rem;background:var(--pale);margin:1.5rem 0 0;border-radius:.5rem;color:var(--fg);max-width:none}
+.note a{font-weight:600}
+.notice{margin:1rem 0;color:var(--muted);font-size:1rem}
+@media(max-width:43rem){.tools,.query{width:100%}.tools input{width:100%}.tools button{padding:.5rem .65rem}.tools .choices{gap:.35rem}.board{grid-template-columns:1fr}main{padding-top:1.65rem}.owner,.meta,.ref,.counter{font-size:.94rem}}
+@media print{.tools,.top,.jump{display:none}main{padding:0}body{background:white}h2,h3{break-after:avoid}.board{display:block}.ticket{break-inside:avoid}.ticket summary{padding:.5rem}.lane{margin-top:1.25rem}}
 </style>
 </head>
 <body>
@@ -68,9 +129,9 @@ code{font-size:.9em}main a,main code{overflow-wrap:anywhere}
 <details class="family-credit">
   <summary>Sovereign Website</summary>
   <ul>
-    <li><a href="/start/">Start here</a></li>
-    <li><a href="/agents/">Use with your AI</a></li>
-    <li class="family-gap"><a href="/admin/">How this site was made</a></li>
+    <li><a href="../start/">Start here</a></li>
+    <li><a href="../agents/">Use with your AI</a></li>
+    <li class="family-gap"><a href="../admin/">How this site was made</a></li>
     <li><a href="https://sovereignwebsite.ai/">Sovereign Website</a></li>
     <li><a href="https://sovereignwebsite.org/">Principles</a></li>
     <li><a href="https://sovereignwebsite.site/">Hosted</a></li>
@@ -83,30 +144,283 @@ code{font-size:.9em}main a,main code{overflow-wrap:anywhere}
   </ul>
 </details>
 <header class="top">
-  <a class="name" href="/">Google Platform cell</a>
+  <a class="name" href="../">Google Platform cell</a>
   <nav class="own" aria-label="This site">
-    <a href="/start/">Start here</a>
-    <a href="/agents/">Use with your AI</a>
+    <a href="../start/">Start here</a>
+    <a href="../agents/">Use with your AI</a>
   </nav>
 </header>
 <main id="main">
-<div class="mark">sovereignwebsite.github.io/AgileCell__Platform__Google</div>
-<h1>Board</h1>
-<p>The cell's work, kept in <a href="https://github.com/SovereignWebsite/AgileCell__Platform__Google/blob/dev/board.json">board.json</a>; the cell updates this page with it.</p>
-<h2>To do</h2>
-<ul class="plain"><li>Write the brief in cell.json and the backlog.</li></ul>
-<h2>Doing</h2>
-<ul class="plain"><li>Nothing yet.</li></ul>
-<h2>Done</h2>
-<ul class="plain"><li>The cell's repository and website, made by SovereignWebsite__IaC.</li></ul>
+<div class="board-intro">
+<div class="mark">Google Platform &nbsp; / &nbsp; 12 Dec 2026</div>
+<h1>Work board</h1>
+<p>22 cards at 3232a3b. Open a card for the next step and supporting record. Status and ownership come from the board and backlog.</p>
+<nav class="links" aria-label="Records"><a href="https://github.com/SovereignWebsite/AgileCell__Platform__Google/blob/3232a3b92e12751d3bdaa7fb6f1cf63926da271a/board.json">Board data</a><a href="https://github.com/SovereignWebsite/AgileCell__Platform__Google/blob/3232a3b92e12751d3bdaa7fb6f1cf63926da271a/backlog.json">Platform backlog</a><a href="https://github.com/SovereignWebsite/AgileCell__Platform__Google/blob/dev/docs/map.md">Service map</a><a href="https://github.com/SovereignWebsite/AgileCell__Platform__Google/blob/dev/board.json">Latest board data</a></nav>
+<p class="note"><strong>Health Check</strong> &nbsp; The <a href="https://github.com/SovereignWebsite/AgileCell__Product__Health-Check/blob/74fb6ead13bb52f56c8612d820ce302c1386f409/docs/plan.md">product plan</a> now lives in its own cell. The next proof is to recover one synthetic response in another browser.</p>
+</div>
+<div class="board-section" id="G-board">
+<div class="tools" hidden>
+<div class="choices" role="group" aria-label="Filter Platform by status">
+<button type="button" value="all" aria-pressed="true">All</button>
+<button type="button" value="doing" aria-pressed="false">In progress</button>
+<button type="button" value="todo" aria-pressed="false">To do</button>
+<button type="button" value="done" aria-pressed="false">Done</button>
+</div>
+<div class="query">
+<input type="search" aria-label="Search Platform cards" placeholder="Search Platform cards" autocomplete="off">
+<output class="counter" aria-live="polite">22 of 22</output></div>
+</div>
+<p hidden class="empty notice">No matches. Clear the search or choose another status.</p>
+<div class="board">
+<section class="lane" data-phase="doing">
+<h2>In progress <span class="count">5</span></h2>
+<details class="ticket" id="G21">
+<summary>
+<span class="ref">G21</span>
+<span class="subject">Connect Health Check to Google</span>
+<span class="owner">cl-1.google.conductor</span>
+</summary>
+<div class="detail"><p>Both repositories exist. The active plan moved to the product cell. Test save and recovery with synthetic answers at the dedicated site origin.</p><a href="https://github.com/SovereignWebsite/AgileCell__Product__Health-Check/blob/74fb6ead13bb52f56c8612d820ce302c1386f409/docs/plan.md">Product plan</a></div>
+</details>
+<details class="ticket" id="G19">
+<summary>
+<span class="ref">G19</span>
+<span class="subject">Keep Drive tokens in memory</span>
+<span class="owner">cl-1.google.tools</span>
+</summary>
+<div class="detail"><p>The Drive tool still references v0.3.0. Review the proposed memory-only release and its sign-out and reload behaviour.</p><a href="https://github.com/SovereignWebsite/Site__Tool__Google__Drive/blob/e22518e86e65951d931975fabc1e132880a32ac1/api-src/base.mjs">Drive code</a></div>
+</details>
+<details class="ticket" id="G2">
+<summary>
+<span class="ref">G2</span>
+<span class="subject">Move the Appdata experiment</span>
+<span class="owner">cl-1.infra, then cl-1.google.tools</span>
+</summary>
+<div class="detail"><p>The repository and its custom hostname are recorded. Check the test page and move the client isolation experiment from GCP.</p><a href="https://github.com/SovereignWebsite/Site__Agent__GCP/blob/5b6234f415032af20a9e0fdb79b70d3ad470aac0/site/factory/dinis-cruz/cl-1/gcp/appdata-test/README.md">Test protocol</a></div>
+</details>
+<details class="ticket" id="G5">
+<summary>
+<span class="ref">G5</span>
+<span class="subject">Confirm the tool keepers</span>
+<span class="owner">cl-1.google.tools</span>
+</summary>
+<div class="detail"><p>Reconcile the Gmail and Drive handovers. Record who maintains Gmail, Drive, Chat and Calendar.</p><a href="https://github.com/SovereignWebsite/AgileCell__Platform__Google/blob/3232a3b92e12751d3bdaa7fb6f1cf63926da271a/backlog.json">Platform backlog</a></div>
+</details>
+<details class="ticket" id="G18">
+<summary>
+<span class="ref">G18</span>
+<span class="subject">Agree the engineering standard</span>
+<span class="owner">cl-1.google.dev</span>
+</summary>
+<div class="detail"><p>Confirm the draft and publish it in the platform docs. The rule that access tokens stay in memory is already settled.</p><a href="https://github.com/SovereignWebsite/Site__Agent__Dev/blob/a5ef2362972ad3d846169d3090219c7ac81b640f/site/factory/dinis-cruz/cl-1/google-dev/standard.md">Draft standard</a></div>
+</details>
+</section>
+<section class="lane" data-phase="todo">
+<h2>To do <span class="count">15</span></h2>
+<details class="ticket" id="G22">
+<summary>
+<span class="ref">G22</span>
+<span class="subject">Bound the cost of key recovery</span>
+<span class="owner">cl-1.google.dev</span>
+</summary>
+<div class="detail"><p>The security review records the fix in Appdata v0.1.1. The older v0.1.0 remains published. The platform still lists this item as open.</p><a href="https://github.com/SovereignWebsite/Site__Platform__Semgrep/blob/afc61fba462df7f6dd5f7e7268bebf5a69d914af/case-studies/google-cell/README.md">Review record</a></div>
+</details>
+<details class="ticket" id="G3">
+<summary>
+<span class="ref">G3</span>
+<span class="subject">Compare three OAuth clients</span>
+<span class="owner">Dinis, guided by cl-1.gcp</span>
+</summary>
+<div class="detail"><p>Use the same synthetic account with two clients in one project and a control in another. Record which test files each client sees, then remove them.</p><a href="https://github.com/SovereignWebsite/Site__Agent__GCP/blob/5b6234f415032af20a9e0fdb79b70d3ad470aac0/site/factory/dinis-cruz/cl-1/gcp/appdata-test/README.md">Test protocol</a></div>
+</details>
+<details class="ticket" id="G4">
+<summary>
+<span class="ref">G4</span>
+<span class="subject">Check the effect of Drive consent</span>
+<span class="owner">cl-1.gcp</span>
+</summary>
+<div class="detail"><p>Review GCP’s answer on the two Drive scopes and on branding. H18 keeps the existing project and branding.</p><a href="https://github.com/SovereignWebsite/AgileCell__Product__Health-Check/blob/74fb6ead13bb52f56c8612d820ce302c1386f409/docs/google-client-setup.md">Cloud decision</a></div>
+</details>
+<details class="ticket" id="G6">
+<summary>
+<span class="ref">G6</span>
+<span class="subject">Move the Chat client</span>
+<span class="owner">cl-1.google.tools</span>
+</summary>
+<div class="detail"><p>Move the API module and staging work out of Drive once the Chat repository is ready. Test the old and new entry points.</p><a href="https://github.com/SovereignWebsite/Site__Tool__Google__Drive/blob/e22518e86e65951d931975fabc1e132880a32ac1/api-src/chat.mjs">Chat module</a></div>
+</details>
+<details class="ticket" id="G7">
+<summary>
+<span class="ref">G7</span>
+<span class="subject">Choose one home for Gmail</span>
+<span class="owner">cl-1.google.conductor proposes</span>
+</summary>
+<div class="detail"><p>The proposal keeps the product in the Gmail tool. The Email cell would remain the gateway until the tool has a client.</p><a href="https://github.com/SovereignWebsite/AgileCell__Platform__Google/blob/3232a3b92e12751d3bdaa7fb6f1cf63926da271a/backlog.json">Platform backlog</a></div>
+</details>
+<details class="ticket" id="G8">
+<summary>
+<span class="ref">G8</span>
+<span class="subject">Choose who can use Gmail</span>
+<span class="owner">cl-1.gcp</span>
+</summary>
+<div class="detail"><p>Decide whether the first users are all in the RiskMandate Workspace. Give the tool its own client for its origin.</p><a href="https://github.com/SovereignWebsite/Site__Agent__GCP/blob/5b6234f415032af20a9e0fdb79b70d3ad470aac0/site/factory/dinis-cruz/cl-1/gcp/notes/2026-12-12__permission-classes.md">GCP proposal</a></div>
+</details>
+<details class="ticket" id="G9">
+<summary>
+<span class="ref">G9</span>
+<span class="subject">Choose a Calendar client</span>
+<span class="owner">cl-1.gcp</span>
+</summary>
+<div class="detail"><p>Identify the audience and the exact calendar action first. Confirm the required permissions with GCP.</p><a href="https://github.com/SovereignWebsite/Site__Agent__GCP/blob/5b6234f415032af20a9e0fdb79b70d3ad470aac0/site/factory/dinis-cruz/cl-1/gcp/notes/2026-12-12__permission-classes.md">GCP proposal</a></div>
+</details>
+<details class="ticket" id="G10">
+<summary>
+<span class="ref">G10</span>
+<span class="subject">Decide the Google Maps site’s future</span>
+<span class="owner">cl-1.google.tools proposes</span>
+</summary>
+<div class="detail"><p>Keep the existing address, move it to the standard domain or retire it after checking who uses it.</p><a href="https://github.com/SovereignWebsite/AgileCell__Platform__Google/blob/3232a3b92e12751d3bdaa7fb6f1cf63926da271a/backlog.json">Platform backlog</a></div>
+</details>
+<details class="ticket" id="G11">
+<summary>
+<span class="ref">G11</span>
+<span class="subject">Assign YouTube ownership</span>
+<span class="owner">cl-1.google.conductor proposes</span>
+</summary>
+<div class="detail"><p>Decide whether YouTube belongs in this cell and name a keeper before configuring a client.</p><a href="https://github.com/SovereignWebsite/AgileCell__Platform__Google/blob/3232a3b92e12751d3bdaa7fb6f1cf63926da271a/backlog.json">Platform backlog</a></div>
+</details>
+<details class="ticket" id="G12">
+<summary>
+<span class="ref">G12</span>
+<span class="subject">Review the unused AWS credential</span>
+<span class="owner">Dinis, guided by cl-1.gcp</span>
+</summary>
+<div class="detail"><p>Ask the AWS and GCP keepers to confirm whether the signing client still needs the credential. Its owner decides whether to retire it.</p><a href="https://github.com/SovereignWebsite/AgileCell__Platform__Google/blob/3232a3b92e12751d3bdaa7fb6f1cf63926da271a/backlog.json">Platform backlog</a></div>
+</details>
+<details class="ticket" id="G13">
+<summary>
+<span class="ref">G13</span>
+<span class="subject">Revisit the Email cell review</span>
+<span class="owner">Email cell keeper</span>
+</summary>
+<div class="detail"><p>The owner deferred the Safe Browsing review. Agree when the Email cell keeper should revisit it.</p><a href="https://github.com/SovereignWebsite/AgileCell__Platform__Google/blob/3232a3b92e12751d3bdaa7fb6f1cf63926da271a/backlog.json">Platform backlog</a></div>
+</details>
+<details class="ticket" id="G14">
+<summary>
+<span class="ref">G14</span>
+<span class="subject">Confirm the GCP site address</span>
+<span class="owner">cl-1.gcp, cl-1.infra</span>
+</summary>
+<div class="detail"><p>Check the dedicated host with infrastructure and replace the recorded project path when DNS and the certificate are ready.</p><a href="https://github.com/SovereignWebsite/AgileCell__Platform__Google/blob/3232a3b92e12751d3bdaa7fb6f1cf63926da271a/backlog.json">Platform backlog</a></div>
+</details>
+<details class="ticket" id="G15">
+<summary>
+<span class="ref">G15</span>
+<span class="subject">Record the RiskMandate project ID</span>
+<span class="owner">cl-1.gcp</span>
+</summary>
+<div class="detail"><p>Confirm the public project identifier in the console and update the GCP inventory.</p><a href="https://github.com/SovereignWebsite/AgileCell__Platform__Google/blob/3232a3b92e12751d3bdaa7fb6f1cf63926da271a/backlog.json">Platform backlog</a></div>
+</details>
+<details class="ticket" id="G16">
+<summary>
+<span class="ref">G16</span>
+<span class="subject">Confirm the Contacts hostname</span>
+<span class="owner">cl-1.google.tools proposes</span>
+</summary>
+<div class="detail"><p>The Contacts repository exists. Its CNAME still lists a GitHub Pages project path. Verify the custom host and certificate before closing this card.</p><a href="https://github.com/SovereignWebsite/Site__Tool__Google__Contacts/blob/c02c5f2d38af6b9317a3b2969bef5beefd62bdaf/site/CNAME">Contacts CNAME</a></div>
+</details>
+<details class="ticket" id="G20">
+<summary>
+<span class="ref">G20</span>
+<span class="subject">Deprecate older Drive releases</span>
+<span class="owner">cl-1.google.tools</span>
+</summary>
+<div class="detail"><p>Label v0.1.0 and v0.2.0 as superseded alongside the Drive update. Preserve published files and point users to the replacement.</p><a href="https://github.com/SovereignWebsite/AgileCell__Platform__Google/blob/3232a3b92e12751d3bdaa7fb6f1cf63926da271a/backlog.json">Platform backlog</a></div>
+</details>
+</section>
+<section class="lane" data-phase="done">
+<h2>Done <span class="count">2</span></h2>
+<details class="ticket" id="G17">
+<summary>
+<span class="ref">G17</span>
+<span class="subject">Release the shared Google library</span>
+<span class="owner">cl-1.google.dev</span>
+</summary>
+<div class="detail"><p>Appdata v0.1.0 shipped sign-in, a wrapped key store and Sheets. The v0.1.1 patch adds bounds to key recovery.</p><a href="https://github.com/SovereignWebsite/Site__Tool__Google__Appdata/blob/0367c5c23f321c7822f7ec3a2b43a21a90df94ce/site/api/v0/v0.1/v0.1.1/notes/release.md">Release notes</a></div>
+</details>
+<details class="ticket" id="G1">
+<summary>
+<span class="ref">G1</span>
+<span class="subject">Create the platform cell</span>
+<span class="owner">cl-1.infra</span>
+</summary>
+<div class="detail"><p>The charter, service map and backlog now live in the Google Platform repository.</p><a href="https://github.com/SovereignWebsite/AgileCell__Platform__Google/blob/3232a3b92e12751d3bdaa7fb6f1cf63926da271a/backlog.json">Platform backlog</a></div>
+</details>
+</section>
+</div>
+</div>
 <footer>
 <nav class="site-links" aria-label="About this site">
-  <a href="/start/">Start here</a>
-  <a href="/agents/">Use with your AI</a>
-  <a href="/admin/">How this site was made</a>
-  <a href="/policy/">How this site is governed</a>
+  <a href="../start/">Start here</a>
+  <a href="../agents/">Use with your AI</a>
+  <a href="../admin/">How this site was made</a>
+  <a href="../policy/">How this site is governed</a>
 </nav>
 A sovereign website, made with the <a href="https://sovereignwebsite.org/">open pattern</a>. Source: <a href="https://github.com/SovereignWebsite/AgileCell__Platform__Google">github.com/SovereignWebsite/AgileCell__Platform__Google</a>.</footer>
 </main>
+<script>
+for (const panel of document.querySelectorAll('.board-section')) {
+  const tools = panel.querySelector('.tools');
+  const input = tools.querySelector('input');
+  const buttons = [...tools.querySelectorAll('button')];
+  const cards = [...panel.querySelectorAll('.ticket')];
+  const terms = cards.map(card => card.textContent.toLowerCase());
+  const lanes = panel.querySelectorAll('.lane');
+  const result = panel.querySelector('output');
+  const empty = panel.querySelector('.empty');
+  let filter = 'all';
+
+  function update() {
+    const words = input.value.trim().toLowerCase().split(/\s+/);
+    for (const button of buttons) {
+      button.setAttribute('aria-pressed', String(button.value === filter));
+    }
+    let total = 0;
+    cards.forEach((card, i) => {
+      const phase = card.closest('.lane').dataset.phase;
+      card.hidden = (filter !== 'all' && phase !== filter) || !words.every(word => terms[i].includes(word));
+      if (!card.hidden) total++;
+    });
+    for (const lane of lanes) {
+      const count = lane.querySelectorAll('.ticket:not([hidden])').length;
+      lane.querySelector('.count').textContent = count;
+      lane.hidden = count === 0;
+    }
+    result.textContent = total + ' of ' + cards.length;
+    empty.hidden = total > 0;
+  }
+
+  for (const button of buttons) {
+    button.addEventListener('click', () => {
+      filter = button.value;
+      update();
+    });
+  }
+  input.addEventListener('input', update);
+  function reveal() {
+    const card = document.getElementById(location.hash.slice(1));
+    if (!cards.includes(card)) return;
+    filter = 'all';
+    input.value = '';
+    update();
+    card.open = true;
+    card.scrollIntoView({ block: 'center' });
+  }
+  window.addEventListener('hashchange', reveal);
+  tools.hidden = false;
+  update();
+  reveal();
+}
+</script>
 </body>
 </html>
