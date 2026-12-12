@@ -32,7 +32,7 @@
     },
     {
       "id": "G6",
-      "column": "doing",
+      "column": "done",
       "what": "Chat: move the Chat client code from Site__Tool__Google__Drive to Site__Tool__Google__Chat"
     },
     {

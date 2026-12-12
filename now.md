@@ -27,3 +27,4 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - 2026-12-12T21:51Z: G19 and G20 done (Drive v0.4.0 memory-only, landed by cl-1.google.tools after review and scan); G6 Chat v0.2.0 in review.
 - 2026-12-12T21:50Z: drafted docs/nfr.md (NFR baseline), docs/briefs/ (H14, H15, H11, G6, G19, G8-G9, G7) and the status page site/status/ (data site/data/status.json); charter section "Briefs and status".
 - 2026-12-12T21:55Z: ChatGPT PR #1 landed as signed squash 0ac4c96 (gate.sh verify-change OK); PR closed with checks note. Health check cell PR #1 landed 5a4abaa. Whole-tree scans asked.
+- 2026-12-12T21:56Z: G6 done: Chat code moved to its own repository (Chat 423a859), landed by cl-1.google.tools after review and scan.

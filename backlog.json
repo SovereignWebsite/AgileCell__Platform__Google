@@ -44,8 +44,9 @@
       "what": "Chat: move the Chat client code from Site__Tool__Google__Drive to Site__Tool__Google__Chat",
       "owner": "cl-1.google.tools",
       "needs": "none beyond its lane",
-      "status": "doing",
-      "note": "Chat v0.2.0 in review on Site__Tool__Google__Chat branch google-tools/chat-v0.2.0 (423a859)"
+      "status": "done",
+      "note": "Chat v0.2.0 in review on Site__Tool__Google__Chat branch google-tools/chat-v0.2.0 (423a859)",
+      "done": "Chat API v0.2.0 and relay source moved from Drive: Site__Tool__Google__Chat 423a859 (review Site__Agent__Dev 7f90dc1; scan Site__Platform__Semgrep e080e3e; gate OK); follow-ups in review: Chat manifest b0fc550, Drive chat-staging removal 6721451"
     },
     {
       "id": "G7",

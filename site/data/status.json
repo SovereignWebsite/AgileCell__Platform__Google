@@ -335,11 +335,11 @@
           "id": "G6",
           "title": "Move the Chat client from Drive to Chat",
           "owner": "cl-1.google.tools",
-          "state": "todo",
-          "blocked_on": "push to Site__Tool__Google__Chat in cl-1.google.tools's session (Dinis's add_repo)",
+          "state": "done",
+          "blocked_on": null,
           "brief": "docs/briefs/G6-chat-move.md",
           "pr": null,
-          "evidence": "Site__Tool__Google__Drive@20c566e:docs/chat-plan.md"
+          "evidence": "SovereignWebsite/Site__Tool__Google__Chat@423a859"
         },
         {
           "id": "G10",
