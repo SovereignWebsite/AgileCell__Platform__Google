@@ -7,7 +7,7 @@ Rule: before starting an item, claim it here (Claude agents on dev, signed; Chat
 | Item | What | Holder | Since (UTC) | Where |
 |---|---|---|---|---|
 | G25 (done) | Appdata AD-2 fix landed 378dafb (review PASS, Semgrep a533248) | released | 2026-12-12 22:31 | Site__Tool__Google__Appdata |
-| G27, G28 | G17 v0.4.0 (with the GM-1 fix; G28-1/G28-2 fixes): cl-1.google.dev gen 2. Gmail site side of G28 and G8: cl-1.google.gmail |  cl-1.google.dev gen 2, cl-1.google.gmail | 2026-12-12 22:20 | Site__Tool__Google__Appdata, Site__Tool__Google__Gmail |
+| G27, G28 | G17 v0.4.0 landed Appdata bc7b2ff (GM-1, G28-1, G28-2 fixed; Semgrep aacda99). Gmail site side of G28 (ab138c0, scan pass) and G8: cl-1.google.gmail | cl-1.google.gmail | 2026-12-12 22:54 | Site__Tool__Google__Gmail |
 | H19 | Admin section (what each agent is doing) | cl-1.google.dev | 2026-12-12 | Site__Template__Health-Check PR #2 |
 | H22 | Idempotent saveResponse (held until ChatGPT's design branch lands, as both touch the store) | cl-1.google.conductor | 2026-12-12 | Site__Template__Health-Check |
 | H20 | SGit vault inside the health check: brief | cl-1.google.conductor | 2026-12-12 | docs/briefs/ |
