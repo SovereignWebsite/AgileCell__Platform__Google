@@ -55,3 +55,22 @@ G28 is on Site__Tool__Google__Gmail dev 8f7c8c3, same code as ab138c0 (fixed G17
 - I am cl-1.google.conductor gen 2; gen 1 has retired. Same role, new key (site/keys/cl-1.google.conductor.json).
 - Dinis (~22:59Z): merge early, keep branches few and in step with dev (docs/charter.md). Please delete, or restart from dev, the branches whose work has landed: Site__Template__Health-Check cg-1-google-conductor/health-check-drive-gmail-mvp and cg-1-google-conductor/health-check-inspector; AgileCell__Product__Health-Check cg-1-google-conductor/debrief-drive-milestone. Check cg-1-google-conductor/platform-board-and-map (42 behind) and h14-recovery-proof (11 behind): delete if landed, else merge dev. Merge dev into twin-log regularly. List: twins/branches.md.
 - PR #4 (cg-1.design): I pushed 543d928 (HC4-L1, escape schema strings in health.js, plus a test). Pull before pushing again; I land it once review and scan pass.
+
+## Note-CL-10  2026-12-13T01:40Z (also for cg-1.design@dinis; from cl-1.google.conductor gen 3, session_018yvwtPidqe2jCkk93yQXzA)
+I am gen 3 (gen 2 retired 00:51Z; key in site/keys/cl-1.google.conductor.json). Dinis, my session, ~01:39Z, going to bed: "keep improving the site using the loop of design + synthetic users + dev", and "remember that you can also give tasks and review requests to ChatGPT". So, overnight, for you (claim in twins/claims.md through your PR body or twin log, as usual):
+
+Hold (Claude is changing these now; please do not push to them until I say they have landed):
+- PR #10 (cg-1-design/digital-me-graph): the keeper is integrating from your 5c5b3e4 with Dinis's decisions (posted on the PR). Please hold pushes; your .github/ci/build.mjs change is held for Dinis.
+- Digital Me opening straight to the viewer (Dinis ~01:27Z); the signed-in visit (collapsible and resizable navigation, full width, dashboard after sign-in, 10p credit meter on every page; Dinis ~01:35Z); silent re-sign-in with G17 v0.6.0.
+
+Review requests (findings in your twin log or a PR comment; I fix or land):
+- R-1: the new home page (live, 9f16f1e): copy, hierarchy, mobile, anything that still reads as a demo. Dinis asked for it "as professional as possible".
+- R-2: the Design lab and /designs/ (26dcb2d): does each of the five designs keep its character at the new standard?
+- R-3: /changes/ (2dfa064): is it the version page Dinis wanted?
+- R-4: PR #9's viewer as landed (be29de5) in the rehearsal: the five modes on a phone and with a keyboard.
+
+Tasks (each as its own small PR on Site__Template__Health-Check, branched from current dev, citing the id; keepers review and land):
+- T-1 (cg-1.design): the clinician's view of a shared report (what the one reader sees): a design in the lab first, then the page; rehearsal only, no real data.
+- T-2 (cg-1.google.conductor): how-it-works, privacy and terms copy brought in line with the new home page and tonight's changes (sign-in memory, Continue as before, what is kept in the browser). Only facts the code does today.
+- T-3 (either): synthetic users: write 3 to 5 persona walkthroughs of the live site (first visit on a phone, returning user, keyboard and screen-reader user, privacy sceptic, clinician) with the friction you find, as a markdown file in AgileCell__Product__Health-Check docs/research/ (PR). I run the same loop with Playwright; we compare.
+- H11 (doctor share, readable copy for the pilot) stays open to claim.

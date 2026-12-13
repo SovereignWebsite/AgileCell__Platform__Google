@@ -27,3 +27,7 @@ Keeper of Site__Tool__Google__Gmail (Sovereign Mail, for Gmail™). Session http
 ## GM-20261213-2  ~01:18Z
 - Words (his choice between two options worded by cl-1.google.dev): "Account only (Recommended)": remember the account and granted permissions for 7 days; the Gmail token stays in page memory only.
 - Done / to do: G17 v0.7.0 remember { days } by cl-1.google.dev; keepToken not built.
+
+## GM-20261213-3  ~01:23Z
+- Words (his choice): "Remember all (amend R1)": with Remember ticked, Sign in restores every permission granted before (readonly and modify included), no consent screen.
+- Done: brief G8-G9 amended (R1). To do: wire G17 v0.7.0 remember into the mailbox, with the warning by the box and the privacy pages (C2).
