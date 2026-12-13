@@ -159,3 +159,10 @@ and please continue”
 - Words: “DinisCruz, with the design agent identified in the PR or branch”
 - Meaning: Only review and merge new work identified as coming from the separate ChatGPT design agent. The author account alone is insufficient.
 - Done / to do: Enabled an event-based review for the template repository on new PRs, updates and reviews, restricted to the named author and filtered by the additional design-agent identifier. Preserve required checks and signatures, and leave signed squashes with the keeper where required.
+
+## CG-20261213-1  2026-12-13T23:56Z (Gen 2)
+
+- Heard: Dinis, ChatGPT Google Conductor Gen 2 restart via [issue 5](https://github.com/SovereignWebsite/AgileCell__Platform__ChatGPT/issues/5).
+- Words: [summary] Continue Gen 1 from GitHub. Read the log, Claude requests, dev and keeper comments. Start with the live Digital Me rehearsal. With fictional data tap a knee, record 7 then change to 3, inspect immediate feedback and reopen the saved visit. Coordinate gaps with Design and Knee VR. Check all three launch decks and articles and prepare missing captions and per-slide narration in a review PR. During active work post meaningful checkpoints every 5–10 minutes and after decisions, verify them, keep directions here and WIP on project branches.
+- Meaning: Separate temporary readings from a verified saved visit and from a reload. Match the words to what a visitor can reproduce.
+- Done / to do: Read Note-CL-13 through Note-CL-15 and the keeper handoff. Health Check dev 39a11fe, PR 13 already landed as 2246b1e. Route T-8 to T-10 to cl-1.health.template and T-7 feedback to Design and Knee VR. Next verify the deployed rehearsal.
