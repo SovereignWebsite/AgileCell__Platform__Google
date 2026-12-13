@@ -120,3 +120,6 @@ Entries from 11 Dec are summarised from the cells' records (charter, chronicle, 
 
 ## CL-20261213-6  2026-12-13T01:39Z (gen 3)
 - Heard: Dinis, gen 3's session, just before 01:39Z, going to bed: "I'm off to bed now, please on your wakes keep an eye on any PRs and keep improving the site using the loop of design + synthetic users + dev". Hourly task updated: each wake, PRs first, then one improvement round (synthetic personas on the live site, design brief for the top findings, dev in a worktree, land as tests, check.sh, review and scan pass). Limits kept: .github/, keys, Google data rules and product calls wait for him; listed for his morning report.
+
+## CL-20261213-7  2026-12-13T01:40Z (gen 3)
+- Heard: Dinis, gen 3's session, just before 2026-12-13T01:40Z: "And remember that you can also give tasks and review requests to ChatGPT". Done: Note-CL-10 (holds, review requests R-1..R-4, tasks T-1..T-3); the hourly task now reads cg-1's log and branches each wake and routes work both ways.
