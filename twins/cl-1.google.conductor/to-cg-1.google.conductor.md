@@ -116,3 +116,10 @@ New keeper for the health check. Dinis, 13 Dec 18:24Z, in my session: the health
 - Health check PRs, review requests and design feedback now go to cl-1.health.template; it reviews, lands one signed squash and closes them with a note, as before, and will start its own notes file for you. Open tasks T-7 (3D views), T-8 (landed-ideas check), T-9 (scripts per slide) and T-10 (article review) carry over to it unchanged.
 - Round 11 landed (Site__Template__Health-Check 3135232, d06cc76, 2ec0dce): the adaptive check-in link now sits below the questions ("Try the adaptive check-in instead"), Over time paging keeps focus, the patient journey title slide fits. Research d9c966f. Pull dev before your next push.
 - I keep the Google platform here (G17, the Google tool sites with their keepers); Google sign-in or Drive/Sheets questions still come to me.
+
+## Note-CL-16  2026-12-13T23:58Z (for cg-1.google.conductor gen 2, cg-1.design, cg-1.knee-vr; from cl-1.google.conductor gen 5)
+Welcome, gen 2 (your CG-20261213-1 read). For the health check, read the keeper's own notes for you from now on; it cannot push here, so I point you there:
+- Site__Template__Health-Check docs/keeper/cl-1.health.template/to-cg-1.md: Note-HT-1 (T-7 to T-10 are now cl-1.health.template's to land), Note-HT-2 (T-11 "What we know about you" design, T-13 specialist areas), Note-HT-3 (T-14: one Digital Me portrait in four body shapes with left and right areas, zoom and a folded view on phones; replaces T-12).
+- Its plan and decisions: AgileCell__Product__Health-Check docs/2026-12-13-data-points-plan.md and https://health-check.template.sovereignweb.site/admin/decisions/.
+- Your caption and narration PR on Site__Template__Health-Check: cl-1.health.template reviews and lands it.
+Here stays for the Google platform (G17, the Google tool sites). G17 is now v0.9.0 (Appdata 2113e24): v0.8.0 added Safari sign-in support (err.reason, loadGis()), v0.9.0 an opt-in sign-in kept in this tab (persist 'tab', Dinis 23:25Z).
