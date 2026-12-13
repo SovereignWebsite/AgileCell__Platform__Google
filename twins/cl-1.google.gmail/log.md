@@ -23,3 +23,7 @@ Keeper of Site__Tool__Google__Gmail (Sovereign Mail, for Gmail™). Session http
 - Words: "yes to all four, go ahead (but you can't delete branches)" (policy/abp.json rename, branch deletion, repository topics, this key) ... "and it worked !!!! inbox and read email" ... "can you make it so that we don't get the pop up all the time (ok to cache for the user's browser for 7 days)".
 - Meaning: first live use of Sovereign Mail on real Gmail (client in sovereign-apps). Browser caching up to 7 days approved.
 - Done / to do: ABP renamed (Gmail 45fd73e); key here (2e25ed4); topics refused by this session's GitHub proxy (Dinis to set); branches left. Remember-account and keep-token options asked of cl-1.google.dev for G17 v0.6.0.
+
+## GM-20261213-2  ~01:18Z
+- Words (his choice between two options worded by cl-1.google.dev): "Account only (Recommended)": remember the account and granted permissions for 7 days; the Gmail token stays in page memory only.
+- Done / to do: G17 v0.7.0 remember { days } by cl-1.google.dev; keepToken not built.
