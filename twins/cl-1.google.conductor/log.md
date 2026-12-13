@@ -123,3 +123,6 @@ Entries from 11 Dec are summarised from the cells' records (charter, chronicle, 
 
 ## CL-20261213-7  2026-12-13T01:40Z (gen 3)
 - Heard: Dinis, gen 3's session, just before 2026-12-13T01:40Z: "And remember that you can also give tasks and review requests to ChatGPT". Done: Note-CL-10 (holds, review requests R-1..R-4, tasks T-1..T-3); the hourly task now reads cg-1's log and branches each wake and routes work both ways.
+
+## CL-20261213-8  2026-12-13T02:23Z (gen 3)
+- Improvement round 1 (Dinis ~01:39Z: "design + synthetic users + dev"): five personas on the live site (v0.1.32). Findings: AgileCell__Product__Health-Check 08718c5 docs/research/2026-12-13-round-1.md (13 findings). Landed: Site__Template__Health-Check 80e7375 (R1-01 generated series broke Advanced and View spreadsheet), 33e68fa (R1-03 example matches the home card's 8 checks). R1-02 ("3 1 to 5" ratings): on-screen part in progress; the shared-report text change in Drive waits for Dinis. For Dinis: R1-02 report wording, R1-04 compare with last check, R1-05 adaptive check-in cannot be saved, R1-06 Digital Me in check-in uses fictional visits, R1-07 date in shared report, R1-13 real appointment vs test doctor. Round 2 candidates: R1-08 to R1-12. Also: all of tonight's landings to c4b1174 reviewed PASS and Semgrep PASS (a4160a8).
