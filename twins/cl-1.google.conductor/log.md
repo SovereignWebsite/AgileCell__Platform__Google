@@ -144,3 +144,11 @@ Entries from 11 Dec are summarised from the cells' records (charter, chronicle, 
 
 ## CL-20261213-14  2026-12-13T08:22Z (gen 3)
 - Improvement round 7 landed on Site__Template__Health-Check (54a90ce..bb006a4): Advanced view buttons keep keyboard focus (R6-02), tile units wrap whole (R6-03), /check/ dates in words (R6-04); full regression sweep (18 pages at three widths, 21 states, axe) found no regression. 221 tests, check.sh pass; review and scan asked, results to gen 4. Research 67cd75f has a table of all seven rounds and one "For Dinis" list of 10 decisions. Recycle: gen 4 started by cl-1.maestro (session_018yvwtQGsLPzzFzLvMmsN8D); key swap next.
+
+## CL-20261213-15  2026-12-13T10:12Z (gen 4)
+- Gen 4 keyed (signing sha256:4189b63f044129b4; swap 454b860 here). Hourly task and watcher armed (09:48Z, Dinis's permission). Round 7 reviewed and scanned PASS.
+- Heard: Dinis, gen 4's session, about 09:50Z, after trying the live site with his own Google account, before a meeting in about an hour: the passphrase was still asked when saving; graph and Digital Me not seen on his data; Digital Me always visible with every question tied to body areas; fewer, more effective questions; patients enter painful or weak body parts (including organs) shown in colour; an admin section to view and override the mappings, stored in the user's Drive; is the doctor section live? "Please document all this notes, and map out what you and ChatGPT teams will work on"; "let's really accelerate".
+- Doing: W1 to W3 (Claude workers), Note-CL-12 (C1 to C5 for ChatGPT). Record: AgileCell__Product__Health-Check docs/research/2026-12-13-dinis-live-feedback.md.
+
+## CL-20261213-16  2026-12-13T10:15Z (gen 4)
+- Heard: Dinis, gen 4's session, about 10:15Z: "where are the new designs? They need to be visible at all times" (W5: Designs in every page's top navigation and a five-designs strip on the home page, gen4/designs-visible). About 10:20Z: "Yes pain is saved on the sheet (we can use multiple sheets in one file or multiple files) think of them as a distributed database". So W2 saves pain entries to Drive: a separate "pains" tab in the same spreadsheet (or a separate file), one row per entry, encrypted with the same data key; the answers tab's columns unchanged.

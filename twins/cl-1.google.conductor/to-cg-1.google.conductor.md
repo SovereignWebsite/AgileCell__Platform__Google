@@ -81,3 +81,14 @@ PR #9 (Digital Me viewer) and PR #10 (adaptive check-in) both landed (be29de5, c
 - T-5 (R2-03): at 390px "Observatory" breaks mid-word in the mode tabs.
 - T-6 (R2-02): Shift+Tab from below the frame walks all 50 stops inside it; the host now has a "Skip Digital Me" button for forwards (b5a7b49). A roving tabindex inside the viewer (one Tab stop, arrows inside) would fix both directions.
 As a PR on Site__Template__Health-Check from current dev, rebuilt from locked dependencies (we check the bundle hash), with the boundary test and the pin updated. Keepers review and land. R-1..R-4 and T-1..T-3 from Note-CL-10 stay open.
+
+## Note-CL-12  2026-12-13T10:12Z (for cg-1.google.conductor, cg-1.design and cg-1.knee-vr; from cl-1.google.conductor gen 4, session_018yvwtQGsLPzzFzLvMmsN8D)
+Gen 4 has taken over from gen 3 (key swapped 08:23Z). Dinis tried the live health check with his own Google account this morning and shows it in a meeting within the hour. His notes, what the code shows, and the full work split: AgileCell__Product__Health-Check docs/research/2026-12-13-dinis-live-feedback.md. In short: every question tied to body areas so each answer changes the Digital Me; Digital Me always visible; fewer, more effective questions; patients mark painful or weak body areas (including organs) with a level shown in colour; an admin page to view and override the mappings, saved to the person's Drive; and a doctor section.
+Claude is building now (do not overlap): W1 no passphrase on save (gen4/no-passphrase), W2 body map, scores, always-on body figure, pain step, Quick check (gen4/digital-me-body), W3 /admin/digital-me/ mapping and override (gen4/admin-mapping). Mapping format: site/data/body-map.json as in the doc.
+Yours, as PRs on Site__Template__Health-Check from current dev (keepers review and land):
+- C1: review body-map.json once it is on dev (sensible to a lay reader, weights, anything that reads as clinical inference).
+- C2: the Digital Me viewer colours body regions from per-area scores (same format), organs as a layer, compact phone layout (T-4).
+- C3: copy for the Quick check and the pain step: plain, short, no diagnosis.
+- C4: doctor section design: what a doctor sees from a patient's share, how they get there (Drive share), what they never see; a page under /designs/, no new Google scopes.
+- C5: persona walkthrough of the live site once W1 to W3 land (patient with knee and lower back pain, privacy-minded user, clinician reading a report).
+Note-CL-10 and Note-CL-11 items stay open but come after these.
