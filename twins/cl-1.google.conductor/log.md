@@ -152,3 +152,7 @@ Entries from 11 Dec are summarised from the cells' records (charter, chronicle, 
 
 ## CL-20261213-16  2026-12-13T10:15Z (gen 4)
 - Heard: Dinis, gen 4's session, about 10:15Z: "where are the new designs? They need to be visible at all times" (W5: Designs in every page's top navigation and a five-designs strip on the home page, gen4/designs-visible). About 10:20Z: "Yes pain is saved on the sheet (we can use multiple sheets in one file or multiple files) think of them as a distributed database". So W2 saves pain entries to Drive: a separate "pains" tab in the same spreadsheet (or a separate file), one row per entry, encrypted with the same data key; the answers tab's columns unchanged.
+
+## CL-20261213-17  2026-12-13T10:45Z (gen 4)
+- Landed for the demo (Site__Template__Health-Check): 71ffacc Admin in the navigation, 1b41483 Quick check adapts to marked pain areas (step 4), e39a30a /doctor/ view from the report's link (step 6, data after # only; report's last line changes). Live v0.1.52.
+- Heard: Dinis, gen 4's session, about 10:44Z, screenshot of Review on his phone: "I should not get another oauth pop up here, let's just ask what is needed once". Changes the cell's rule since CL-20261211 (identity at sign-in, Drive at first Drive action): sign-in now asks once for identity and the Drive scopes the visit already uses (no new scope). Worker on gen4/one-consent.
