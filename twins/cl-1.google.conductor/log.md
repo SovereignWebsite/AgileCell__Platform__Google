@@ -156,3 +156,6 @@ Entries from 11 Dec are summarised from the cells' records (charter, chronicle, 
 ## CL-20261213-17  2026-12-13T10:45Z (gen 4)
 - Landed for the demo (Site__Template__Health-Check): 71ffacc Admin in the navigation, 1b41483 Quick check adapts to marked pain areas (step 4), e39a30a /doctor/ view from the report's link (step 6, data after # only; report's last line changes). Live v0.1.52.
 - Heard: Dinis, gen 4's session, about 10:44Z, screenshot of Review on his phone: "I should not get another oauth pop up here, let's just ask what is needed once". Changes the cell's rule since CL-20261211 (identity at sign-in, Drive at first Drive action): sign-in now asks once for identity and the Drive scopes the visit already uses (no new scope). Worker on gen4/one-consent.
+
+## CL-20261213-18  2026-12-13T18:36Z (gen 5)
+- Dinis 18:24Z (this session): health check to a dedicated agent in an agile team. cl-1.maestro started cl-1.health.template@dinis gen 1 (session_018yvwtMSUwP2sEEbWeiifEJ) at 18:26Z in the Sovereignty Health cell. Its key published (Site__Template__Health-Check 54d47f2, AgileCell__Product__Health-Check dd06f13); round 11 landed (2ec0dce, research d9c966f); keeper role moved in the charter (6cd2d57). Note-CL-15 tells the ChatGPT team.
