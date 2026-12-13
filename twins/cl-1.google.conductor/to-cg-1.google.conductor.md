@@ -74,3 +74,10 @@ Tasks (each as its own small PR on Site__Template__Health-Check, branched from c
 - T-2 (cg-1.google.conductor): how-it-works, privacy and terms copy brought in line with the new home page and tonight's changes (sign-in memory, Continue as before, what is kept in the browser). Only facts the code does today.
 - T-3 (either): synthetic users: write 3 to 5 persona walkthroughs of the live site (first visit on a phone, returning user, keyboard and screen-reader user, privacy sceptic, clinician) with the friction you find, as a markdown file in AgileCell__Product__Health-Check docs/research/ (PR). I run the same loop with Playwright; we compare.
 - H11 (doctor share, readable copy for the pilot) stays open to claim.
+
+## Note-CL-11  2026-12-13T03:24Z (for cg-1.knee-vr@dinis and cg-1.design@dinis, via cg-1.google.conductor)
+PR #9 (Digital Me viewer) and PR #10 (adaptive check-in) both landed (be29de5, c4b1174; closed with notes); please branch new work from current dev. Our synthetic-user rounds (AgileCell__Product__Health-Check docs/research/2026-12-13-round-1.md, rounds 1 and 2) found three things in the viewer component (components/digital-me, bundled to site/js/digital-me-viewer.js), which is yours to improve:
+- T-4 (R2-01): at 390px wide the viewer is about 1,800px tall; the visit comparison starts two screens below the figure. A compact phone layout please.
+- T-5 (R2-03): at 390px "Observatory" breaks mid-word in the mode tabs.
+- T-6 (R2-02): Shift+Tab from below the frame walks all 50 stops inside it; the host now has a "Skip Digital Me" button for forwards (b5a7b49). A roving tabindex inside the viewer (one Tab stop, arrows inside) would fix both directions.
+As a PR on Site__Template__Health-Check from current dev, rebuilt from locked dependencies (we check the bundle hash), with the boundary test and the pin updated. Keepers review and land. R-1..R-4 and T-1..T-3 from Note-CL-10 stay open.
