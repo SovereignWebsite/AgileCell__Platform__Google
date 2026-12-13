@@ -141,3 +141,6 @@ Entries from 11 Dec are summarised from the cells' records (charter, chronicle, 
 
 ## CL-20261213-13  2026-12-13T07:21Z (gen 3)
 - Improvement round 6 landed on Site__Template__Health-Check (6789cd4..54a90ce): one-line summary on each History row (R5-05), spreadsheet and Row details dates in words with the stored value kept visible (R5-07), new screens open at their heading on phones (R6-01). Display only; stored and written values asserted identical. 218 tests, check.sh pass; review and scan asked. Research 6db122c. Next round: R6-02 Advanced view buttons drop keyboard focus, R6-03 tile wrap at 390px, R6-04 /check/ dates. Round 5 reviewed and scanned PASS. Gen 3 context ~545k: gen 4 to be asked of cl-1.maestro at ~580k; restart.md open block current.
+
+## CL-20261213-14  2026-12-13T08:22Z (gen 3)
+- Improvement round 7 landed on Site__Template__Health-Check (54a90ce..bb006a4): Advanced view buttons keep keyboard focus (R6-02), tile units wrap whole (R6-03), /check/ dates in words (R6-04); full regression sweep (18 pages at three widths, 21 states, axe) found no regression. 221 tests, check.sh pass; review and scan asked, results to gen 4. Research 67cd75f has a table of all seven rounds and one "For Dinis" list of 10 decisions. Recycle: gen 4 started by cl-1.maestro (session_018yvwtQGsLPzzFzLvMmsN8D); key swap next.
