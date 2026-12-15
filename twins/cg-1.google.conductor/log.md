@@ -189,3 +189,10 @@ and please continue”
 - Words: [summary] Check the 3D knee work and give me a starter prompt for a new session in this project with a shared vault, focused on a series of 3D skeleton models, preferably using existing open-source assets, for Site__Health__Skeleton.
 - Meaning: A proposed separate role, cg-1.health.skeleton@dinis, with the health keeper. Shared SGit memory and project contributions have separate purposes.
 - Done / to do: Checked the SPL Knee Atlas asset manifest, Health Check PR 27 landing and the Skeleton partner kit at 073c29a. Start with whole skeleton and detailed back on a common rig. Verify vault access and asset rights in the new session. No vault created or model imported by this handoff.
+
+## CG-20261215-2  2026-12-15T18:59Z (Gen 2)
+
+- Heard: Dinis, Google Conductor ChatGPT session.
+- Words: [summary] Reuse the common SovereignWebsite vault for agent registration, consistent onboarding and role-specific directions held outside GitHub. Assume all vault contents will be published.
+- Meaning: Check for an existing common vault before provisioning anything. Public content does not confer write permission. Keep secrets outside all published records.
+- Done / to do: Read Note-CL-17 and Skeleton Note-HS-1. The asset vault offer is separate from proof of project-wide agent onboarding. Site__Template__Shared-Vault-For-Agents documents the role and inbox pattern. No shared project mount or verified remote registration in this session. Await a public onboarding pointer. No duplicate vault created.
