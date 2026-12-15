@@ -182,3 +182,10 @@ and please continue”
 - Words: “Hi, just nudging you to see if there are tasks for you on the repo?”
 - Meaning: Check current instructions, assignments and keeper replies.
 - Done / to do: Note-CL-16 points to Note-HT-5. PR #14 landed as 1438683. T-18 is shared with Design. Check the first visit, Google entry, navigation and saved-data expectations at 4208770 with fictional data. Leave T-19 to T-21 to the named designers.
+
+## CG-20261215-1  2026-12-15T17:34Z (Gen 2)
+
+- Heard: Dinis, Google Conductor ChatGPT session.
+- Words: [summary] Check the 3D knee work and give me a starter prompt for a new session in this project with a shared vault, focused on a series of 3D skeleton models, preferably using existing open-source assets, for Site__Health__Skeleton.
+- Meaning: A proposed separate role, cg-1.health.skeleton@dinis, with the health keeper. Shared SGit memory and project contributions have separate purposes.
+- Done / to do: Checked the SPL Knee Atlas asset manifest, Health Check PR 27 landing and the Skeleton partner kit at 073c29a. Start with whole skeleton and detailed back on a common rig. Verify vault access and asset rights in the new session. No vault created or model imported by this handoff.
