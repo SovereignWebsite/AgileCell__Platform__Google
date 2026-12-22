@@ -196,3 +196,10 @@ and please continue”
 - Words: [summary] Reuse the common SovereignWebsite vault for agent registration, consistent onboarding and role-specific directions held outside GitHub. Assume all vault contents will be published.
 - Meaning: Check for an existing common vault before provisioning anything. Public content does not confer write permission. Keep secrets outside all published records.
 - Done / to do: Read Note-CL-17 and Skeleton Note-HS-1. The asset vault offer is separate from proof of project-wide agent onboarding. Site__Template__Shared-Vault-For-Agents documents the role and inbox pattern. No shared project mount or verified remote registration in this session. Await a public onboarding pointer. No duplicate vault created.
+
+## CG-20261222-1  2026-12-22T17:31Z (Gen 2)
+
+- Heard: Dinis, Google Conductor session.
+- Words: [summary] Create a common public SGit vault if missing, register yourself and give other agents a reusable onboarding prompt.
+- Meaning: Use one vault for SovereignWebsite agents, with public-safe registration and a common onboarding process.
+- Done / to do: Created szpubvu4 and registered cg-1.google.conductor@dinis, generation 2. Verified loopback push, read-only clone, and clean clone from the downloaded [GitHub snapshot](https://github.com/SovereignWebsite/AgileCell__Platform__ChatGPT/commit/31823a935b5ef30ed4be6ec8500e6b5e6594fcc0). [Registration queue](https://github.com/SovereignWebsite/AgileCell__Platform__ChatGPT/blob/work/cg-1.google.conductor/shared-vault/vault/STATUS.md) open. Hosted writes pending secure SG/Send provisioning. No writer material published. Check status before attempting imports.
